@@ -1,0 +1,53 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public abstract class Interactable : MonoBehaviour
+{
+
+    private bool isGazedAt = false;
+    private float gazeDuration = 0f;
+    [SerializeField] private float gazeLimitToInteract = 2.0f;
+    [SerializeField] private float scaleMultiplier = 1.05f;
+    [SerializeField] private bool isHudPart = true;
+    private Vector3 initialScale;
+ 
+
+    private void Awake()
+    {
+        initialScale = transform.localScale;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (!isGazedAt) return;
+        gazeDuration += Time.deltaTime;
+
+        if (isHudPart)
+        {
+            float progress = Mathf.Clamp01(gazeDuration / gazeLimitToInteract);
+            Vector3 targetScale = initialScale * scaleMultiplier;
+            transform.localScale = Vector3.Lerp(initialScale, targetScale, progress);
+        }
+
+        if (gazeDuration >= gazeLimitToInteract)
+        {
+            gazeDuration = 0f;
+            Interact();
+        }
+    }
+
+    public void OnPointerEnter()
+    {
+        isGazedAt = true;
+    }
+    public void OnPointerExit()
+    {
+        isGazedAt = false;
+        transform.localScale = initialScale;
+        gazeDuration = 0f;
+    }
+
+    protected abstract void Interact();
+}
