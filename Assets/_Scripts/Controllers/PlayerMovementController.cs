@@ -9,6 +9,7 @@ public class PlayerMovementController : MonoBehaviour
     [SerializeField] private float headPitchActivationAngle = 50.0f;
     [SerializeField] private LayerMask floorLayer;
     [SerializeField] private Camera playerCamera;
+    [SerializeField] private GameObject teleportMarker;
 
     private CameraController cameraController;
 
@@ -24,7 +25,10 @@ public class PlayerMovementController : MonoBehaviour
     void Update()
     {
         if (!playerInfoScript.isWalkModeActivated) { return; }
-        if (cameraController.GetHeadPitch() >= headPitchActivationAngle) { return; }
+        if (cameraController.GetHeadPitch() >= headPitchActivationAngle) { 
+            teleportMarker.SetActive(false);
+            return; 
+        }
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
         RaycastHit rayHit;
 
@@ -32,10 +36,24 @@ public class PlayerMovementController : MonoBehaviour
         {
             Vector3 teleportPoint = rayHit.point;
             playerInfoScript.SetValidTeleportPoint(teleportPoint);
+
+            HandleTeleportMarker(teleportPoint, rayHit);
         }
         else
         {
+            teleportMarker.SetActive(false);
             playerInfoScript.SetNonValidTeleportPoint();
+        }
+    }
+
+    private void HandleTeleportMarker(Vector3 teleportPoint, RaycastHit rayHit)
+    {
+        if (teleportMarker != null)
+        {
+            if (!teleportMarker.activeSelf) { teleportMarker.SetActive(true); }
+
+            teleportMarker.transform.position = teleportPoint + rayHit.normal * 0.02f;
+            teleportMarker.transform.rotation = Quaternion.LookRotation(-rayHit.normal);
         }
     }
 }

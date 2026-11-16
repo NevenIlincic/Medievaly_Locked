@@ -1,44 +1,61 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
+using UnityEditor.IMGUI.Controls;
 using UnityEngine;
 
 public class HUDButtonsController : MonoBehaviour
 {
     [SerializeField] private GameObject playerCamera;
-    [SerializeField] private List<GameObject> HudButtons;
 
-    [Header("Praćenje igrača")]
+    [Header("HUD Buttons Info")]
+    [SerializeField] private List<GameObject> HudButtonsPage0;
+    [SerializeField] private List<GameObject> HudButtonsPage1;
+    private List<List<GameObject>> hudPages = new List<List<GameObject>>();
+    [SerializeField] private int currentPageIndex = 1;
+
+    [Header("Hud Position Info")]
     [SerializeField] private float hudResetPitchTreshold = 20.0f;
     [SerializeField] private float positionY = 0.0f;
 
-    [Header("Kružni raspored (180°)")]
-    [SerializeField] private float radius = 0.6f;     // Udaljenost dugmića od centra igrača
-    [SerializeField] private float arcAngle = 180f;   // Ugao luka (180 za polukrug)
+    [Header("Circular layout info")]
+    [SerializeField] private float radius = 0.6f;     //Udaljenost dugmadi od centra igraca
+    private float arcAngle = 120f;  //Ugao rasporedjivanja dugmadi
+    private float angleOffset = 15f;
 
     private CameraController cameraController;
 
     private void Awake()
     {
         cameraController = playerCamera.GetComponent<CameraController>();
+        hudPages.Add(HudButtonsPage0);
+        hudPages.Add(HudButtonsPage1);
     }
 
     private void Start()
     {
+        arcAngle = hudPages[currentPageIndex].Count * angleOffset;
+        ActivateCurrentPageButtons(hudPages[currentPageIndex]);
         ArrangeButtonsInArc();
     }
 
     private void OnValidate()
     {
-        if (HudButtons != null && HudButtons.Count > 0)
-        {
-            ArrangeButtonsInArc();
-        }
+        //if (HudButtons != null && HudButtons.Count > 0)
+        //{
+        //    ArrangeButtonsInArc();
+        //}
+
+        //if (hudPages[currentPageIndex] != null && hudPages.Count > 0)
+        //{
+        //    ArrangeButtonsInArc();
+        //}
     }
 
     public void ArrangeButtonsInArc()
     {
-        int count = HudButtons.Count;
+        List<GameObject> currentHudPage = hudPages[currentPageIndex];
+        int count = currentHudPage.Count;
         if (count == 0) return;
 
         float startAngle = (count == 1) ? 0f : -arcAngle / 2f;
@@ -46,7 +63,7 @@ public class HUDButtonsController : MonoBehaviour
 
         for (int i = 0; i < count; i++)
         {
-            if (HudButtons[i] == null) continue;
+            if (currentHudPage[i] == null) continue;
 
             float currentAngle = startAngle + (angleStep * i);
             float rad = currentAngle * Mathf.Deg2Rad;
@@ -54,7 +71,7 @@ public class HUDButtonsController : MonoBehaviour
             float x = Mathf.Sin(rad) * radius;
             float z = Mathf.Cos(rad) * radius;
 
-            HudButtons[i].transform.localPosition = new Vector3(x, 0f, z);
+            currentHudPage[i].transform.localPosition = new Vector3(x, 0f, z);
         }
     }
 
@@ -70,7 +87,7 @@ public class HUDButtonsController : MonoBehaviour
         //Rotacija HUD-a
         float headPitch = cameraController.GetHeadPitch();
        
-            Debug.Log(headPitch);
+        Debug.Log(headPitch);
         if (headPitch < hudResetPitchTreshold)
         {
             float playerY = playerCamera.transform.eulerAngles.y;
@@ -79,7 +96,7 @@ public class HUDButtonsController : MonoBehaviour
         }
 
         //Svako dugme HUD-a se rotira ka kameri
-        foreach (GameObject button in HudButtons)
+        foreach (GameObject button in hudPages[currentPageIndex])
         {
             if (button == null) continue;
 
@@ -88,4 +105,35 @@ public class HUDButtonsController : MonoBehaviour
         }
     }
 
+    private void DeactivateHudPageButtons(List<GameObject> hudButtonsPage)
+    {
+        foreach (GameObject hudButton in hudButtonsPage)
+        {
+            Interactable.DisableInteractable(hudButton);
+        }
+    }
+    private void ActivateCurrentPageButtons(List<GameObject> hudButtonsPage)
+    { 
+        foreach (GameObject hudButton in hudButtonsPage)
+        {
+            Interactable.EnableInteractable(hudButton);
+        }
+    }
+
+    public void ChangeHudToNextPage()
+    {
+        DeactivateHudPageButtons(hudPages[currentPageIndex]);
+        currentPageIndex += 1;
+        arcAngle = hudPages[currentPageIndex].Count * angleOffset;
+        ActivateCurrentPageButtons(hudPages[currentPageIndex]);
+        ArrangeButtonsInArc();
+    }
+    public void ChangeHutToPreviousPage()
+    {
+        DeactivateHudPageButtons(hudPages[currentPageIndex]);
+        currentPageIndex -= 1;
+        arcAngle = hudPages[currentPageIndex].Count * angleOffset;
+        ActivateCurrentPageButtons(hudPages[currentPageIndex]);
+        ArrangeButtonsInArc();
+    }
 }

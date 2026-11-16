@@ -6,7 +6,7 @@ public abstract class Interactable : MonoBehaviour
 {
 
     private bool isGazedAt = false;
-    private float gazeDuration = 0f;
+    protected float gazeDuration = 0f;
     [SerializeField] private float gazeLimitToInteract = 2.0f;
     [SerializeField] private float scaleMultiplier = 1.05f;
     [SerializeField] private bool isHudPart = true;
@@ -39,9 +39,25 @@ public abstract class Interactable : MonoBehaviour
         }
     }
 
+    protected virtual void OnDisable()
+    {
+        OnPointerExit();
+    }
+
     public void OnPointerEnter()
     {
         isGazedAt = true;
+    }
+
+    public static void DisableInteractable(GameObject interactable)
+    {
+        interactable.layer = LayerMask.NameToLayer("Ignore Raycast");
+        interactable.SetActive(false);
+    }
+    public static void EnableInteractable(GameObject interactable)
+    {
+        interactable.layer = LayerMask.NameToLayer("Interactive");
+        interactable.SetActive(true);
     }
     public void OnPointerExit()
     {

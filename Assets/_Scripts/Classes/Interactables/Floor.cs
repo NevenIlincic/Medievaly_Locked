@@ -5,24 +5,29 @@ using UnityEngine;
 public class Floor : Interactable
 {
     [SerializeField] private GameObject player;
+    [SerializeField] private Camera camera;
+    [SerializeField] private float headPitchActivationAngle = 50.0f;
     private Player playerInfoScript;
+    private CameraController cameraController;
 
     private void Awake()
     {
         base.Awake();
         playerInfoScript = player.GetComponent<Player>();
+        cameraController = camera.GetComponent<CameraController>();
     }
 
     protected override void Interact()
     {
-        if (playerInfoScript == null) { return; }
+        if (playerInfoScript == null || cameraController == null || cameraController.GetHeadPitch() >= headPitchActivationAngle) {
+            gazeDuration = 0f;
+            return; 
+        }
         if (playerInfoScript.hasValidTeleportPoint)
         {
             Vector3 teleportPoint = playerInfoScript.teleportPoint;
             Vector3 newPlayerPosition = new Vector3(teleportPoint.x, player.transform.position.y, teleportPoint.z);
             player.transform.position = newPlayerPosition;
-
-            Debug.Log("USPESNO TELEPORTOVAN!");
         }
     }
 
