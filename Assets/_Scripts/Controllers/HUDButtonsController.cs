@@ -11,8 +11,11 @@ public class HUDButtonsController : MonoBehaviour
     [Header("HUD Buttons Info")]
     [SerializeField] private List<GameObject> HudButtonsPage0;
     [SerializeField] private List<GameObject> HudButtonsPage1;
+    [SerializeField] private List<GameObject> trainHudButtons;
+
     private List<List<GameObject>> hudPages = new List<List<GameObject>>();
     [SerializeField] private int currentPageIndex = 1;
+    private int activePageIndex;
 
     [Header("Hud Position Info")]
     [SerializeField] private float hudResetPitchTreshold = 20.0f;
@@ -25,18 +28,29 @@ public class HUDButtonsController : MonoBehaviour
 
     private CameraController cameraController;
 
+    private void OnEnable()
+    {
+        InteractiveSignals.OnRailwayButtonPressed += ChangeToTrainHud;
+    }
+    private void OnDisable()
+    {
+        InteractiveSignals.OnRailwayButtonPressed -= ChangeToTrainHud;
+    }
+
     private void Awake()
     {
+        activePageIndex = currentPageIndex;
         cameraController = playerCamera.GetComponent<CameraController>();
         hudPages.Add(HudButtonsPage0);
         hudPages.Add(HudButtonsPage1);
+        hudPages.Add(trainHudButtons);
     }
 
     private void Start()
     {
         arcAngle = hudPages[currentPageIndex].Count * angleOffset;
         ActivateCurrentPageButtons(hudPages[currentPageIndex]);
-        ArrangeButtonsInArc();
+        ArrangeButtonsInArc(currentPageIndex);
     }
 
     private void OnValidate()
@@ -52,9 +66,9 @@ public class HUDButtonsController : MonoBehaviour
         //}
     }
 
-    public void ArrangeButtonsInArc()
+    public void ArrangeButtonsInArc(int pageIndex)
     {
-        List<GameObject> currentHudPage = hudPages[currentPageIndex];
+        List<GameObject> currentHudPage = hudPages[pageIndex];
         int count = currentHudPage.Count;
         if (count == 0) return;
 
@@ -87,7 +101,6 @@ public class HUDButtonsController : MonoBehaviour
         //Rotacija HUD-a
         float headPitch = cameraController.GetHeadPitch();
        
-        Debug.Log(headPitch);
         if (headPitch < hudResetPitchTreshold)
         {
             float playerY = playerCamera.transform.eulerAngles.y;
@@ -96,7 +109,7 @@ public class HUDButtonsController : MonoBehaviour
         }
 
         //Svako dugme HUD-a se rotira ka kameri
-        foreach (GameObject button in hudPages[currentPageIndex])
+        foreach (GameObject button in hudPages[activePageIndex])
         {
             if (button == null) continue;
 
@@ -124,16 +137,28 @@ public class HUDButtonsController : MonoBehaviour
     {
         DeactivateHudPageButtons(hudPages[currentPageIndex]);
         currentPageIndex += 1;
+        activePageIndex = currentPageIndex;
         arcAngle = hudPages[currentPageIndex].Count * angleOffset;
         ActivateCurrentPageButtons(hudPages[currentPageIndex]);
-        ArrangeButtonsInArc();
+        ArrangeButtonsInArc(currentPageIndex);
     }
     public void ChangeHutToPreviousPage()
     {
         DeactivateHudPageButtons(hudPages[currentPageIndex]);
         currentPageIndex -= 1;
+        activePageIndex = currentPageIndex;
         arcAngle = hudPages[currentPageIndex].Count * angleOffset;
         ActivateCurrentPageButtons(hudPages[currentPageIndex]);
-        ArrangeButtonsInArc();
+        ArrangeButtonsInArc(currentPageIndex);
+    }
+
+
+    private void ChangeToTrainHud()
+    {
+        int trainHudPageIndex = 2;
+        activePageIndex = trainHudPageIndex;
+        DeactivateHudPageButtons(hudPages[currentPageIndex]);
+        ActivateCurrentPageButtons(hudPages[trainHudPageIndex]);
+        ArrangeButtonsInArc(trainHudPageIndex);
     }
 }
