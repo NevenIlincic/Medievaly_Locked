@@ -35,7 +35,7 @@ using UnityEngine;
 public class CameraController : MonoBehaviour
 {
     [SerializeField] private float sensitivity = 3.0f;
-
+    
     // Start is called before the first frame update
     void Start()
     {
@@ -53,5 +53,10 @@ public class CameraController : MonoBehaviour
         // but rotating the camera up requires a negative rotation around the X axis.
         transform.eulerAngles += new Vector3(-mouseY * sensitivity, mouseX * sensitivity, 0f);
 #endif
+    }
+
+    public float GetHeadPitch()
+    {
+        return Mathf.DeltaAngle(0f, transform.localEulerAngles.x);
     }
 }

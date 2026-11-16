@@ -14,7 +14,6 @@ public class FlashlightButton : Interactable
 
     protected override void Interact()
     {
-        Debug.Log("INTEREAGUJE!");
         if (isEnabled)
         {
             TurnOff();

@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{36C6E6DC-2E43-6BBF-90AF-67313B96E2AC}</ProjectGuid>
+    <ProjectGuid>{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -72,7 +72,11 @@
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\ObjectController.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
     <Compile Include="Assets\_Scripts\LookToWalk.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\PlayerMovementController.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\Floor.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PlayerMoveButton.cs" />
     <Compile Include="Assets\_Scripts\CameraController.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\FloorController.cs" />
     <Compile Include="Assets\_Scripts\InputManager.cs" />
     <Compile Include="Assets\_Scripts\AudioManager.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Player.cs" />

@@ -16,7 +16,12 @@ public class HUDButtonsController : MonoBehaviour
     [SerializeField] private float radius = 0.6f;     // Udaljenost dugmića od centra igrača
     [SerializeField] private float arcAngle = 180f;   // Ugao luka (180 za polukrug)
 
+    private CameraController cameraController;
 
+    private void Awake()
+    {
+        cameraController = playerCamera.GetComponent<CameraController>();
+    }
 
     private void Start()
     {
@@ -63,7 +68,7 @@ public class HUDButtonsController : MonoBehaviour
         transform.position = hudPosition;
 
         //Rotacija HUD-a
-        float headPitch = GetHeadPitch();
+        float headPitch = cameraController.GetHeadPitch();
        
             Debug.Log(headPitch);
         if (headPitch < hudResetPitchTreshold)
@@ -83,8 +88,4 @@ public class HUDButtonsController : MonoBehaviour
         }
     }
 
-    private float GetHeadPitch()
-    {
-        return Mathf.DeltaAngle(0f, playerCamera.transform.localEulerAngles.x);
-    }
 }

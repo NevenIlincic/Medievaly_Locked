@@ -849,6 +849,53 @@ Transform:
   - {fileID: 953489721}
   m_Father: {fileID: 1808778528}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &424993055
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 424993057}
+  - component: {fileID: 424993056}
+  m_Layer: 0
+  m_Name: Floor Controller
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &424993056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424993055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7afef8be9ecdfd1489fa9ef9d3f1c803, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  floor: {fileID: 566583132}
+  floorLayerName: Floor
+  interactiveLayerName: Interactive
+--- !u!4 &424993057
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424993055}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.13179237, y: 0.33999544, z: -0.29072905}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &431298936
 GameObject:
   m_ObjectHideFlags: 0
@@ -1166,7 +1213,8 @@ GameObject:
   - component: {fileID: 566583135}
   - component: {fileID: 566583134}
   - component: {fileID: 566583133}
-  m_Layer: 0
+  - component: {fileID: 566583137}
+  m_Layer: 7
   m_Name: Plane
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1260,6 +1308,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &566583137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566583132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bc7e1a9e1b4d24cbec1a935f659427, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gazeLimitToInteract: 2
+  scaleMultiplier: 1.05
+  isHudPart: 0
+  player: {fileID: 907292807}
 --- !u!1 &665635591
 GameObject:
   m_ObjectHideFlags: 0
@@ -1531,9 +1595,9 @@ GameObject:
   - component: {fileID: 730051256}
   - component: {fileID: 730051255}
   - component: {fileID: 730051254}
-  - component: {fileID: 730051253}
+  - component: {fileID: 730051257}
   m_Layer: 6
-  m_Name: ButtonBackground (1)
+  m_Name: Move Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1555,22 +1619,6 @@ Transform:
   - {fileID: 997641983}
   m_Father: {fileID: 1808778528}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &730051253
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 730051251}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0d14e7f4e61b3340864d42a1107f3eb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gazeLimitToInteract: 1
-  scaleMultiplier: 1.25
-  isHudPart: 1
-  playerFlashlight: {fileID: 1886238061}
 --- !u!64 &730051254
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1643,6 +1691,23 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 730051251}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &730051257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730051251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd883c8b2ff6c514db3c16019ce57911, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gazeLimitToInteract: 1
+  scaleMultiplier: 1.25
+  isHudPart: 1
+  player: {fileID: 907292807}
+  floorControllerObject: {fileID: 424993055}
 --- !u!1 &730441111
 GameObject:
   m_ObjectHideFlags: 0
@@ -2348,6 +2413,7 @@ GameObject:
   - component: {fileID: 907292809}
   - component: {fileID: 907292813}
   - component: {fileID: 907292814}
+  - component: {fileID: 907292815}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -2560,6 +2626,24 @@ MonoBehaviour:
   gazeLimitToInteract: 2
   scaleMultiplier: 1.25
   isHudPart: 1
+--- !u!114 &907292815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 907292807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 148c794f199b15c4dbfd83e8700c2784, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxTeleportDistance: 10
+  headPitchActivationAngle: 50
+  floorLayer:
+    serializedVersion: 2
+    m_Bits: 192
+  playerCamera: {fileID: 959308592}
 --- !u!1 &927395721
 GameObject:
   m_ObjectHideFlags: 0
@@ -3092,7 +3176,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 363d6cac31f128647a4a05d28e0990dd, type: 2}
+  - {fileID: 2100000, guid: 542272672f76c9f41aaa61dd2e85ca78, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5886,3 +5970,4 @@ SceneRoots:
   - {fileID: 524673368}
   - {fileID: 782129043}
   - {fileID: 1808778528}
+  - {fileID: 424993057}

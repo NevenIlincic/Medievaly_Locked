@@ -13,7 +13,7 @@ public abstract class Interactable : MonoBehaviour
     private Vector3 initialScale;
  
 
-    private void Awake()
+    protected void Awake()
     {
         initialScale = transform.localScale;
     }
@@ -24,6 +24,7 @@ public abstract class Interactable : MonoBehaviour
         if (!isGazedAt) return;
         gazeDuration += Time.deltaTime;
 
+        //Skaliranje samo HUD dugmadi
         if (isHudPart)
         {
             float progress = Mathf.Clamp01(gazeDuration / gazeLimitToInteract);
