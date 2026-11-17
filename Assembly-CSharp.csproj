@@ -60,7 +60,6 @@
     <Analyzer Include="D:\Programi\Unity\Editor Installs\2022.3.62f3\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\StopTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Controllers\HUDButtonsController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\FlashlightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\InteractionTriggerZone.cs" />
@@ -71,8 +70,10 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\LightSwitch.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\GraphicsAPITextController.cs" />
     <Compile Include="Assets\_Scripts\Utilities\Singleton.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\ExitTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Controllers\RailwayController.cs" />
     <Compile Include="Assets\_Scripts\Billboard.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\StopTrainButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\CardboardStartup.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\ObjectController.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
@@ -83,13 +84,13 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PlayerMoveButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\RailwayButton.cs" />
     <Compile Include="Assets\_Scripts\CameraController.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\StartTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Controllers\FloorController.cs" />
     <Compile Include="Assets\_Scripts\InputManager.cs" />
     <Compile Include="Assets\_Scripts\AudioManager.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Player.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitApplicationButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\VrModeController.cs" />
-    <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\StartTrainButton.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />

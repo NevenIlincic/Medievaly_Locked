@@ -13,6 +13,7 @@ public class Player : Interactable
     public Vector3 teleportPoint { get; private set; }
 
     public Vector3 railwayStartPoint { get; private set; }
+
     private void Awake()
     {
         Spline railwayPath = railwayPathContainer.Spline;
@@ -37,12 +38,22 @@ public class Player : Interactable
 
     public void SetValidTeleportPoint(Vector3 newTeleportPoint)
     {
-        teleportPoint = newTeleportPoint;
+        SetTeleportationPoint(newTeleportPoint);
         hasValidTeleportPoint = true;
+    }
+
+    public void SetTeleportationPoint(Vector3 newTeleportPoint)
+    {
+        teleportPoint = newTeleportPoint;
     }
 
     public void SetNonValidTeleportPoint()
     {
         hasValidTeleportPoint = false;
+    }
+
+    public void SetRailwayStartPoint(Vector3 newRailwayStartPoint)
+    {
+        railwayStartPoint = newRailwayStartPoint;
     }
 }

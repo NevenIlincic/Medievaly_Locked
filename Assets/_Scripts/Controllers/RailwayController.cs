@@ -7,24 +7,25 @@ using UnityEngine.Splines;
 public class RailwayController : MonoBehaviour
 {
     [SerializeField] private GameObject player;
+    [SerializeField] private GameObject trainEnterButton;
     [SerializeField] private GameObject trainPlaceholder;
+    [SerializeField] private GameObject hudControllerObject;
+    //[SerializeField] private GameObject[] trainButtons;
 
+    //Scripts
     private Player playerInfoScript;
-    private PositionConstraint playerPositionConstraint;
+    private RailwayButton trainEnterButtonScript;
+    private HUDButtonsController hudButtonsController;
     private SplineAnimate splineAnimate;
 
     private bool isPlayerOnTrain = false;
     private void Awake()
     {
-        if (player != null)
-        {
-            playerInfoScript = player.GetComponent<Player>();
-            playerPositionConstraint = player.GetComponent<PositionConstraint>();
-        }
-        if (trainPlaceholder != null)
-        {
-            splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
-        }
+        playerInfoScript = player.GetComponent<Player>();
+        splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
+        hudButtonsController = hudControllerObject.GetComponent<HUDButtonsController>();
+        trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
+        
     }
 
     private void LateUpdate()
@@ -38,6 +39,7 @@ public class RailwayController : MonoBehaviour
         InteractiveSignals.OnRailwayButtonPressed += MovePlayerOnRailway;
         InteractiveSignals.OnTrainStart += StartTrain;
         InteractiveSignals.OnTrainStop += StopTrain;
+        InteractiveSignals.OnTrainExit += ExitTrain;
     }
 
     private void OnDisable()
@@ -45,15 +47,17 @@ public class RailwayController : MonoBehaviour
         InteractiveSignals.OnRailwayButtonPressed -= MovePlayerOnRailway;
         InteractiveSignals.OnTrainStart -= StartTrain;
         InteractiveSignals.OnTrainStop -= StopTrain;
+        InteractiveSignals.OnTrainExit -= ExitTrain;
     }
     private void MovePlayerOnRailway()
     {
-        player.transform.position = trainPlaceholder.transform.position;
-        playerPositionConstraint.constraintActive = true;
+        trainEnterButtonScript.SetCanPress(false);
+        playerInfoScript.SetTeleportationPoint(player.transform.position);
+        //player.transform.position = trainPlaceholder.transform.position;
+        isPlayerOnTrain = true;
+        hudButtonsController.DeactivateCurrentHudButtons();
+        //Debug.Log($"PRE TELEPORTOVANJA: {playerInfoScript.teleportPoint}");
     }
-
-
-
     private void StartTrain()
     {
         if (splineAnimate != null)
@@ -67,5 +71,16 @@ public class RailwayController : MonoBehaviour
         {
             splineAnimate.Pause();
         }
+    }
+
+    private void ExitTrain()
+    {
+        StopTrain();
+        isPlayerOnTrain = false;
+        player.transform.position = playerInfoScript.teleportPoint;
+        trainEnterButtonScript.SetCanPress(true);
+        hudButtonsController.ActivateCurrentHudButtons();
+        //Debug.Log("POSLE OVDE!");
+       // Debug.Log($"POZICIJA IGRACA: {player.transform.position}");
     }
 }
