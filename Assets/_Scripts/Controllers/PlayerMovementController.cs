@@ -27,7 +27,7 @@ public class PlayerMovementController : MonoBehaviour
     {
       
         if (!playerInfoScript.isWalkModeActivated) {
-            playerInfoScript.SetNonValidTeleportPoint();
+            //playerInfoScript.SetNonValidTeleportPoint();
             return; 
         }
         if (cameraController.GetHeadPitch() >= headPitchActivationAngle) { 

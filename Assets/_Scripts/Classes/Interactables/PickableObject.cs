@@ -35,8 +35,26 @@ public class PickableObject : Interactable
         transform.localPosition = Vector3.zero;
         transform.localRotation = Quaternion.identity;
         transform.localScale = initialScale * scaleMultiplier;
-        InteractiveSignals.TriggerOnObjectPickedUp();
+        InteractiveSignals.TriggerOnObjectPickedUp(gameObject);
 
+    }
+
+    public void PutObjectDown()
+    {
+        Vector3 placePoint = playerInfoScript.placePoint;
+        float placePointY = playerInfoScript.carryingObject.transform.position.y;
+        Vector3 newObjectPosition = new Vector3(placePoint.x, placePointY, placePoint.z);
+
+        gameObject.transform.SetParent(null);
+        gameObject.transform.position = newObjectPosition;
+        gameObject.transform.rotation = player.transform.rotation;
+        gameObject.transform.localScale = initialScale;
+        
+        boxCollider.enabled = true;
+
+        playerInfoScript.SetIsCarryingObject(false);
+
+        InteractiveSignals.TriggerOnObjectPutDown();
     }
 
 }

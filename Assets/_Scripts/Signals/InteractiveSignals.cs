@@ -32,7 +32,7 @@ public static class InteractiveSignals
     public static event Action OnPlayerPuttingDownModeActivated;
     public static event Action OnPlayerPuttingDownModeDeactivated;
     //Object picked up
-    public static event Action OnObjectPickedUp;
+    public static event Action<GameObject> OnObjectPickedUp;
     //Object put down
     public static event Action OnObjectPutDown;
     //public static event Action OnPlayerPuttingDown
@@ -41,7 +41,7 @@ public static class InteractiveSignals
     public static void TriggerOnPlayerCarryingModeDeactivated() => OnPlayerCarryingModeDeactivated?.Invoke();
     public static void TriggerOnPlayerPuttingDownModeActivated() => OnPlayerPuttingDownModeActivated?.Invoke();
     public static void TriggerOnPLayerPuttingDownModeDeactivated() => OnPlayerPuttingDownModeDeactivated?.Invoke();
-    public static void TriggerOnObjectPickedUp() => OnObjectPickedUp?.Invoke();
+    public static void TriggerOnObjectPickedUp(GameObject pickedObject) => OnObjectPickedUp?.Invoke(pickedObject);
     public static void TriggerOnObjectPutDown() => OnObjectPutDown?.Invoke();
     //////
 

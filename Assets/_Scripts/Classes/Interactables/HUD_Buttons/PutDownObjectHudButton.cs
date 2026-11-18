@@ -75,7 +75,7 @@ public class PutDownObjectHudButton : Interactable
         floorController = floorControllerObject.GetComponent<FloorController>();
     }
     
-    private void OnObjectPickedUp()
+    private void OnObjectPickedUp(GameObject pickedObject)
     {
         isObjectPickedUp = true;
         isVisible = true;
@@ -86,6 +86,7 @@ public class PutDownObjectHudButton : Interactable
     {
         isObjectPickedUp = false;
         isVisible = false;
+        playerInfoScript.DeactivatePuttingDownMode();
         CheckShouldRender();
         gameObject.SetActive(false);
     }

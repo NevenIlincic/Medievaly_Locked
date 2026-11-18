@@ -7,15 +7,23 @@ public class Player : Interactable
 {
     [SerializeField] private SplineContainer railwayPathContainer;
 
+    //Modes
     public bool isWalkModeActivated { get; private set; } = false;
     public bool isCarryingModeActivated { get; private set; } = false;
     public bool isPuttingDownModeActivated { get; private set; } = false;
     public bool isCarryingObject { get; private set; } = false;
 
+    //Points
+    public bool hasValidPlacePoint { get; private set; } = false;
+    public Vector3 placePoint { get; private set; } 
+
     public bool hasValidTeleportPoint { get; private set; } = false;
     public Vector3 teleportPoint { get; private set; }
 
     public Vector3 railwayStartPoint { get; private set; }
+
+    //Other
+    public GameObject? carryingObject;
 
     //private void Awake()
     //{
@@ -24,6 +32,16 @@ public class Player : Interactable
     //    Vector3 localStartPoint = (Vector3)railwayPath[0].Position;
     //    railwayStartPoint = railwayPathContainer.transform.TransformPoint(localStartPoint);
     //}
+    protected override void Awake()
+    {
+        InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
+        InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+    }
+    private void OnDestroy()
+    {
+        InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
+        InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+    }
 
     private void Start()
     {
@@ -61,6 +79,7 @@ public class Player : Interactable
     }
     public void DeactivatePuttingDownMode()
     {
+        SetNonValidPlacePoint();
         isPuttingDownModeActivated = false;
     }
 
@@ -90,6 +109,31 @@ public class Player : Interactable
     {
         railwayStartPoint = newRailwayStartPoint;
     }
+    ///Placing objects
+    public void SetValidPlacePoint(Vector3 newPlacePoint)
+    {
+        SetPlacingPoint(newPlacePoint);
+        hasValidPlacePoint = true;
+    }
 
+    public void SetPlacingPoint(Vector3 newPlacePoint)
+    {
+        placePoint = newPlacePoint;
+    }
+
+    public void SetNonValidPlacePoint()
+    {
+        hasValidPlacePoint = false;
+    }
+
+    private void OnObjectPickedUp(GameObject pickedObject)
+    {
+        carryingObject = pickedObject;
+    }
+    private void OnObjectPutDown()
+    {
+        DeactivatePuttingDownMode();
+        carryingObject = null;
+    }
 
 }

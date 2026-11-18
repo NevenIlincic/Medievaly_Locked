@@ -6,8 +6,18 @@ public class FloorController : MonoBehaviour
 {
     [SerializeField] private GameObject floor;
     [SerializeField] private GameObject teleportMarker;
+    [SerializeField] private GameObject placeMarker;
     [SerializeField] private string floorLayerName = "Floor";
     [SerializeField] private string interactiveLayerName = "Interactive";
+
+    private void Awake()
+    {
+        InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+    }
+    private void OnDestroy()
+    {
+        InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+    }
 
     private void Start()
     {
@@ -15,15 +25,25 @@ public class FloorController : MonoBehaviour
         {
             teleportMarker.SetActive(false);
         }
+        if (placeMarker != null)
+        {
+            placeMarker.SetActive(false);
+        }
     }
 
     public void ChangeToFloorLayerMask()
     {
         floor.layer = LayerMask.NameToLayer(floorLayerName);
         teleportMarker.SetActive(false);
+        placeMarker.SetActive(false);
     }
     public void ChangeToInteractiveLayerMask()
     {
         floor.layer = LayerMask.NameToLayer(interactiveLayerName);
+    }
+
+    public void OnObjectPutDown()
+    {
+        ChangeToFloorLayerMask();
     }
 }

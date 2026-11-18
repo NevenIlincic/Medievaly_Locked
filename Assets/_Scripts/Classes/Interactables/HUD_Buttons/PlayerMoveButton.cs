@@ -28,6 +28,7 @@ public class PlayerMoveButton : Interactable
     {
         InteractiveSignals.OnPlayerPuttingDownModeActivated -= DeactivateButton;
         InteractiveSignals.OnPlayerPuttingDownModeDeactivated -= ActivateButton;
+        InteractiveSignals.OnObjectPutDown -= ActivateButton;
     }
     protected override void OnDisable()
     {
@@ -39,6 +40,7 @@ public class PlayerMoveButton : Interactable
         base.Awake();
         InteractiveSignals.OnPlayerPuttingDownModeActivated += DeactivateButton;
         InteractiveSignals.OnPlayerPuttingDownModeDeactivated += ActivateButton;
+        InteractiveSignals.OnObjectPutDown += ActivateButton;
     }
 
     protected override void Start()

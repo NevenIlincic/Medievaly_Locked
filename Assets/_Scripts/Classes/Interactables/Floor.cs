@@ -22,6 +22,14 @@ public class Floor : Interactable
         cameraController = camera.GetComponent<CameraController>();
     }
 
+    private void LateUpdate()
+    {
+        if (cameraController.GetHeadPitch() >= headPitchActivationAngle)
+        {
+            gazeDuration = 0f;
+        }
+    }
+
     protected override void Interact()
     {
         if (playerInfoScript == null || cameraController == null || cameraController.GetHeadPitch() >= headPitchActivationAngle) {
@@ -33,6 +41,19 @@ public class Floor : Interactable
             Vector3 teleportPoint = playerInfoScript.teleportPoint;
             Vector3 newPlayerPosition = new Vector3(teleportPoint.x, player.transform.position.y, teleportPoint.z);
             player.transform.position = newPlayerPosition;
+        }
+        else if (playerInfoScript.hasValidPlacePoint && playerInfoScript.carryingObject != null)
+        {
+            PutObjectDown(playerInfoScript.carryingObject);
+        }
+    }
+
+    private void PutObjectDown(GameObject carryingObject)
+    {
+        PickableObject carryingObjectScript = carryingObject.GetComponent<PickableObject>();
+        if (carryingObjectScript != null)
+        {
+            carryingObjectScript.PutObjectDown();
         }
     }
 

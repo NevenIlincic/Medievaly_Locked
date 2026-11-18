@@ -92,9 +92,10 @@ public class PickUpObjectHudButton : Interactable
         InteractiveSignals.TriggerOnPlayerCarryingModeDeactivated();
     }
  
-    private void OnObjectPickedUp()
+    private void OnObjectPickedUp(GameObject pickedObject)
     {
         isVisible = false;
+        playerInfoScript.DeactivateCarryingMode();
         CheckShouldRender();
     }
     private void OnObjectPutDown()
