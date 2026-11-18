@@ -116,4 +116,7 @@ Library\Bee\artifacts\mvdfrm\UnityEngine.VirtualTexturingModule.dll_CA9C1C200109
 Library\Bee\artifacts\mvdfrm\UnityEngine.VRModule.dll_5A27124EF369DABA.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEngine.WindModule.dll_56B01FA871EE0716.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEngine.XRModule.dll_8CE5D5537CA42818.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Android.Gradle.dll_B0C1D2688C3F286A.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Android.GradleProject.dll_E4847763B5ED9BEB.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Android.Types.dll_B3C4C8B418D5AD72.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.VisualScripting.Antlr3.Runtime.dll_FBC62C826EB2B4B0.mvfrm

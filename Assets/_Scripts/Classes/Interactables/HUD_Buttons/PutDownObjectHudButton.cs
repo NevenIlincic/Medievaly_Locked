@@ -1,0 +1,92 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+[RequireComponent(typeof(GameObject))]
+public class PutDownObjectHudButton : Interactable
+{
+    [SerializeField] private GameObject player;
+    [SerializeField] private GameObject floorControllerObject;
+
+    private Player playerInfoScript;
+    private FloorController floorController;
+  
+
+    private bool isObjectPickedUp = false;
+    protected override void Interact()
+    {
+        if (playerInfoScript == null || !isObjectPickedUp) { return; }
+        if (playerInfoScript.isPuttingDownModeActivated)
+        {
+            DeactivatePuttingDownMode();
+        }
+        else
+        {
+            ActivatePuttingDownMode();
+        }
+    }
+
+    private void ActivatePuttingDownMode()
+    {
+        floorController.ChangeToInteractiveLayerMask();
+        playerInfoScript.ActivatePuttingDownMode();
+        InteractiveSignals.TriggerOnPlayerPuttingDownModeActivated();
+    }
+    private void DeactivatePuttingDownMode()
+    {
+        floorController.ChangeToFloorLayerMask();
+        playerInfoScript.DeactivatePuttingDownMode();
+        InteractiveSignals.TriggerOnPLayerPuttingDownModeDeactivated();
+    }
+
+    protected override void Awake()
+    {
+        base.Awake();
+        isVisible = false;
+        InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
+        InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+    }
+
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        //InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
+        //InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+        CheckShouldRender();
+
+    }
+    private void OnDestroy()
+    {
+        InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
+        InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+    }
+    protected override void OnDisable()
+    {
+        base.OnDisable();
+        //InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
+        //InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+
+    }
+
+    protected override void Start()
+    {
+        base.Start();
+        playerInfoScript = player.GetComponent<Player>();
+        floorController = floorControllerObject.GetComponent<FloorController>();
+    }
+    
+    private void OnObjectPickedUp()
+    {
+        isObjectPickedUp = true;
+        isVisible = true;
+        CheckShouldRender();
+        gameObject.SetActive(true);
+    }
+    private void OnObjectPutDown()
+    {
+        isObjectPickedUp = false;
+        isVisible = false;
+        CheckShouldRender();
+        gameObject.SetActive(false);
+    }
+}

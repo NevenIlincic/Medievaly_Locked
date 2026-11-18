@@ -15,7 +15,8 @@ public class PlayerMovementController : MonoBehaviour
 
     private Player playerInfoScript;
 
-    private void Awake()
+ 
+    private void Start()
     {
         playerInfoScript = GetComponent<Player>();
         cameraController = playerCamera.GetComponent<CameraController>();
@@ -24,7 +25,11 @@ public class PlayerMovementController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!playerInfoScript.isWalkModeActivated) { return; }
+      
+        if (!playerInfoScript.isWalkModeActivated) {
+            playerInfoScript.SetNonValidTeleportPoint();
+            return; 
+        }
         if (cameraController.GetHeadPitch() >= headPitchActivationAngle) { 
             teleportMarker.SetActive(false);
             return; 

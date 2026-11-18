@@ -4,18 +4,33 @@ using UnityEngine;
 
 public abstract class Interactable : MonoBehaviour
 {
+    [SerializeField] private GameObject buttonIconObject;
+    private Renderer buttonIconRenderer;
+    private MeshCollider collider;
 
     private bool isGazedAt = false;
     protected float gazeDuration = 0f;
     [SerializeField] private float gazeLimitToInteract = 2.0f;
-    [SerializeField] private float scaleMultiplier = 1.05f;
+    [SerializeField] protected float scaleMultiplier = 1.05f;
     [SerializeField] private bool isHudPart = true;
-    private Vector3 initialScale;
+
+    protected bool isPickable = false;
+    protected bool isVisible = true;
+    protected Vector3 initialScale;
  
 
-    protected void Awake()
+    protected virtual void Awake()
     {
         initialScale = transform.localScale;
+        if (buttonIconObject == null) { return; }
+        collider = GetComponent<MeshCollider>();
+        buttonIconRenderer = buttonIconObject.GetComponent<Renderer>();
+
+    }
+
+    protected virtual void Start()
+    {
+
     }
 
     // Update is called once per frame
@@ -37,6 +52,10 @@ public abstract class Interactable : MonoBehaviour
             gazeDuration = 0f;
             Interact();
         }
+    }
+
+    protected virtual void OnEnable()
+    {
     }
 
     protected virtual void OnDisable()
@@ -62,9 +81,28 @@ public abstract class Interactable : MonoBehaviour
     public void OnPointerExit()
     {
         isGazedAt = false;
-        transform.localScale = initialScale;
         gazeDuration = 0f;
+
+        if (!isPickable)
+        {
+            transform.localScale = initialScale;
+        }
     }
 
     protected abstract void Interact();
+
+    protected void CheckShouldRender()
+    {
+        if (buttonIconObject == null) { return; }
+        if (!isVisible)
+        {
+            collider.enabled = false;
+            buttonIconRenderer.enabled = false;
+        }
+        else
+        {
+            collider.enabled = true;
+            buttonIconRenderer.enabled = true;
+        }
+    }
 }

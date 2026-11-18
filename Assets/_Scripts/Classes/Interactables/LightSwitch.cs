@@ -25,10 +25,12 @@ public class LightSwitch : Interactable
     {
         isLightOn = true;
         pointLight.enabled = true;
+        InteractiveSignals.TriggerOnLightTurnedOn();
     }
     private void TurnLightOff()
     {
         isLightOn = false;
         pointLight.enabled = false;
+        InteractiveSignals.TriggerOnLightTurnedOff();
     }
 }

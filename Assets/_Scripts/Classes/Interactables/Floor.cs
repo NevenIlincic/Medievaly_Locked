@@ -10,9 +10,14 @@ public class Floor : Interactable
     private Player playerInfoScript;
     private CameraController cameraController;
 
-    private void Awake()
+    protected override void Awake()
     {
         base.Awake();
+    }
+
+    protected override void Start()
+    {
+        base.Start();
         playerInfoScript = player.GetComponent<Player>();
         cameraController = camera.GetComponent<CameraController>();
     }

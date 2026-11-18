@@ -5,7 +5,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639304554927903617
+      ticks: 639305515255755700
     m_Hash: 519445445
   m_LockFileStatus:
     m_FilePath: D:/Fakultet/Master/Sistemi Virtuelne Realnosti/Sistemi_Virtuelne_Realnosti_1/Packages/packages-lock.json
@@ -13,7 +13,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639304554927972926
+      ticks: 639305515271200348
     m_Hash: 4048118152
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}

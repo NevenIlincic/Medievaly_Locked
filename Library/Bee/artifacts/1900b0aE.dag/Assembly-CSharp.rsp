@@ -116,6 +116,7 @@
 -define:ENABLE_TERRAIN
 -define:ENABLE_TILEMAP
 -define:ENABLE_TIMELINE
+-define:ENABLE_INPUT_SYSTEM
 -define:ENABLE_LEGACY_INPUT_MANAGER
 -define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
 -define:CSHARP_7_OR_LATER
@@ -325,6 +326,9 @@
 -r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
 -r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
 -r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
+-r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Gradle.dll"
+-r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.GradleProject.dll"
+-r:"D:/Programi/Unity/Editor Installs/2022.3.62f3/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Types.dll"
 -r:"Library/PackageCache/com.unity.testtools.codecoverage@1.2.6/lib/ReportGenerator/ReportGeneratorMerged.dll"
 -r:"Library/PackageCache/com.unity.visualscripting@1.9.4/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
 -r:"Library/Bee/artifacts/1900b0aE.dag/Google.XR.Cardboard.Editor.ref.dll"
@@ -378,17 +382,23 @@
 "Assets/_Scripts/Classes/Interactables/HUD_Buttons/ExitApplicationButton.cs"
 "Assets/_Scripts/Classes/Interactables/HUD_Buttons/FlashlightButton.cs"
 "Assets/_Scripts/Classes/Interactables/HUD_Buttons/NextHudPageButton.cs"
+"Assets/_Scripts/Classes/Interactables/HUD_Buttons/PickUpObjectHudButton.cs"
 "Assets/_Scripts/Classes/Interactables/HUD_Buttons/PlayerMoveButton.cs"
 "Assets/_Scripts/Classes/Interactables/HUD_Buttons/PreviousHudPageButton.cs"
+"Assets/_Scripts/Classes/Interactables/HUD_Buttons/PutDownObjectHudButton.cs"
+"Assets/_Scripts/Classes/Interactables/HUD_Buttons/RecenterHudButton.cs"
 "Assets/_Scripts/Classes/Interactables/Interactable.cs"
 "Assets/_Scripts/Classes/Interactables/LightSwitch.cs"
+"Assets/_Scripts/Classes/Interactables/PickableObject.cs"
 "Assets/_Scripts/Classes/Interactables/Player.cs"
 "Assets/_Scripts/Classes/Interactables/RailwayButton.cs"
 "Assets/_Scripts/Classes/Interactables/StartTrainButton.cs"
 "Assets/_Scripts/Classes/Interactables/StopTrainButton.cs"
 "Assets/_Scripts/Classes/InteractionTriggerZone.cs"
+"Assets/_Scripts/Controllers/DarkBalloonsController.cs"
 "Assets/_Scripts/Controllers/FloorController.cs"
 "Assets/_Scripts/Controllers/HUDButtonsController.cs"
+"Assets/_Scripts/Controllers/LightBalloonsController.cs"
 "Assets/_Scripts/Controllers/PlayerMovementController.cs"
 "Assets/_Scripts/Controllers/RailwayController.cs"
 "Assets/_Scripts/InputManager.cs"

@@ -10,8 +10,45 @@ public static class InteractiveSignals
     public static event Action OnTrainStart;
     public static event Action OnTrainStop;
     public static event Action OnTrainExit;
+
     public static void TriggerOnRailwayButtonPressed() => OnRailwayButtonPressed?.Invoke();
     public static void TriggerOnTrainStart() => OnTrainStart?.Invoke();
     public static void TriggerOnTrainStop() => OnTrainStop?.Invoke();
     public static void TriggerOnTrainExit() => OnTrainExit?.Invoke();
+
+    ///Light Switch Signals
+    public static event Action OnLightTurnedOn;
+    public static event Action OnLightTurnedOff;
+
+    public static void TriggerOnLightTurnedOn() => OnLightTurnedOn?.Invoke();
+    public static void TriggerOnLightTurnedOff() => OnLightTurnedOff?.Invoke();
+
+
+    ///////Pickable objects
+    //Carrying Mode
+    public static event Action OnPlayerCarryingModeActivated;
+    public static event Action OnPlayerCarryingModeDeactivated;
+    //Putting down mode
+    public static event Action OnPlayerPuttingDownModeActivated;
+    public static event Action OnPlayerPuttingDownModeDeactivated;
+    //Object picked up
+    public static event Action OnObjectPickedUp;
+    //Object put down
+    public static event Action OnObjectPutDown;
+    //public static event Action OnPlayerPuttingDown
+    
+    public static void TriggerOnPlayerCarryingModeActivated() => OnPlayerCarryingModeActivated?.Invoke();
+    public static void TriggerOnPlayerCarryingModeDeactivated() => OnPlayerCarryingModeDeactivated?.Invoke();
+    public static void TriggerOnPlayerPuttingDownModeActivated() => OnPlayerPuttingDownModeActivated?.Invoke();
+    public static void TriggerOnPLayerPuttingDownModeDeactivated() => OnPlayerPuttingDownModeDeactivated?.Invoke();
+    public static void TriggerOnObjectPickedUp() => OnObjectPickedUp?.Invoke();
+    public static void TriggerOnObjectPutDown() => OnObjectPutDown?.Invoke();
+    //////
+
+    //Player Move Signals
+    public static event Action OnPlayerWalkModeActivated;
+    public static event Action OnPlayerWalkModeDeactivated;
+
+    public static void TriggerOnPlayerWalkModeActivated() => OnPlayerWalkModeActivated?.Invoke();
+    public static void TriggerOnPLayerWalkModeDeactivated() => OnPlayerWalkModeDeactivated?.Invoke();
 }

@@ -56,34 +56,34 @@ public class InputManager : MonoBehaviour
 
         // Listens for user input to (re)bind an action to a specific key
         // and stores that binding persistently between sessions.
-        RegisterActionButton();
+        //RegisterActionButton();
 
         // Checks whether the previously registered input was performed
         // and triggers the corresponding action if detected.
-        ReadInput();
+       // ReadInput();
     }
 
-    private static void ReadInput()
-    {
-        if (Input.GetKeyDown((KeyCode)PlayerPrefs.GetInt("Action Button")))
-        {
-            Debug.Log("Action Performed");
-            Api.Recenter();
-        }
-    }
+    //private static void ReadInput()
+    //{
+    //    if (Input.GetKeyDown((KeyCode)PlayerPrefs.GetInt("Action Button")))
+    //    {
+    //        Debug.Log("Action Performed");
+    //        Api.Recenter();
+    //    }
+    //}
 
-    private static void RegisterActionButton()
-    {
-        if (Input.anyKeyDown)
-        {
-            foreach (KeyCode keyCode in System.Enum.GetValues(typeof(KeyCode)))
-            {
-                if (Input.GetKeyDown(keyCode))
-                {
-                    Debug.Log(keyCode);
-                    PlayerPrefs.SetInt("Action Button", (int)keyCode);
-                }
-            }
-        }
-    }
+    //private static void RegisterActionButton()
+    //{
+    //    if (Input.anyKeyDown)
+    //    {
+    //        foreach (KeyCode keyCode in System.Enum.GetValues(typeof(KeyCode)))
+    //        {
+    //            if (Input.GetKeyDown(keyCode))
+    //            {
+    //                Debug.Log(keyCode);
+    //                PlayerPrefs.SetInt("Action Button", (int)keyCode);
+    //            }
+    //        }
+    //    }
+    //}
 }
