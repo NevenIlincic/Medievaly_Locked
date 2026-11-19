@@ -67,6 +67,7 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\FlashlightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\InteractionTriggerZone.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\NextHudPageButton.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\CodePanelButton.cs" />
     <Compile Include="Assets\_Scripts\LightController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Interactable.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PreviousHudPageButton.cs" />

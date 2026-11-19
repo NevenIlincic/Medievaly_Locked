@@ -109,6 +109,7 @@ public class CodePanelController : MonoBehaviour
         }
         if (digit >= 0 && digit <= 9)
         {
+            Debug.Log($"CIFRA: {digit}");
             if (enteredDigits < panelDigits.Length)
             {
                 panelDigitsRenderers[enteredDigits].sprite = exitCodeController.GetDigitSpriteOfValue(digit);
@@ -144,6 +145,7 @@ public class CodePanelController : MonoBehaviour
             if (enteredDigitsList[i] != actualCode[i])
             {
                 Debug.Log("POGRESNO!");
+                return;
             }
         }
         Debug.Log("IZASAO!");

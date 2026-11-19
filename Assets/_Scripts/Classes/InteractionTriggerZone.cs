@@ -6,6 +6,9 @@ public class InteractionTriggerZone : MonoBehaviour
 {
     [SerializeField] private string ignoreRaycastLayer = "Ignore Raycast";
     [SerializeField] private string interactiveLayer = "Interactive";
+    [SerializeField] private bool propagateToChildren = false;
+    [SerializeField] private bool changeParentLayer = true;
+
     private GameObject parentObject;
 
     private void Awake()
@@ -15,11 +18,40 @@ public class InteractionTriggerZone : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        parentObject.layer = LayerMask.NameToLayer(interactiveLayer);
+        if (other.CompareTag("Player"))
+        {
+            if (changeParentLayer)
+            {
+                parentObject.layer = LayerMask.NameToLayer(interactiveLayer);
+            }
+            if (propagateToChildren)
+            {
+                ChangeLayerInChildren(parentObject, interactiveLayer);
+            }
+        }
     }
 
     private void OnTriggerExit(Collider other)
     {
-        parentObject.layer = LayerMask.NameToLayer(ignoreRaycastLayer);
+        if (other.CompareTag("Player"))
+        {
+            if (changeParentLayer)
+            {
+                parentObject.layer = LayerMask.NameToLayer(ignoreRaycastLayer);
+            }
+            if (propagateToChildren)
+            {
+                ChangeLayerInChildren(parentObject, ignoreRaycastLayer);
+            }
+        }
+    }
+
+    private void ChangeLayerInChildren(GameObject parent, string layerName)
+    {
+        foreach (Transform child in parent.GetComponentsInChildren<Transform>())
+        {
+            if (child.CompareTag("Trigger_Zone")) { continue; }
+            child.gameObject.layer = LayerMask.NameToLayer(layerName);
+        }
     }
 }
