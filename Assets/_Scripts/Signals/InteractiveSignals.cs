@@ -58,4 +58,8 @@ public static class InteractiveSignals
     public static event Action<int[]> OnCodeConfirmButtonPressed;
     public static void TriggerOnPickablePutOnRightSpot() => OnPickablePutOnRightSpot?.Invoke();
     public static void TriggerOnCodeConfirmButtonPressed(int[] codeNumbers) => OnCodeConfirmButtonPressed?.Invoke(codeNumbers);
+
+    //Code Panel Signals
+    public static event Action<int> OnPanelCodeButtonPressed;
+    public static void TriggerOnPanelCodeButtonPressed(int digit) => OnPanelCodeButtonPressed?.Invoke(digit);
 }

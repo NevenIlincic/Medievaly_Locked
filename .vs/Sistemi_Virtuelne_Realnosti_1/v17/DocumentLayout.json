@@ -3,11 +3,23 @@
   "WorkspaceRootPath": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\codepanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\codepanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\place spot\\placespot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\signals\\interactivesignals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\signals\\interactivesignals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\floorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\floorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\place spot\\placespot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\place spot\\placespot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,20 +42,59 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InteractiveSignals.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwD8AAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T18:27:40.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FloorController.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\FloorController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\FloorController.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\FloorController.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Controllers\\FloorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T18:27:09.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CodePanelController.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\CodePanelController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\CodePanelController.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\CodePanelController.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Controllers\\CodePanelController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA+wCYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T18:25:14.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "ExitCodeController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAwwEQAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB8AAAByAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T16:35:33.177Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "PlaceSpot.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
@@ -51,8 +102,7 @@
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T16:32:05.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T16:32:05.634Z"
             }
           ]
         }

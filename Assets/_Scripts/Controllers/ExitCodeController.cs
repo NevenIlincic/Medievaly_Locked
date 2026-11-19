@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-[RequireComponent(typeof(TextMeshPro))]
 public class ExitCodeController : MonoBehaviour
 {
     [Header("Code Text")]
@@ -17,11 +16,9 @@ public class ExitCodeController : MonoBehaviour
     private int fourthCodeNumber;
     private int fifthCodeNumber;
 
-    private int pickablesOnRightSpot = 0;
 
     private void Awake()
     {
-        InteractiveSignals.OnPickablePutOnRightSpot += OnObjectPutOnRightSpot;
 
         firstCodeNumber = Random.Range(0, 10); 
         secondCodeNumber = Random.Range(0, 10);
@@ -32,15 +29,9 @@ public class ExitCodeController : MonoBehaviour
     private void Start()
     {
         //pickableObjectsCode.SetActive(false);
+        Debug.Log($"{firstCodeNumber}-{secondCodeNumber}-{thirdCodeNumber}-{fourthCodeNumber}-{fifthCodeNumber}");
     }
-    private void OnDestroy()
-    {
-        InteractiveSignals.OnPickablePutOnRightSpot -= OnObjectPutOnRightSpot;
-    }
-
-    private void OnObjectPutOnRightSpot()
-    {
-    }
+   
 
     public int[] GetCodeNumbers()
     {
@@ -48,12 +39,21 @@ public class ExitCodeController : MonoBehaviour
         return codeNumbers;
     }
 
-
+    public Sprite GetDigitSpriteOfValue(int digit)
+    {
+        return digitSprites[digit];
+    }
     public Sprite GetDigitSprite(int codeNumberIndex) 
     {
         int digitValue = 0;
         switch (codeNumberIndex)
         {
+            case 0:
+                digitValue = firstCodeNumber;
+                break;
+            case 1:
+                digitValue = secondCodeNumber;
+                break;
             case 2:
                 digitValue = thirdCodeNumber;
                 break;
