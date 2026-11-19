@@ -77,6 +77,7 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\ExitTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Controllers\RailwayController.cs" />
     <Compile Include="Assets\_Scripts\Billboard.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\ExitCodeController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\StopTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\RecenterHudButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\CardboardStartup.cs" />

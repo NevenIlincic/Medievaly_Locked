@@ -51,4 +51,11 @@ public static class InteractiveSignals
 
     public static void TriggerOnPlayerWalkModeActivated() => OnPlayerWalkModeActivated?.Invoke();
     public static void TriggerOnPLayerWalkModeDeactivated() => OnPlayerWalkModeDeactivated?.Invoke();
+
+
+    // Code Signals
+    public static event Action OnPickablePutOnRightSpot;
+    public static event Action<int[]> OnCodeConfirmButtonPressed;
+    public static void TriggerOnPickablePutOnRightSpot() => OnPickablePutOnRightSpot?.Invoke();
+    public static void TriggerOnCodeConfirmButtonPressed(int[] codeNumbers) => OnCodeConfirmButtonPressed?.Invoke(codeNumbers);
 }
