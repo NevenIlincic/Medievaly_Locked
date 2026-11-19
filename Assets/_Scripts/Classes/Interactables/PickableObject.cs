@@ -2,12 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+
 public class PickableObject : Interactable
 {
 
     [Header("Parent Objects")]
     [SerializeField] private GameObject playerObjectPlaceholder;
     [SerializeField] private GameObject player;
+
     private BoxCollider boxCollider;
 
     private Player playerInfoScript;
@@ -27,8 +29,8 @@ public class PickableObject : Interactable
     protected override void Interact()
     {
         if (!playerInfoScript.isCarryingModeActivated || playerInfoScript.isCarryingObject) { return; }
-        boxCollider.enabled = false;
 
+        boxCollider.enabled = false;
         playerInfoScript.SetIsCarryingObject(true);
 
         transform.SetParent(playerObjectPlaceholder.transform, false);
@@ -56,5 +58,7 @@ public class PickableObject : Interactable
 
         InteractiveSignals.TriggerOnObjectPutDown();
     }
+
+
 
 }

@@ -62,6 +62,7 @@
   <ItemGroup>
     <Compile Include="Assets\_Scripts\Controllers\PutObjectController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PutDownObjectHudButton.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Place Spot\PlaceSpot.cs" />
     <Compile Include="Assets\_Scripts\Controllers\HUDButtonsController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\FlashlightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\InteractionTriggerZone.cs" />

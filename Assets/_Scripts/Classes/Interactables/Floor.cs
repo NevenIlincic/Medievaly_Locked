@@ -29,7 +29,10 @@ public class Floor : Interactable
             gazeDuration = 0f;
         }
     }
-
+    protected override void BeforeInteract()
+    {
+        
+    }
     protected override void Interact()
     {
         if (playerInfoScript == null || cameraController == null || cameraController.GetHeadPitch() >= headPitchActivationAngle) {

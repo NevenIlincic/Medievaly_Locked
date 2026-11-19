@@ -53,9 +53,14 @@ public abstract class Interactable : MonoBehaviour
         if (gazeDuration >= gazeLimitToInteract)
         {
             gazeDuration = 0f;
-            OnPointerExit();
+            BeforeInteract();
             Interact();
         }
+    }
+
+    protected virtual void BeforeInteract()
+    {
+        OnPointerExit();
     }
 
     protected virtual void OnEnable()
