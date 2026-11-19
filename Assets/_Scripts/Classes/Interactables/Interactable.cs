@@ -17,11 +17,14 @@ public abstract class Interactable : MonoBehaviour
     protected bool isPickable = false;
     protected bool isVisible = true;
     protected Vector3 initialScale;
+    protected Vector3 initialPosition;
  
 
     protected virtual void Awake()
     {
         initialScale = transform.localScale;
+        initialPosition = transform.position;
+
         if (buttonIconObject == null) { return; }
         collider = GetComponent<MeshCollider>();
         buttonIconRenderer = buttonIconObject.GetComponent<Renderer>();
@@ -50,6 +53,7 @@ public abstract class Interactable : MonoBehaviour
         if (gazeDuration >= gazeLimitToInteract)
         {
             gazeDuration = 0f;
+            OnPointerExit();
             Interact();
         }
     }

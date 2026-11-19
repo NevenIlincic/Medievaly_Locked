@@ -9,7 +9,9 @@ public class RailwayButton : Interactable
     {
         if (canPress)
         {
+            SetCanPress(false);
             InteractiveSignals.TriggerOnRailwayButtonPressed();
+            //OnPointerExit();
         }
     }
 

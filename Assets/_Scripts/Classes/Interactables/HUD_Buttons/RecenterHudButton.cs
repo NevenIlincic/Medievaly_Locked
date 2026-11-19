@@ -21,8 +21,9 @@ public class RecenterHudButton : Interactable
     private IEnumerator HandleRecentering(float delay)
     {
         yield return new WaitForSeconds(delay);
-        //Api.Recenter();
-        Debug.Log("RECENTERED!");
+#if !UNITY_EDITOR
+        Api.Recenter();
+#endif
         recenterText.SetActive(false);
         pending = false;
     }

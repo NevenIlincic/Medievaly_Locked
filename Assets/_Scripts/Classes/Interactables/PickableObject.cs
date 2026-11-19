@@ -42,7 +42,7 @@ public class PickableObject : Interactable
     public void PutObjectDown()
     {
         Vector3 placePoint = playerInfoScript.placePoint;
-        float placePointY = playerInfoScript.carryingObject.transform.position.y;
+        float placePointY = initialPosition.y;
         Vector3 newObjectPosition = new Vector3(placePoint.x, placePointY, placePoint.z);
 
         gameObject.transform.SetParent(null);

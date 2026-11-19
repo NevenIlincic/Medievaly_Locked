@@ -12,10 +12,12 @@ public class FloorController : MonoBehaviour
 
     private void Awake()
     {
+        InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
     }
     private void OnDestroy()
     {
+        InteractiveSignals.OnRailwayButtonPressed -= OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
     }
 
@@ -43,6 +45,11 @@ public class FloorController : MonoBehaviour
     }
 
     public void OnObjectPutDown()
+    {
+        ChangeToFloorLayerMask();
+    }
+
+    public void OnRailwayButtonPressed()
     {
         ChangeToFloorLayerMask();
     }

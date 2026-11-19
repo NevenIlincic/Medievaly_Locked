@@ -34,11 +34,13 @@ public class Player : Interactable
     //}
     protected override void Awake()
     {
+        InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
     }
     private void OnDestroy()
     {
+        InteractiveSignals.OnRailwayButtonPressed -= OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
     }
@@ -61,8 +63,8 @@ public class Player : Interactable
     }
     public void DeactivateWalkMode()
     {
-        SetNonValidTeleportPoint();
         isWalkModeActivated = false;
+        SetNonValidTeleportPoint();
     }
     public void ActivateCarryingMode()
     {
@@ -134,6 +136,11 @@ public class Player : Interactable
     {
         DeactivatePuttingDownMode();
         carryingObject = null;
+    }
+
+    private void OnRailwayButtonPressed()
+    {
+        DeactivateWalkMode();
     }
 
 }

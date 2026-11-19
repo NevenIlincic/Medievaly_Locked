@@ -27,7 +27,7 @@ public class RailwayController : MonoBehaviour
         trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
         
     }
-
+  
     private void LateUpdate()
     {
         if (!isPlayerOnTrain) { return; }
@@ -51,11 +51,10 @@ public class RailwayController : MonoBehaviour
     }
     private void MovePlayerOnRailway()
     {
-        trainEnterButtonScript.SetCanPress(false);
         playerInfoScript.SetTeleportationPoint(player.transform.position);
         //player.transform.position = trainPlaceholder.transform.position;
-        isPlayerOnTrain = true;
         hudButtonsController.DeactivateCurrentHudButtons();
+        isPlayerOnTrain = true;
         //Debug.Log($"PRE TELEPORTOVANJA: {playerInfoScript.teleportPoint}");
     }
     private void StartTrain()
@@ -80,7 +79,5 @@ public class RailwayController : MonoBehaviour
         player.transform.position = playerInfoScript.teleportPoint;
         trainEnterButtonScript.SetCanPress(true);
         hudButtonsController.ActivateCurrentHudButtons();
-        //Debug.Log("POSLE OVDE!");
-       // Debug.Log($"POZICIJA IGRACA: {player.transform.position}");
     }
 }
