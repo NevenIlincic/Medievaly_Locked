@@ -97,7 +97,6 @@ public class HUDButtonsController : MonoBehaviour
 
         //Rotacija HUD-a
         float headPitch = cameraController.GetHeadPitch();
-        Debug.Log(headPitch);
         if (headPitch < settingsController.GetHudActivationAngleValue())
         {
             float playerY = playerCamera.transform.eulerAngles.y;

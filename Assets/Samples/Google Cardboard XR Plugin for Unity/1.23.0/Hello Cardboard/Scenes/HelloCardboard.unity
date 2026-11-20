@@ -442,6 +442,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   heightStep: 0.1
 --- !u!1 &64414964
 GameObject:
@@ -567,6 +571,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
 --- !u!1 &93855363
 GameObject:
   m_ObjectHideFlags: 0
@@ -952,6 +960,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   step: 5
 --- !u!1 &201840022
 GameObject:
@@ -1077,6 +1089,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   step: -5
 --- !u!1001 &214340458
 PrefabInstance:
@@ -1102,6 +1118,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -1147,9 +1171,17 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1284,6 +1316,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
 --- !u!1 &239225619
 GameObject:
   m_ObjectHideFlags: 0
@@ -1408,6 +1444,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   HudButtonsObject: {fileID: 1808778527}
 --- !u!1 &248530026
 GameObject:
@@ -1551,6 +1591,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -1596,9 +1644,17 @@ PrefabInstance:
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1816,6 +1872,10 @@ MonoBehaviour:
   scaleMultiplier: 0.5
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 1
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 0.9
+  outlineSizeShaderProperty: _Outline_Size
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!65 &358586533
@@ -1860,6 +1920,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2119,6 +2180,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   HudButtonsObject: {fileID: 1808778527}
 --- !u!1 &380286841
 GameObject:
@@ -2244,6 +2309,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   heightStep: -0.1
 --- !u!1 &413735951
 GameObject:
@@ -2352,6 +2421,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -2397,9 +2474,17 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2723,6 +2808,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -2768,9 +2861,17 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2910,6 +3011,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   recenterText: {fileID: 1826241732}
 --- !u!114 &492983897
 MonoBehaviour:
@@ -3366,6 +3471,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -3411,9 +3524,17 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3582,7 +3703,11 @@ MonoBehaviour:
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.05
   isHudPart: 0
-  settingsController: {fileID: 0}
+  settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   player: {fileID: 907292807}
   camera: {fileID: 959308592}
   headPitchActivationAngle: 50
@@ -4038,6 +4163,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   player: {fileID: 907292807}
   floorControllerObject: {fileID: 424993055}
 --- !u!1 &730441111
@@ -4262,6 +4391,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -4307,9 +4444,17 @@ PrefabInstance:
       value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4526,6 +4671,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 0
   settingsController: {fileID: 0}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   pointLight: {fileID: 524673367}
 --- !u!1 &788298310
 GameObject:
@@ -4655,6 +4804,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   player: {fileID: 907292807}
   floorControllerObject: {fileID: 424993055}
 --- !u!1 &811018893
@@ -4937,6 +5090,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -4982,9 +5143,17 @@ PrefabInstance:
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5290,6 +5459,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   timeStep: 0.5
 --- !u!1001 &899471941
 PrefabInstance:
@@ -5316,9 +5489,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 969e491bffd59f144a22fe7fcf66bec4, type: 2}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.055
@@ -5364,9 +5545,17 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5501,6 +5690,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   timeStep: -0.5
 --- !u!1 &907292807
 GameObject:
@@ -5732,6 +5925,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 0}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   railwayPathContainer: {fileID: 2111163373}
   carryingObject: {fileID: 0}
 --- !u!114 &907292815
@@ -5980,6 +6177,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 0
   settingsController: {fileID: 0}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
 --- !u!1 &955127915
 GameObject:
   m_ObjectHideFlags: 0
@@ -7121,6 +7322,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   playerFlashlight: {fileID: 1886238061}
 --- !u!1 &1199920616
 GameObject:
@@ -7338,6 +7543,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -7383,9 +7596,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7503,6 +7724,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103000164
@@ -7548,9 +7777,17 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7898,6 +8135,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
 --- !u!1 &1302542917
 GameObject:
   m_ObjectHideFlags: 0
@@ -8177,9 +8418,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: f9b0333f070432848afb9fae1fbd673d, type: 2}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.096
@@ -8225,9 +8474,17 @@ PrefabInstance:
       value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8430,6 +8687,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   player: {fileID: 907292807}
 --- !u!1 &1347003812
 GameObject:
@@ -10428,6 +10689,10 @@ MonoBehaviour:
   scaleMultiplier: 0.5
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 1
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 0.9
+  outlineSizeShaderProperty: _Outline_Size
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!65 &1769898334
@@ -10472,6 +10737,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10939,6 +11205,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
 --- !u!1001 &1799306720
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11172,7 +11442,7 @@ MonoBehaviour:
   - {fileID: 1341141535}
   - {fileID: 788298310}
   trainHudButtons: []
-  currentPageIndex: 0
+  currentPageIndex: 1
   radius: 0.6
   settingsController: {fileID: 2035032109}
 --- !u!1 &1813282890
@@ -11783,6 +12053,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11828,6 +12099,10 @@ MonoBehaviour:
   scaleMultiplier: 0.5
   isHudPart: 0
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 1
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 0.9
+  outlineSizeShaderProperty: _Outline_Size
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!54 &1837589953
@@ -12039,7 +12314,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1886238060
 Transform:
   m_ObjectHideFlags: 0
@@ -12511,6 +12786,10 @@ MonoBehaviour:
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
+  hasShaderMaterial: 0
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 1
+  outlineSizeShaderProperty: Outline Size
   settingsPanel: {fileID: 1282968105}
   playerCameraTransform: {fileID: 959308593}
   distanceOffset: 1
@@ -13157,6 +13436,14 @@ PrefabInstance:
       propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3576567446053622939, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
     - target: {fileID: 7564237340473847126, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.103
@@ -13202,9 +13489,25 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hasShaderMaterial
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hiddenOutlineSize
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
       objectReference: {fileID: 22833405}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: settingsController
+      value: 
+      objectReference: {fileID: 2035032109}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: outlineSizeShaderProperty
+      value: _Outline_Size
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

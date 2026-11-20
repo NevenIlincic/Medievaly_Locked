@@ -59,6 +59,9 @@ public class PickableObject : Interactable
         InteractiveSignals.TriggerOnObjectPutDown();
     }
 
-
+    protected override bool ShouldShowOutline()
+    {
+        return playerInfoScript.isCarryingModeActivated && playerInfoScript.carryingObject == null;
+    }
 
 }

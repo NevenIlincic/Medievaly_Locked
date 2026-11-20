@@ -205,8 +205,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   buttonIconObject: {fileID: 0}
-  gazeLimitToInteract: 1
   scaleMultiplier: 1.05
   isHudPart: 1
+  settingsController: {fileID: 0}
+  hasShaderMaterial: 1
+  activeOutlineSize: 1.1
+  hiddenOutlineSize: 0
+  outlineSizeShaderProperty: _Outline_Size
   digit: 0
   exitCodeController: {fileID: 0}

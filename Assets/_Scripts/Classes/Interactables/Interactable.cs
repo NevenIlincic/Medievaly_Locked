@@ -20,15 +20,35 @@ public abstract class Interactable : MonoBehaviour
     //Scripts
     [SerializeField] private SettingsController settingsController;
 
+    //MATERIAL INFO
+    [Header("OUTLINE MATERIAL INFO")]
+    [SerializeField] private bool hasShaderMaterial = false;
+    [SerializeField] private float activeOutlineSize = 1.1f;
+    [SerializeField] private float hiddenOutlineSize = 1.0f;
+    [SerializeField] private string outlineSizeShaderProperty = "Outline Size";
+    private MeshRenderer meshRenderer;
+    private MaterialPropertyBlock materialPropertyBlock;
+    private int outlineSizeId;
+
     protected virtual void Awake()
     {
         initialScale = transform.localScale;
         initialPosition = transform.position;
 
-        if (buttonIconObject == null) { return; }
+        if (buttonIconObject != null) { 
+            buttonIconRenderer = buttonIconObject.GetComponent<Renderer>();
+        }
         collider = GetComponent<MeshCollider>();
-        buttonIconRenderer = buttonIconObject.GetComponent<Renderer>();
+        //Material info
+        if (hasShaderMaterial)
+        {
+            meshRenderer = GetComponent<MeshRenderer>();
 
+            materialPropertyBlock = new MaterialPropertyBlock();
+            outlineSizeId = Shader.PropertyToID(outlineSizeShaderProperty);
+       
+            SetOutlineVisible(false);
+        }
     }
 
     protected virtual void Start()
@@ -39,7 +59,13 @@ public abstract class Interactable : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!isGazedAt) return;
+        if (!isGazedAt)
+        {
+            SetOutlineVisible(false);
+            return;
+        }
+        SetOutlineVisible(true);
+
         gazeDuration += Time.deltaTime;
         float gazeLimitToInteract = settingsController.GetGazeTimeLimitValue();
         //Skaliranje samo HUD dugmadi
@@ -113,5 +139,28 @@ public abstract class Interactable : MonoBehaviour
             collider.enabled = true;
             buttonIconRenderer.enabled = true;
         }
+    }
+
+    private void SetOutlineVisible(bool visible)
+    {
+        if (!hasShaderMaterial || meshRenderer == null) return;
+
+        float outlineSize = 0f;
+        if (visible && ShouldShowOutline())
+        {
+            outlineSize = activeOutlineSize;
+        }
+        else
+        {
+            outlineSize = hiddenOutlineSize;
+        }
+        meshRenderer.GetPropertyBlock(materialPropertyBlock, 1);
+        materialPropertyBlock.SetFloat(outlineSizeId, outlineSize);
+        meshRenderer.SetPropertyBlock(materialPropertyBlock, 1);
+    }
+
+    protected virtual bool ShouldShowOutline()
+    {
+        return false;
     }
 }
