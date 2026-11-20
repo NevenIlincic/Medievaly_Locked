@@ -7,8 +7,9 @@ public class FlashlightButton : Interactable
     [SerializeField] private Light playerFlashlight;
     private bool isEnabled = false;
 
-    private void Start()
+    protected override void Start()
     {
+        base.Start();
         TurnOff();
     }
 

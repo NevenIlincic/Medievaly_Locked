@@ -10,7 +10,6 @@ public abstract class Interactable : MonoBehaviour
 
     private bool isGazedAt = false;
     protected float gazeDuration = 0f;
-    [SerializeField] private float gazeLimitToInteract = 2.0f;
     [SerializeField] protected float scaleMultiplier = 1.05f;
     [SerializeField] private bool isHudPart = true;
 
@@ -18,7 +17,8 @@ public abstract class Interactable : MonoBehaviour
     protected bool isVisible = true;
     protected Vector3 initialScale;
     protected Vector3 initialPosition;
- 
+    //Scripts
+    [SerializeField] private SettingsController settingsController;
 
     protected virtual void Awake()
     {
@@ -41,7 +41,7 @@ public abstract class Interactable : MonoBehaviour
     {
         if (!isGazedAt) return;
         gazeDuration += Time.deltaTime;
-
+        float gazeLimitToInteract = settingsController.GetGazeTimeLimitValue();
         //Skaliranje samo HUD dugmadi
         if (isHudPart)
         {

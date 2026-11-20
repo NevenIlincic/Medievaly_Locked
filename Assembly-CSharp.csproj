@@ -93,13 +93,18 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\RailwayButton.cs" />
     <Compile Include="Assets\_Scripts\CameraController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\StartTrainButton.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\HudActivationAngleButton.cs" />
     <Compile Include="Assets\_Scripts\Controllers\FloorController.cs" />
     <Compile Include="Assets\_Scripts\Controllers\CodePanelController.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\SettingsController.cs" />
     <Compile Include="Assets\_Scripts\Controllers\DarkBalloonsController.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\SettingsHudButton.cs" />
     <Compile Include="Assets\_Scripts\InputManager.cs" />
     <Compile Include="Assets\_Scripts\AudioManager.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsHudHeightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Player.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PickUpObjectHudButton.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsGazeTimeButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitApplicationButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\VrModeController.cs" />
   </ItemGroup>

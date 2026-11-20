@@ -62,4 +62,8 @@ public static class InteractiveSignals
     //Code Panel Signals
     public static event Action<int> OnPanelCodeButtonPressed;
     public static void TriggerOnPanelCodeButtonPressed(int digit) => OnPanelCodeButtonPressed?.Invoke(digit);
+
+
+    ////Settings signals
+    //public static event Action On
 }

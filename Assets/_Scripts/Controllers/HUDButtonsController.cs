@@ -16,17 +16,14 @@ public class HUDButtonsController : MonoBehaviour
     private List<List<GameObject>> hudPages = new List<List<GameObject>>();
     [SerializeField] private int currentPageIndex = 1;
 
-    [Header("Hud Position Info")]
-    [SerializeField] private float hudResetPitchTreshold = 20.0f;
-    [SerializeField] private float positionY = 0.0f;
-
     [Header("Circular layout info")]
     [SerializeField] private float radius = 0.6f;     //Udaljenost dugmadi od centra igraca
     private float arcAngle = 120f;  //Ugao rasporedjivanja dugmadi
     private float angleOffset = 15f;
 
+    //Scripts
+    [SerializeField] private SettingsController settingsController;
     private CameraController cameraController;
-
     //private void OnEnable()
     //{
     //    InteractiveSignals.OnRailwayButtonPressed += ChangeToTrainHud;
@@ -94,13 +91,14 @@ public class HUDButtonsController : MonoBehaviour
         if (playerCamera == null) return;
 
         //Pozicija HUD-a
+        float positionY = settingsController.GetHudHeightValue();
         Vector3 hudPosition = new Vector3(playerCamera.transform.position.x, positionY, playerCamera.transform.position.z);
         transform.position = hudPosition;
 
         //Rotacija HUD-a
         float headPitch = cameraController.GetHeadPitch();
-       
-        if (headPitch < hudResetPitchTreshold)
+        Debug.Log(headPitch);
+        if (headPitch < settingsController.GetHudActivationAngleValue())
         {
             float playerY = playerCamera.transform.eulerAngles.y;
             Vector3 currentEulerRotation = transform.eulerAngles;

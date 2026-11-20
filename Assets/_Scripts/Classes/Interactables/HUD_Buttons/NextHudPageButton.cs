@@ -8,7 +8,7 @@ public class NextHudPageButton : Interactable
 
     private HUDButtonsController HUDButtonsController;
 
-    private void Awake()
+    protected override void Awake()
     {
         base.Awake();
         HUDButtonsController = HudButtonsObject.GetComponent<HUDButtonsController>();
