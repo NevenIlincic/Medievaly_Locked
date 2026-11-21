@@ -39,58 +39,58 @@ public class CodePanelController : MonoBehaviour
     ///SAMO ZA DEBAGOVANJE - OBRISATI !!!!
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.L))
-        {
-            OnPanelCodeButtonPressed(Random.Range(0, 10));
-        }
-        if (Input.GetKeyDown(KeyCode.K))
-        {
-            OnPanelCodeButtonPressed(-1);
-        }
-        if(Input.GetKeyDown(KeyCode.J))
-        {
-            OnPanelCodeButtonPressed(10);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha0))
-        {
-            OnPanelCodeButtonPressed(0);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha1))
-        {
-            OnPanelCodeButtonPressed(1);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            OnPanelCodeButtonPressed(2);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            OnPanelCodeButtonPressed(3);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha4))
-        {
-            OnPanelCodeButtonPressed(4);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha5))
-        {
-            OnPanelCodeButtonPressed(5);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha6))
-        {
-            OnPanelCodeButtonPressed(6);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha7))
-        {
-            OnPanelCodeButtonPressed(7);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha8))
-        {
-            OnPanelCodeButtonPressed(8);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha9))
-        {
-            OnPanelCodeButtonPressed(9);
-        }
+        //if (Input.GetKeyDown(KeyCode.L))
+        //{
+        //    OnPanelCodeButtonPressed(Random.Range(0, 10));
+        //}
+        //if (Input.GetKeyDown(KeyCode.K))
+        //{
+        //    OnPanelCodeButtonPressed(-1);
+        //}
+        //if(Input.GetKeyDown(KeyCode.J))
+        //{
+        //    OnPanelCodeButtonPressed(10);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha0))
+        //{
+        //    OnPanelCodeButtonPressed(0);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha1))
+        //{
+        //    OnPanelCodeButtonPressed(1);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha2))
+        //{
+        //    OnPanelCodeButtonPressed(2);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha3))
+        //{
+        //    OnPanelCodeButtonPressed(3);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha4))
+        //{
+        //    OnPanelCodeButtonPressed(4);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha5))
+        //{
+        //    OnPanelCodeButtonPressed(5);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha6))
+        //{
+        //    OnPanelCodeButtonPressed(6);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha7))
+        //{
+        //    OnPanelCodeButtonPressed(7);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha8))
+        //{
+        //    OnPanelCodeButtonPressed(8);
+        //}
+        //if (Input.GetKeyDown(KeyCode.Alpha9))
+        //{
+        //    OnPanelCodeButtonPressed(9);
+        //}
     }
 
     private void OnPanelCodeButtonPressed(int digit)
@@ -109,7 +109,6 @@ public class CodePanelController : MonoBehaviour
         }
         if (digit >= 0 && digit <= 9)
         {
-            Debug.Log($"CIFRA: {digit}");
             if (enteredDigits < panelDigits.Length)
             {
                 panelDigitsRenderers[enteredDigits].sprite = exitCodeController.GetDigitSpriteOfValue(digit);
@@ -144,10 +143,9 @@ public class CodePanelController : MonoBehaviour
         {
             if (enteredDigitsList[i] != actualCode[i])
             {
-                Debug.Log("POGRESNO!");
                 return;
             }
         }
-        Debug.Log("IZASAO!");
+        InteractiveSignals.TriggerOnExitCodeMatched();
     }
 }

@@ -61,6 +61,8 @@ public static class InteractiveSignals
 
     //Code Panel Signals
     public static event Action<int> OnPanelCodeButtonPressed;
+    public static event Action OnExitCodeMatched;
     public static void TriggerOnPanelCodeButtonPressed(int digit) => OnPanelCodeButtonPressed?.Invoke(digit);
+    public static void TriggerOnExitCodeMatched() => OnExitCodeMatched?.Invoke();
 
 }

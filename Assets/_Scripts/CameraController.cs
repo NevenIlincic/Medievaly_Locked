@@ -35,9 +35,12 @@ using UnityEngine;
 public class CameraController : MonoBehaviour
 {
     [SerializeField] private float sensitivity = 3.0f;
+    [SerializeField] private Light flashLight;
 
-  
-
+    private void Start()
+    {
+        flashLight.enabled = false;
+    }
     // Update is called once per frame
     void Update()
     {

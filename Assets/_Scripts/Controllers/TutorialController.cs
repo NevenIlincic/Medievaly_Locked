@@ -1,13 +1,17 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEditor.Rendering.LookDev;
+using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.Experimental.GlobalIllumination;
+using UnityEngine.SceneManagement;
 
 public class TutorialController : MonoBehaviour
 {
     [SerializeField] private GameObject[] tutorialStepObjects;
     [SerializeField] private Light pointLight;
+
+    [SerializeField] private GameObject nextHudPageButton;
     [SerializeField] private RecenterHudButton recenterHudButton;
     [SerializeField] private GameObject moveStepGameObject;
     [SerializeField] private FlashlightButton flashlightHudButton;
@@ -22,12 +26,14 @@ public class TutorialController : MonoBehaviour
     [SerializeField] private GameObject placeDownStepGameObject;
 
     private int currentStep = 0;
-
     private void Start()
     {
         recenterHudButton.OnRecenterButtonPressed += OnRecenterButtonPressed;
         flashlightHudButton.OnFlashlightTurnedOff += OnFlashlightTurnedOff;
         pickableObject.OnObjectPickedUp += OnObjectPickedUp;
+        InteractiveSignals.OnExitCodeMatched += OnExitCodeMatched;
+
+        nextHudPageButton.SetActive(false);
         tutorialStepObjects[currentStep].gameObject.SetActive(true);
         moveStepGameObject.SetActive(false);
         pickableObject.gameObject.SetActive(false);
@@ -35,6 +41,7 @@ public class TutorialController : MonoBehaviour
         lightSwitch.SetActive(false);
         placeDownStepGameObject.SetActive(false);
         InteractiveSignals.TriggerOnLightTurnedOn();
+
     }
 
 
@@ -43,12 +50,14 @@ public class TutorialController : MonoBehaviour
         recenterHudButton.OnRecenterButtonPressed -= OnRecenterButtonPressed;
         flashlightHudButton.OnFlashlightTurnedOff -= OnFlashlightTurnedOff;
         pickableObject.OnObjectPickedUp -= OnObjectPickedUp;
+        InteractiveSignals.OnExitCodeMatched -= OnExitCodeMatched;
     }
 
     private void OnRecenterButtonPressed()
     {
         if (currentStep == 0)
         {
+            nextHudPageButton.SetActive(true);
             moveStepGameObject.SetActive(true);
             OnTutorialStepCompleted();
         }
@@ -104,5 +113,10 @@ public class TutorialController : MonoBehaviour
             currentStep += 1;
             tutorialStepObjects[currentStep].SetActive(true);
         }
+    }
+
+    private void OnExitCodeMatched()
+    {
+        SceneManager.LoadScene(0);
     }
 }

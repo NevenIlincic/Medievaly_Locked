@@ -9,6 +9,7 @@ public class ExitCodeController : MonoBehaviour
     [SerializeField] private Sprite[] digitSprites;
 
     [SerializeField] private int numPickablesForCode = 3;
+    [SerializeField] private bool isTutorial = false;
 
     private int firstCodeNumber;
     private int secondCodeNumber;
@@ -19,12 +20,22 @@ public class ExitCodeController : MonoBehaviour
 
     private void Awake()
     {
-
-        firstCodeNumber = Random.Range(0, 10); 
-        secondCodeNumber = Random.Range(0, 10);
-        thirdCodeNumber = Random.Range(0, 10);
-        fourthCodeNumber = Random.Range(0, 10);
-        fifthCodeNumber = Random.Range(0, 10);
+        if (!isTutorial)
+        {
+            firstCodeNumber = Random.Range(0, 10);
+            secondCodeNumber = Random.Range(0, 10);
+            thirdCodeNumber = Random.Range(0, 10);
+            fourthCodeNumber = Random.Range(0, 10);
+            fifthCodeNumber = Random.Range(0, 10);
+        }
+        else
+        {
+            firstCodeNumber = 2;
+            secondCodeNumber = 9;
+            thirdCodeNumber = 5;
+            fourthCodeNumber = 8;
+            fifthCodeNumber = 2;
+        }
     }
     private void Start()
     {
@@ -68,4 +79,5 @@ public class ExitCodeController : MonoBehaviour
         }
         return digitSprites[digitValue];
     }
+
 }

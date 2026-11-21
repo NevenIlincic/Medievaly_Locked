@@ -21,6 +21,7 @@ public class HUDButtonsController : MonoBehaviour
     private float arcAngle = 120f;  //Ugao rasporedjivanja dugmadi
     private float angleOffset = 15f;
 
+    [SerializeField] private bool isTutorial = false;
     //Scripts
     [SerializeField] private SettingsController settingsController;
     private CameraController cameraController;
@@ -32,20 +33,27 @@ public class HUDButtonsController : MonoBehaviour
     //{
     //    InteractiveSignals.OnRailwayButtonPressed -= ChangeToTrainHud;
     //}
-
+    
     private void Awake()
     {
         //activePageIndex = currentPageIndex;
         cameraController = playerCamera.GetComponent<CameraController>();
         hudPages.Add(HudButtonsPage0);
         hudPages.Add(HudButtonsPage1);
+     
        // hudPages.Add(trainHudButtons);
     }
 
     private void Start()
     {
+
         arcAngle = hudPages[currentPageIndex].Count * angleOffset;
         ActivateCurrentPageButtons(hudPages[currentPageIndex]);
+        if (isTutorial)
+        {
+            GameObject nextPageHudButton = HudButtonsPage0[HudButtonsPage0.Count - 1];
+            nextPageHudButton.SetActive(false);
+        }
         ArrangeButtonsInArc(currentPageIndex);
     }
 
