@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class DarkBalloonsController : MonoBehaviour
 {
-    [SerializeField] private GameObject[] darkBalloons;
+    [SerializeField] private GameObject darkBalloonsHolder;
 
     private void Start()
     {
@@ -23,16 +23,10 @@ public class DarkBalloonsController : MonoBehaviour
 
     private void ShowBalloons()
     {
-        foreach (GameObject balloon in darkBalloons)
-        {
-            balloon.SetActive(true);
-        }
+        darkBalloonsHolder.SetActive(true);
     }
     private void HideBalloons()
     {
-        foreach (GameObject balloon in darkBalloons)
-        {
-            balloon.SetActive(false);
-        }
+        darkBalloonsHolder.SetActive(false);
     }
 }

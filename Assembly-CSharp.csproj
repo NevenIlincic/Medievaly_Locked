@@ -66,6 +66,7 @@
     <Compile Include="Assets\_Scripts\Controllers\HUDButtonsController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\FlashlightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\InteractionTriggerZone.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\TutorialController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\NextHudPageButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\CodePanelButton.cs" />
     <Compile Include="Assets\_Scripts\LightController.cs" />
@@ -80,9 +81,11 @@
     <Compile Include="Assets\_Scripts\Billboard.cs" />
     <Compile Include="Assets\_Scripts\Controllers\ExitCodeController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\StopTrainButton.cs" />
+    <Compile Include="Assets\_Scripts\Trigger Zones\TutorialMoveStepTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\RecenterHudButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\CardboardStartup.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\ObjectController.cs" />
+    <Compile Include="Assets\_Scripts\Trigger Zones\TutorialPlaceDownTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\PickableObject.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
     <Compile Include="Assets\_Scripts\LookToWalk.cs" />

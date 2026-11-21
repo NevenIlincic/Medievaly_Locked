@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -13,6 +14,11 @@ public class PickableObject : Interactable
     private BoxCollider boxCollider;
 
     private Player playerInfoScript;
+
+    //Tutorial info
+    private bool isTutorialStepCompleted = false;
+    public event Action OnObjectPickedUp;
+    private void TriggerOnObjectPickedUp() => OnObjectPickedUp?.Invoke();
     protected override void Awake()
     {
         base.Awake();
@@ -38,6 +44,12 @@ public class PickableObject : Interactable
         transform.localRotation = Quaternion.identity;
         transform.localScale = initialScale * scaleMultiplier;
         InteractiveSignals.TriggerOnObjectPickedUp(gameObject);
+
+        if (isTutorial && !isTutorialStepCompleted)
+        {
+            isTutorialStepCompleted = true;
+            TriggerOnObjectPickedUp();
+        }
 
     }
 

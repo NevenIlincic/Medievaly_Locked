@@ -25,10 +25,13 @@ public abstract class Interactable : MonoBehaviour
     [SerializeField] private bool hasShaderMaterial = false;
     [SerializeField] private float activeOutlineSize = 1.1f;
     [SerializeField] private float hiddenOutlineSize = 1.0f;
-    [SerializeField] private string outlineSizeShaderProperty = "Outline Size";
+    [SerializeField] private string outlineSizeShaderProperty = "_Outline_Size";
     private MeshRenderer meshRenderer;
     private MaterialPropertyBlock materialPropertyBlock;
     private int outlineSizeId;
+
+    [Header("IS NEEDED FOR TUTORIAL PROGRESS")]
+    [SerializeField] protected bool isTutorial = false;
 
     protected virtual void Awake()
     {
@@ -161,6 +164,6 @@ public abstract class Interactable : MonoBehaviour
 
     protected virtual bool ShouldShowOutline()
     {
-        return false;
+        return true;
     }
 }

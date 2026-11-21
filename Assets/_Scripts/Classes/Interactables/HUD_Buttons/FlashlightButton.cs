@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -7,10 +8,17 @@ public class FlashlightButton : Interactable
     [SerializeField] private Light playerFlashlight;
     private bool isEnabled = false;
 
+    //Tutorial info
+    private bool isTutorialStepCompleted = false;
+    public event Action OnFlashlightTurnedOff;
+    private void TriggerOnFlashlightTurnedOff() => OnFlashlightTurnedOff?.Invoke();
+
     protected override void Start()
     {
         base.Start();
-        TurnOff();
+        isEnabled = false;
+        playerFlashlight.enabled = false;
+        //TurnOff();
     }
 
     protected override void Interact()
@@ -33,6 +41,20 @@ public class FlashlightButton : Interactable
     private void TurnOff()
     {
         isEnabled = false;
-        playerFlashlight.enabled = false; 
+        playerFlashlight.enabled = false;
+        if (isTutorial)
+        {
+            TriggerOnFlashlightTurnedOff();
+        }
+
+    }
+
+    public void SetTutorialStepCompleted(bool isCompleted)
+    {
+        isTutorialStepCompleted = isCompleted;
+    }
+    public bool GetTutorialStepCompleted()
+    {
+        return isTutorialStepCompleted;
     }
 }

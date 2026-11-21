@@ -446,6 +446,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   heightStep: 0.1
 --- !u!1 &64414964
 GameObject:
@@ -575,6 +576,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
 --- !u!1 &93855363
 GameObject:
   m_ObjectHideFlags: 0
@@ -964,6 +966,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   step: 5
 --- !u!1 &201840022
 GameObject:
@@ -1093,6 +1096,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   step: -5
 --- !u!1001 &214340458
 PrefabInstance:
@@ -1320,6 +1324,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
 --- !u!1 &239225619
 GameObject:
   m_ObjectHideFlags: 0
@@ -1448,6 +1453,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   HudButtonsObject: {fileID: 1808778527}
 --- !u!1 &248530026
 GameObject:
@@ -1876,6 +1882,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 0.9
   outlineSizeShaderProperty: _Outline_Size
+  isTutorial: 0
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!65 &358586533
@@ -2184,6 +2191,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   HudButtonsObject: {fileID: 1808778527}
 --- !u!1 &380286841
 GameObject:
@@ -2313,6 +2321,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   heightStep: -0.1
 --- !u!1 &413735951
 GameObject:
@@ -2472,6 +2481,10 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: digit
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: isHudPart
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: hiddenOutlineSize
@@ -2780,10 +2793,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c37e6958f502c24c88a97ce7b10cb84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lightBalloons:
-  - {fileID: 1832755272}
-  - {fileID: 1126993969}
-  - {fileID: 811018893}
+  lightBalloonsHolder: {fileID: 987341026}
 --- !u!1001 &490210570
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3015,7 +3025,9 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   recenterText: {fileID: 1826241732}
+  recenteringDuration: 5
 --- !u!114 &492983897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3708,6 +3720,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   player: {fileID: 907292807}
   camera: {fileID: 959308592}
   headPitchActivationAngle: 50
@@ -4167,6 +4180,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   player: {fileID: 907292807}
   floorControllerObject: {fileID: 424993055}
 --- !u!1 &730441111
@@ -4675,6 +4689,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   pointLight: {fileID: 524673367}
 --- !u!1 &788298310
 GameObject:
@@ -4808,6 +4823,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   player: {fileID: 907292807}
   floorControllerObject: {fileID: 424993055}
 --- !u!1 &811018893
@@ -5463,6 +5479,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   timeStep: 0.5
 --- !u!1001 &899471941
 PrefabInstance:
@@ -5694,6 +5711,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   timeStep: -0.5
 --- !u!1 &907292807
 GameObject:
@@ -5929,6 +5947,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   railwayPathContainer: {fileID: 2111163373}
   carryingObject: {fileID: 0}
 --- !u!114 &907292815
@@ -6181,6 +6200,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
 --- !u!1 &955127915
 GameObject:
   m_ObjectHideFlags: 0
@@ -7326,6 +7346,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   playerFlashlight: {fileID: 1886238061}
 --- !u!1 &1199920616
 GameObject:
@@ -7593,6 +7614,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: digit
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
+      propertyPath: hasShaderMaterial
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
@@ -8139,6 +8164,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
 --- !u!1 &1302542917
 GameObject:
   m_ObjectHideFlags: 0
@@ -8691,6 +8717,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   player: {fileID: 907292807}
 --- !u!1 &1347003812
 GameObject:
@@ -10693,6 +10720,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 0.9
   outlineSizeShaderProperty: _Outline_Size
+  isTutorial: 0
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!65 &1769898334
@@ -11209,6 +11237,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
 --- !u!1001 &1799306720
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12103,6 +12132,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 0.9
   outlineSizeShaderProperty: _Outline_Size
+  isTutorial: 0
   playerObjectPlaceholder: {fileID: 1209345506}
   player: {fileID: 907292807}
 --- !u!54 &1837589953
@@ -12224,10 +12254,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83cad4855675a4146b2da7a3483a073c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  darkBalloons:
-  - {fileID: 1272143723}
-  - {fileID: 1107634921}
-  - {fileID: 1410863395}
+  darkBalloonsHolder: {fileID: 1650230680}
 --- !u!1 &1872960243
 GameObject:
   m_ObjectHideFlags: 0
@@ -12790,6 +12817,7 @@ MonoBehaviour:
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
   outlineSizeShaderProperty: Outline Size
+  isTutorial: 0
   settingsPanel: {fileID: 1282968105}
   playerCameraTransform: {fileID: 959308593}
   distanceOffset: 1

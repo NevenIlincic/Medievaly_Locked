@@ -35,6 +35,7 @@ public class CodePanelButton : Interactable
     }
     protected override void Interact()
     {
+        if (isTutorial && digit == 10) { return; }
         InteractiveSignals.TriggerOnPanelCodeButtonPressed(digit);
     }
 }
