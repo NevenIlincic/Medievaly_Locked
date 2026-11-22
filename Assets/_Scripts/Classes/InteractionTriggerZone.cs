@@ -23,6 +23,7 @@ public class InteractionTriggerZone : MonoBehaviour
             if (changeParentLayer)
             {
                 parentObject.layer = LayerMask.NameToLayer(interactiveLayer);
+                Debug.Log(parentObject);
             }
             if (propagateToChildren)
             {

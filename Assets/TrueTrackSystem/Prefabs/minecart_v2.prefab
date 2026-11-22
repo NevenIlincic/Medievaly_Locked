@@ -53,9 +53,21 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: e8cea3253fb789e4ab963d4aebf0911d, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: e8cea3253fb789e4ab963d4aebf0911d, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 96716d32b30149d45a360da710b4d6b9, type: 2}
+      objectReference: {fileID: 2100000, guid: 9b2aaa5464afd3747930359d14087cb2, type: 2}
+    - target: {fileID: -7511558181221131132, guid: e8cea3253fb789e4ab963d4aebf0911d, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 33c98b06a5402b24f811e789d988fb8e, type: 2}
+    - target: {fileID: -7511558181221131132, guid: e8cea3253fb789e4ab963d4aebf0911d, type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: a135d75b47d2ef2479cf0d1f5123fff6, type: 2}
     - target: {fileID: 919132149155446097, guid: e8cea3253fb789e4ab963d4aebf0911d, type: 3}
       propertyPath: m_Name
       value: minecart_v2

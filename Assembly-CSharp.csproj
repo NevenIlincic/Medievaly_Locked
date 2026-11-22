@@ -63,8 +63,10 @@
     <Compile Include="Assets\_Scripts\Controllers\PutObjectController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PutDownObjectHudButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Place Spot\PlaceSpot.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\TrainStartStopSwitch.cs" />
     <Compile Include="Assets\_Scripts\Controllers\HUDButtonsController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\FlashlightButton.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_PlugScript.cs" />
     <Compile Include="Assets\_Scripts\Classes\InteractionTriggerZone.cs" />
     <Compile Include="Assets\_Scripts\Controllers\TutorialController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\NextHudPageButton.cs" />
@@ -101,15 +103,20 @@
     <Compile Include="Assets\_Scripts\Controllers\FloorController.cs" />
     <Compile Include="Assets\_Scripts\Controllers\CodePanelController.cs" />
     <Compile Include="Assets\_Scripts\Controllers\SettingsController.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_DoorScript.cs" />
     <Compile Include="Assets\_Scripts\Controllers\DarkBalloonsController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\SettingsHudButton.cs" />
     <Compile Include="Assets\_Scripts\InputManager.cs" />
     <Compile Include="Assets\_Scripts\AudioManager.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsHudHeightButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Player.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_HeroController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PickUpObjectHudButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsGazeTimeButton.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_HeroInteractive.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitApplicationButton.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_DoorKey.cs" />
+    <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_Button.cs" />
     <Compile Include="Assets\TrueTrackSystem\TrackBuilderTools\SplineManagerEditor.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\VrModeController.cs" />
   </ItemGroup>
@@ -1017,12 +1024,12 @@
       <HintPath>Library\ScriptAssemblies\Google.XR.Cardboard.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.ShaderGraph.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.TerrainTools">
       <HintPath>Library\ScriptAssemblies\Unity.TerrainTools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ShaderGraph.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.SpatialTracking">
@@ -1053,12 +1060,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="UnityEditor.XR.LegacyInputHelpers">
       <HintPath>Library\ScriptAssemblies\UnityEditor.XR.LegacyInputHelpers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.2D.Sprite.Editor">
@@ -1145,12 +1152,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Searcher.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.Searcher.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.TextMeshPro.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Searcher.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Searcher.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.State">

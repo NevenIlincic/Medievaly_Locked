@@ -26,6 +26,7 @@ public abstract class Interactable : MonoBehaviour
     [SerializeField] private float activeOutlineSize = 1.1f;
     [SerializeField] private float hiddenOutlineSize = 1.0f;
     [SerializeField] private string outlineSizeShaderProperty = "_Outline_Size";
+    [SerializeField] private int shaderMaterialIndex = 1;
     private MeshRenderer meshRenderer;
     private MaterialPropertyBlock materialPropertyBlock;
     private int outlineSizeId;
@@ -157,9 +158,9 @@ public abstract class Interactable : MonoBehaviour
         {
             outlineSize = hiddenOutlineSize;
         }
-        meshRenderer.GetPropertyBlock(materialPropertyBlock, 1);
+        meshRenderer.GetPropertyBlock(materialPropertyBlock, shaderMaterialIndex);
         materialPropertyBlock.SetFloat(outlineSizeId, outlineSize);
-        meshRenderer.SetPropertyBlock(materialPropertyBlock, 1);
+        meshRenderer.SetPropertyBlock(materialPropertyBlock, shaderMaterialIndex);
     }
 
     protected virtual bool ShouldShowOutline()
