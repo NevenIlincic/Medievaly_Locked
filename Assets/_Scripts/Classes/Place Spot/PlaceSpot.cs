@@ -14,6 +14,8 @@ public class PlaceSpot : MonoBehaviour
 
     private bool isActivated = false;
 
+    [SerializeField] private GameObject triggerZone;
+
     //Scripts
     [Header("Scripts")]
     [SerializeField] private ExitCodeController exitCodeController;
@@ -36,11 +38,10 @@ public class PlaceSpot : MonoBehaviour
             isActivated = true;
             SetSpriteColor(fulfilledColor);
             other.gameObject.layer = LayerMask.NameToLayer("Default");
-            BoxCollider triggerZoneCollider = other.transform.GetChild(0).GetComponent<BoxCollider>();
  
-            if (triggerZoneCollider != null)
+            if (triggerZone != null)
             {
-                triggerZoneCollider.enabled = false;
+                triggerZone.SetActive(false);
             }
 
             codeSpriteRenderer.enabled = true;

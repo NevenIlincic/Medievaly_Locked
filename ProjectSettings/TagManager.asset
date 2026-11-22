@@ -9,6 +9,7 @@ TagManager:
   - Trigger_Zone
   - Cube_3
   - Vase
+  - Pot
   layers:
   - Default
   - TransparentFX

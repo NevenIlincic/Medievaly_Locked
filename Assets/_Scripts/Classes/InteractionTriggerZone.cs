@@ -9,12 +9,12 @@ public class InteractionTriggerZone : MonoBehaviour
     [SerializeField] private bool propagateToChildren = false;
     [SerializeField] private bool changeParentLayer = true;
 
-    private GameObject parentObject;
+    [SerializeField] private GameObject interactiveObject;
 
-    private void Awake()
-    {
-        parentObject = transform.parent.gameObject;
-    }
+    //private void Awake()
+    //{
+    //    parentObject = transform.parent.gameObject;
+    //}
 
     private void OnTriggerEnter(Collider other)
     {
@@ -22,12 +22,11 @@ public class InteractionTriggerZone : MonoBehaviour
         {
             if (changeParentLayer)
             {
-                parentObject.layer = LayerMask.NameToLayer(interactiveLayer);
-                Debug.Log(parentObject);
+                interactiveObject.layer = LayerMask.NameToLayer(interactiveLayer);
             }
             if (propagateToChildren)
             {
-                ChangeLayerInChildren(parentObject, interactiveLayer);
+                ChangeLayerInChildren(interactiveObject, interactiveLayer);
             }
         }
     }
@@ -38,11 +37,11 @@ public class InteractionTriggerZone : MonoBehaviour
         {
             if (changeParentLayer)
             {
-                parentObject.layer = LayerMask.NameToLayer(ignoreRaycastLayer);
+                interactiveObject.layer = LayerMask.NameToLayer(ignoreRaycastLayer);
             }
             if (propagateToChildren)
             {
-                ChangeLayerInChildren(parentObject, ignoreRaycastLayer);
+                ChangeLayerInChildren(interactiveObject, ignoreRaycastLayer);
             }
         }
     }

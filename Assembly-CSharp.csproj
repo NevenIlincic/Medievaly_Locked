@@ -60,6 +60,7 @@
     <Analyzer Include="D:\Programi\Unity\Editor Installs\2022.3.62f3\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\_Scripts\Classes\Torches\Torch.cs" />
     <Compile Include="Assets\_Scripts\Controllers\PutObjectController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PutDownObjectHudButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Place Spot\PlaceSpot.cs" />
