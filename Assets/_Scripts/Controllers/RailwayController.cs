@@ -34,15 +34,16 @@ public class RailwayController : MonoBehaviour
         player.transform.position = trainPlaceholder.transform.position; 
     }
 
-    private void OnEnable()
+    private void Start()
     {
         InteractiveSignals.OnRailwayButtonPressed += MovePlayerOnRailway;
         InteractiveSignals.OnTrainStart += StartTrain;
         InteractiveSignals.OnTrainStop += StopTrain;
         InteractiveSignals.OnTrainExit += ExitTrain;
     }
+ 
 
-    private void OnDisable()
+    private void OnDestroy()
     {
         InteractiveSignals.OnRailwayButtonPressed -= MovePlayerOnRailway;
         InteractiveSignals.OnTrainStart -= StartTrain;

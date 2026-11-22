@@ -88,6 +88,7 @@
     <Compile Include="Assets\_Scripts\Trigger Zones\TutorialPlaceDownTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\PickableObject.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
+    <Compile Include="Assets\TrueTrackSystem\TrackBuilderTools\SplineManager.cs" />
     <Compile Include="Assets\_Scripts\LookToWalk.cs" />
     <Compile Include="Assets\_Scripts\Signals\InteractiveSignals.cs" />
     <Compile Include="Assets\_Scripts\Controllers\PlayerMovementController.cs" />
@@ -109,6 +110,7 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PickUpObjectHudButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsGazeTimeButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitApplicationButton.cs" />
+    <Compile Include="Assets\TrueTrackSystem\TrackBuilderTools\SplineManagerEditor.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\VrModeController.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -119,6 +121,7 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\RomanCityPack1Lite\README.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\Wand and Circles\Polygon City Free Pack - Environment and Interior\Materials\Double Sided Standard Diffuse Bump.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
@@ -128,6 +131,7 @@
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\Devtricked\Low-Poly Forest Survival Starter Pack lite\Info\Thank You.txt" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
@@ -993,6 +997,10 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.TerrainTools.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.TerrainTools.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="UnityEngine.XR.LegacyInputHelpers">
       <HintPath>Library\ScriptAssemblies\UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
       <Private>False</Private>
@@ -1011,6 +1019,10 @@
     </Reference>
     <Reference Include="Unity.ShaderGraph.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TerrainTools">
+      <HintPath>Library\ScriptAssemblies\Unity.TerrainTools.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.SpatialTracking">
