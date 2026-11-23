@@ -13,13 +13,14 @@ public class RailwayController : MonoBehaviour
     [SerializeField] private GameObject trainExitButton;
     //[SerializeField] private GameObject[] trainButtons;
 
-    private Vector3 playerPositionAfterExit;
+    private GameObject playerPositionObjectAfterExit;
 
     //Scripts
     private Player playerInfoScript;
     private RailwayButton trainEnterButtonScript;
     private HUDButtonsController hudButtonsController;
     private SplineAnimate splineAnimate;
+    [SerializeField] private TrainStartStopSwitch trainStartStopSwitchScript;
 
     private bool isPlayerOnTrain = false;
     private bool isInExitTrainZone = true;
@@ -47,7 +48,7 @@ public class RailwayController : MonoBehaviour
         splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
         hudButtonsController = hudControllerObject.GetComponent<HUDButtonsController>();
         trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
-        playerPositionAfterExit = trainPlaceholder.transform.GetChild(0).transform.position;
+        playerPositionObjectAfterExit = trainPlaceholder.transform.GetChild(0).gameObject;
     }
  
 
@@ -63,9 +64,10 @@ public class RailwayController : MonoBehaviour
     private void MovePlayerOnRailway()
     {
         //playerInfoScript.SetTeleportationPoint(player.transform.position);
-        playerInfoScript.SetTeleportationPoint(playerPositionAfterExit);
+        playerInfoScript.SetTeleportationPoint(playerPositionObjectAfterExit.transform.position);
         //player.transform.position = trainPlaceholder.transform.position;
         hudButtonsController.DeactivateCurrentHudButtons();
+        trainEnterButtonScript.SetCanPress(false);
         isPlayerOnTrain = true;
         Interactable.EnableInteractable(trainExitButton);
         //Debug.Log($"PRE TELEPORTOVANJA: {playerInfoScript.teleportPoint}");
@@ -87,11 +89,12 @@ public class RailwayController : MonoBehaviour
 
     private void ExitTrain()
     {
-        StopTrain();
         isPlayerOnTrain = false;
-        player.transform.position = playerInfoScript.teleportPoint;
+        StopTrain();
+        player.transform.position = playerPositionObjectAfterExit.transform.position;
         trainEnterButtonScript.SetCanPress(true);
         hudButtonsController.ActivateCurrentHudButtons();
+        trainStartStopSwitchScript.TurnOffManually();
         Interactable.DisableInteractable(trainExitButton);
     }
 

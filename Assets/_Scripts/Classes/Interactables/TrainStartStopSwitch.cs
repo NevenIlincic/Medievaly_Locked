@@ -22,7 +22,6 @@ public class TrainStartStopSwitch : Interactable
     protected override void Interact()
     {
         isOn = !isOn;
-        Debug.Log("OVDE");
         if (isOn)
         {
             ApplyRotation(turnedOnAngle);
@@ -35,8 +34,19 @@ public class TrainStartStopSwitch : Interactable
         }
     }
 
-    private void ApplyRotation(float xAngle)
+    public void ApplyRotation(float xAngle)
     {
         transform.localRotation = Quaternion.Euler(xAngle, baseY, baseZ);
+    }
+
+    public void TurnOffManually()
+    {
+        isOn = false;
+        ApplyRotation(turnedOffAngle);
+    }
+    public void TurnOnManually()
+    {
+        isOn = true;
+        ApplyRotation(turnedOnAngle);
     }
 }

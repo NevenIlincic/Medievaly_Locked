@@ -404,7 +404,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 449519542017411267, guid: c3c83cbba8f5df54e80e45b47e970333, type: 3}
       propertyPath: m_Materials.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 449519542017411267, guid: c3c83cbba8f5df54e80e45b47e970333, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -3986,10 +3986,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 907292807}
-  trainEnterButton: {fileID: 953716553}
+  trainEnterButton: {fileID: 819276946}
   trainPlaceholder: {fileID: 1146954183}
   hudControllerObject: {fileID: 1808778527}
   trainExitButton: {fileID: 226538069}
+  trainStartStopSwitchScript: {fileID: 853312075}
 --- !u!1001 &316201055
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4578,7 +4579,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -11345,7 +11346,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4829436605017213446, guid: b15375a201fc4d241a6fe4f250541d64, type: 3}
       propertyPath: m_Name
-      value: Torch Variant
+      value: Start/Stop Switch
       objectReference: {fileID: 0}
     - target: {fileID: 4829436605017213446, guid: b15375a201fc4d241a6fe4f250541d64, type: 3}
       propertyPath: m_Layer
@@ -15305,9 +15306,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1146954184}
   - component: {fileID: 1146954185}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Train Placeholder
-  m_TagString: Untagged
+  m_TagString: Train
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15333,6 +15334,7 @@ Transform:
   - {fileID: 1299757238}
   - {fileID: 226538070}
   - {fileID: 604098642}
+  - {fileID: 1451912902}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1146954185
@@ -19963,6 +19965,87 @@ Transform:
   - {fileID: 1892460629}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1451912901
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1451912902}
+  - component: {fileID: 1451912903}
+  - component: {fileID: 1451912904}
+  m_Layer: 2
+  m_Name: Trigger Zone Box Collider
+  m_TagString: Train
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1451912902
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1451912901}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1146954184}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1451912903
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1451912901}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.133359, y: 2.318865, z: 4}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &1451912904
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1451912901}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &1456460902
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21554,7 +21637,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -22926,7 +23009,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7308574725507538340, guid: bd91fbcacf35bf3419c7b0f9654600ff, type: 3}
       propertyPath: m_TagString
-      value: Train
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 7937195568730081054, guid: bd91fbcacf35bf3419c7b0f9654600ff, type: 3}
       propertyPath: m_LocalScale.x
@@ -23039,7 +23122,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 2.1333587, y: 2.3188648, z: 2.832619}
-  m_Center: {x: -0.00001001358, y: 1.1594324, z: 0}
+  m_Center: {x: -0.00001001358, y: 1.2, z: 0}
 --- !u!54 &1710245840
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -27775,7 +27858,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
