@@ -279,7 +279,7 @@ Transform:
   m_GameObject: {fileID: 9444214}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000002433816}
-  m_LocalPosition: {x: 20.86, y: 0, z: 20.44}
+  m_LocalPosition: {x: -21.09, y: 0, z: -0}
   m_LocalScale: {x: 1, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1647,7 +1647,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &107268604
 Light:
   m_ObjectHideFlags: 0
@@ -6739,7 +6739,7 @@ Transform:
   m_GameObject: {fileID: 506239747}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000002433816}
-  m_LocalPosition: {x: 23.44, y: 0.82, z: 20.44}
+  m_LocalPosition: {x: -23.502, y: 0.82, z: 0.183}
   m_LocalScale: {x: 1, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7006,38 +7006,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e4a3c0459c0676f4a81d72f14ce79673, type: 3}
---- !u!1 &539744553
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 539744554}
-  m_Layer: 0
-  m_Name: Trigger Zones Pivots
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &539744554
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 539744553}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 604098642}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &544728583
 GameObject:
   m_ObjectHideFlags: 0
@@ -7934,12 +7902,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 604098641}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 20.86, y: 0, z: 20.44}
+  m_LocalRotation: {x: 0.0009823571, y: 0.000515563, z: 0.01966956, w: 0.9998059}
+  m_LocalPosition: {x: 1.8699603, y: 0.033884168, z: -0.15693335}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 539744554}
+  m_Father: {fileID: 1146954184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &607516375
 PrefabInstance:
@@ -8742,7 +8710,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &673014092
 Light:
   m_ObjectHideFlags: 0
@@ -12329,7 +12297,7 @@ Transform:
   m_GameObject: {fileID: 907292807}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 23.27, y: 0, z: 14.8}
+  m_LocalPosition: {x: -17.57, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -12838,7 +12806,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &945500738
 Light:
   m_ObjectHideFlags: 0
@@ -15352,17 +15320,19 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1146954183}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0.00000002433816}
-  m_LocalPosition: {x: 23.5, y: 0, z: 20.44}
+  m_LocalRotation: {x: -0.0009823571, y: -0.000515563, z: -0.01966956, w: 0.9998059}
+  m_LocalPosition: {x: -23.52, y: 0.04, z: 0.15499878}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1525137345}
   - {fileID: 18429307}
   - {fileID: 853312073}
   - {fileID: 1710245836}
   - {fileID: 64414965}
   - {fileID: 1299757238}
   - {fileID: 226538070}
+  - {fileID: 604098642}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1146954185
@@ -15382,7 +15352,7 @@ MonoBehaviour:
   m_LoopMode: 1
   m_Method: 0
   m_Duration: 45
-  m_MaxSpeed: 4.0444183
+  m_MaxSpeed: 4.044419
   m_EasingMode: 0
   m_AlignmentMode: 1
   m_ObjectForwardAxis: 2
@@ -20304,7 +20274,7 @@ Transform:
   m_GameObject: {fileID: 1470472998}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.33, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -20810,6 +20780,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4, y: 0.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1525137344
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1525137345}
+  m_Layer: 0
+  m_Name: Player Exit Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1525137345
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525137344}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.11, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1146954184}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1526768416
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27635,7 +27636,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &2045714894
 Light:
   m_ObjectHideFlags: 0
@@ -28889,6 +28890,78 @@ MonoBehaviour:
   - m_EditModeType: 1
     m_Knots:
     - Position:
+        x: -23.52
+        y: 0.04
+        z: 0.15499878
+      TangentIn:
+        x: 0
+        y: 0
+        z: 0
+      TangentOut:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        value:
+          x: -0.0009823563
+          y: -0.0005155875
+          z: -0.019669563
+          w: 0.99980587
+    - Position:
+        x: -23.54
+        y: 0.08
+        z: 20.31
+      TangentIn:
+        x: 0
+        y: 0
+        z: 0
+      TangentOut:
+        x: -1.35
+        y: 0
+        z: 2.7
+      Rotation:
+        value:
+          x: 0.036282368
+          y: 0.30139217
+          z: -0.012985025
+          w: 0.9527212
+    - Position:
+        x: -19.01
+        y: 0
+        z: 22.81
+      TangentIn:
+        x: 0
+        y: 0
+        z: 0
+      TangentOut:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        value:
+          x: 0
+          y: 0
+          z: 0
+          w: 1
+    - Position:
+        x: 19.01
+        y: 0
+        z: 22.81
+      TangentIn:
+        x: 0
+        y: 0
+        z: 0
+      TangentOut:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        value:
+          x: 0
+          y: 0.7601149
+          z: 0
+          w: 0.64978874
+    - Position:
         x: 23.5
         y: 0
         z: 20.44
@@ -28978,61 +29051,15 @@ MonoBehaviour:
           y: 0
           z: 0
           w: 1
-    - Position:
-        x: -23.54
-        y: 0.08
-        z: 20.31
-      TangentIn:
-        x: 0
-        y: 0
-        z: 0
-      TangentOut:
-        x: -1.35
-        y: 0
-        z: 2.7
-      Rotation:
-        value:
-          x: 0.036282368
-          y: 0.30139217
-          z: -0.012985025
-          w: 0.9527212
-    - Position:
-        x: -19.01
-        y: 0
-        z: 22.81
-      TangentIn:
-        x: 0
-        y: 0
-        z: 0
-      TangentOut:
-        x: 0
-        y: 0
-        z: 0
-      Rotation:
-        value:
-          x: 0
-          y: 0
-          z: 0
-          w: 1
-    - Position:
-        x: 19.01
-        y: 0
-        z: 22.81
-      TangentIn:
-        x: 0
-        y: 0
-        z: 0
-      TangentOut:
-        x: 0
-        y: 0
-        z: 0
-      Rotation:
-        value:
-          x: 0
-          y: 0.7601149
-          z: 0
-          w: 0.64978874
     m_MetaData:
+    - Mode: 1
+      Tension: 0.5
+    - Mode: 4
+      Tension: 0.5
+    - Mode: 1
+      Tension: 0.5
+    - Mode: 1
+      Tension: 0.5
     - Mode: 4
       Tension: 0.5
     - Mode: 4
@@ -29040,12 +29067,6 @@ MonoBehaviour:
     - Mode: 1
       Tension: 0.5
     - Mode: 4
-      Tension: 0.5
-    - Mode: 1
-      Tension: 0.5
-    - Mode: 4
-      Tension: 0.5
-    - Mode: 1
       Tension: 0.5
     - Mode: 1
       Tension: 0.5
@@ -30083,7 +30104,6 @@ SceneRoots:
   - {fileID: 468247612}
   - {fileID: 1773064390}
   - {fileID: 1670545796}
-  - {fileID: 539744554}
   - {fileID: 1638325407}
   - {fileID: 896069709}
   - {fileID: 1704382221}

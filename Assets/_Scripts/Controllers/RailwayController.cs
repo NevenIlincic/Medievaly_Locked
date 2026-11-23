@@ -13,6 +13,8 @@ public class RailwayController : MonoBehaviour
     [SerializeField] private GameObject trainExitButton;
     //[SerializeField] private GameObject[] trainButtons;
 
+    private Vector3 playerPositionAfterExit;
+
     //Scripts
     private Player playerInfoScript;
     private RailwayButton trainEnterButtonScript;
@@ -21,15 +23,10 @@ public class RailwayController : MonoBehaviour
 
     private bool isPlayerOnTrain = false;
     private bool isInExitTrainZone = true;
-    private void Awake()
-    {
-        playerInfoScript = player.GetComponent<Player>();
-        splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
-        hudButtonsController = hudControllerObject.GetComponent<HUDButtonsController>();
-        trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
-
-
-    }
+    //private void Start()
+    //{
+       
+    //}
   
     private void LateUpdate()
     {
@@ -45,6 +42,12 @@ public class RailwayController : MonoBehaviour
         InteractiveSignals.OnTrainExit += ExitTrain;
         InteractiveSignals.OnTrainExitZoneEntered += OnTrainExitZoneEntered;
         InteractiveSignals.OnTrainExitZoneExited += OnTrainExitZoneExited;
+
+        playerInfoScript = player.GetComponent<Player>();
+        splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
+        hudButtonsController = hudControllerObject.GetComponent<HUDButtonsController>();
+        trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
+        playerPositionAfterExit = trainPlaceholder.transform.GetChild(0).transform.position;
     }
  
 
@@ -59,11 +62,12 @@ public class RailwayController : MonoBehaviour
     }
     private void MovePlayerOnRailway()
     {
-        playerInfoScript.SetTeleportationPoint(player.transform.position);
+        //playerInfoScript.SetTeleportationPoint(player.transform.position);
+        playerInfoScript.SetTeleportationPoint(playerPositionAfterExit);
         //player.transform.position = trainPlaceholder.transform.position;
         hudButtonsController.DeactivateCurrentHudButtons();
         isPlayerOnTrain = true;
-        SetTrainExitButtonActive(true);
+        Interactable.EnableInteractable(trainExitButton);
         //Debug.Log($"PRE TELEPORTOVANJA: {playerInfoScript.teleportPoint}");
     }
     private void StartTrain()
