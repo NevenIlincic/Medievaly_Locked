@@ -8,14 +8,30 @@ public class InteractionTriggerZone : MonoBehaviour
     [SerializeField] private string interactiveLayer = "Interactive";
     [SerializeField] private bool propagateToChildren = false;
     [SerializeField] private bool changeParentLayer = true;
+    [SerializeField] private bool followParent = true;
 
     [SerializeField] private GameObject interactiveObject;
-
+    [SerializeField] private GameObject triggerZonePivot;
+ 
     //private void Awake()
     //{
     //    parentObject = transform.parent.gameObject;
     //}
 
+    private void LateUpdate()
+    {
+        if (followParent)
+        {
+            if (triggerZonePivot != null)
+            {
+                gameObject.transform.position = triggerZonePivot.transform.position;
+            }
+            else
+            {
+                gameObject.transform.position = interactiveObject.gameObject.transform.position;
+            }
+        }
+    }
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))

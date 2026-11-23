@@ -10,6 +10,7 @@ TagManager:
   - Cube_3
   - Vase
   - Pot
+  - Train
   layers:
   - Default
   - TransparentFX

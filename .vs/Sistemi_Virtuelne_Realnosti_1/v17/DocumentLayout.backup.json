@@ -3,16 +3,52 @@
   "WorkspaceRootPath": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\railwaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\railwaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\trainstartstopswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\trigger zones\\trainexitzonetriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\trigger zones\\trainexitzonetriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\signals\\interactivesignals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\signals\\interactivesignals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\trainstartstopswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\trainstartstopswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\pickableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\pickableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\railwaybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\railwaybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\place spot\\placespot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\place spot\\placespot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\lightswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\lightswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\starttrainbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\nexthudpagebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\nexthudpagebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,45 +78,141 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainExitZoneTriggerZone.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Trigger Zones\\TrainExitZoneTriggerZone.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Trigger Zones\\TrainExitZoneTriggerZone.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Trigger Zones\\TrainExitZoneTriggerZone.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Trigger Zones\\TrainExitZoneTriggerZone.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T18:10:14.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "RailwayController.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\RailwayController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\RailwayController.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAIA0wF4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:27:00.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PickableObject.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\PickableObject.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\PickableObject.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\PickableObject.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\PickableObject.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwEkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:26:32.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RailwayButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\RailwayButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\RailwayButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\RailwayButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\RailwayButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:25:29.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlaceSpot.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Place Spot\\PlaceSpot.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAnwCsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T22:41:38.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InteractiveSignals.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Signals\\InteractiveSignals.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwEgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T22:30:39.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LightSwitch.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\LightSwitch.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\LightSwitch.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\LightSwitch.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\LightSwitch.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA0wAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T22:11:49.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Torch.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T22:05:17.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "LightController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\LightController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\LightController.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\LightController.cs",
               "RelativeToolTip": "Assets\\_Scripts\\LightController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T21:57:04.219Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-22T21:57:04.219Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Interactable.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAwwKUAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwAQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-22T18:23:23.5Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "TrainStartStopSwitch.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T18:15:43.774Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-22T18:15:43.774Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "StartTrainButton.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\StartTrainButton.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\StartTrainButton.cs",
@@ -96,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 13,
               "Title": "NextHudPageButton.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\NextHudPageButton.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\NextHudPageButton.cs",
@@ -108,13 +236,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "InteractionTriggerZone.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-22T17:37:08.793Z"
             }

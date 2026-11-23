@@ -65,4 +65,10 @@ public static class InteractiveSignals
     public static void TriggerOnPanelCodeButtonPressed(int digit) => OnPanelCodeButtonPressed?.Invoke(digit);
     public static void TriggerOnExitCodeMatched() => OnExitCodeMatched?.Invoke();
 
+
+    // Railway Signals
+    public static event Action OnTrainExitZoneEntered;
+    public static event Action OnTrainExitZoneExited;
+    public static void TriggerOnTrainExitZoneEntered() => OnTrainExitZoneEntered?.Invoke();
+    public static void TriggerOnTrainExitZoneExited() => OnTrainExitZoneExited?.Invoke();
 }

@@ -92,6 +92,7 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\PickableObject.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
     <Compile Include="Assets\TrueTrackSystem\TrackBuilderTools\SplineManager.cs" />
+    <Compile Include="Assets\_Scripts\Trigger Zones\TrainExitZoneTriggerZone.cs" />
     <Compile Include="Assets\_Scripts\LookToWalk.cs" />
     <Compile Include="Assets\_Scripts\Signals\InteractiveSignals.cs" />
     <Compile Include="Assets\_Scripts\Controllers\PlayerMovementController.cs" />

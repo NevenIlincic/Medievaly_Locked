@@ -22,7 +22,7 @@ public class TrainStartStopSwitch : Interactable
     protected override void Interact()
     {
         isOn = !isOn;
-
+        Debug.Log("OVDE");
         if (isOn)
         {
             ApplyRotation(turnedOnAngle);
