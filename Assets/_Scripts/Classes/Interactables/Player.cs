@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Splines;
 
-public class Player : Interactable
+public class Player : MonoBehaviour
 {
     [SerializeField] private SplineContainer railwayPathContainer;
 
@@ -32,12 +32,18 @@ public class Player : Interactable
     //    Vector3 localStartPoint = (Vector3)railwayPath[0].Position;
     //    railwayStartPoint = railwayPathContainer.transform.TransformPoint(localStartPoint);
     //}
-    protected override void Awake()
+    private void Awake()
     {
         InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
     }
+    //protected override void Awake()
+    //{
+    //    InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
+    //    InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
+    //    InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+    //}
     private void OnDestroy()
     {
         InteractiveSignals.OnRailwayButtonPressed -= OnRailwayButtonPressed;
@@ -52,10 +58,10 @@ public class Player : Interactable
         Vector3 localStartPoint = (Vector3)railwayPath[0].Position;
         railwayStartPoint = railwayPathContainer.transform.TransformPoint(localStartPoint);
     }
-    protected override void Interact()
-    {
+    //protected override void Interact()
+    //{
      
-    }
+    //}
 
     public void ActivateWalkMode()
     {

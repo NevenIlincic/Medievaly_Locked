@@ -4,35 +4,50 @@ using UnityEngine;
 using UnityEngine.Animations;
 using UnityEngine.Splines;
 
+enum TrainMoveDirection
+{
+    Forward,
+    Backward
+}
 public class RailwayController : MonoBehaviour
 {
     [SerializeField] private GameObject player;
     [SerializeField] private GameObject trainEnterButton;
     [SerializeField] private GameObject trainPlaceholder;
     [SerializeField] private GameObject hudControllerObject;
-    [SerializeField] private GameObject trainExitButton;
+    [SerializeField] private GameObject playerPositionObjectAfterExit;
     //[SerializeField] private GameObject[] trainButtons;
-
-    private GameObject playerPositionObjectAfterExit;
-
+    [Header("Train interactables")]
+    [SerializeField] private GameObject trainExitButton;
+    [SerializeField] private TrainStartStopSwitch trainStartStopSwitchScript;
+    [SerializeField] private TrainBackAndForthMovementSwitch trainBackAndForthMovementSwitch;
     //Scripts
     private Player playerInfoScript;
     private RailwayButton trainEnterButtonScript;
     private HUDButtonsController hudButtonsController;
     private SplineAnimate splineAnimate;
-    [SerializeField] private TrainStartStopSwitch trainStartStopSwitchScript;
 
     private bool isPlayerOnTrain = false;
     private bool isInExitTrainZone = true;
+    private bool isTrainStopped = true;
+    private TrainMoveDirection trainMoveDirection = TrainMoveDirection.Forward;
     //private void Start()
     //{
-       
+
     //}
-  
+
+    private void Update()
+    {
+        HandleTrainMovement();
+       
+    }
+
     private void LateUpdate()
     {
         if (!isPlayerOnTrain) { return; }
-        player.transform.position = trainPlaceholder.transform.position; 
+
+        player.transform.position = trainPlaceholder.transform.position;
+        player.transform.rotation = trainPlaceholder.transform.rotation;
     }
 
     private void Start()
@@ -43,12 +58,14 @@ public class RailwayController : MonoBehaviour
         InteractiveSignals.OnTrainExit += ExitTrain;
         InteractiveSignals.OnTrainExitZoneEntered += OnTrainExitZoneEntered;
         InteractiveSignals.OnTrainExitZoneExited += OnTrainExitZoneExited;
+        trainBackAndForthMovementSwitch.OnSwitchChanged += OnMovementSwitchChanged;
 
         playerInfoScript = player.GetComponent<Player>();
         splineAnimate = trainPlaceholder.GetComponent<SplineAnimate>();
         hudButtonsController = hudControllerObject.GetComponent<HUDButtonsController>();
         trainEnterButtonScript = trainEnterButton.GetComponent<RailwayButton>();
-        playerPositionObjectAfterExit = trainPlaceholder.transform.GetChild(0).gameObject;
+        //playerPositionObjectAfterExit = trainPlaceholder.transform.GetChild(0).gameObject;
+        SetTrainExitButtonActive(false);
     }
  
 
@@ -60,42 +77,78 @@ public class RailwayController : MonoBehaviour
         InteractiveSignals.OnTrainExit -= ExitTrain;
         InteractiveSignals.OnTrainExitZoneEntered -= OnTrainExitZoneEntered;
         InteractiveSignals.OnTrainExitZoneExited -= OnTrainExitZoneExited;
+        trainBackAndForthMovementSwitch.OnSwitchChanged -= OnMovementSwitchChanged;
+    }
+    
+    private void HandleTrainMovement()
+    {
+        if (isTrainStopped) { return; }
+
+        float step = Time.deltaTime / splineAnimate.Duration;
+        if (trainMoveDirection == TrainMoveDirection.Backward)
+        {
+            step = -step;
+        }
+        float splineElapsedTime = splineAnimate.NormalizedTime + step;
+        splineElapsedTime = Mathf.Repeat(splineElapsedTime, 1f);
+
+        splineAnimate.NormalizedTime = splineElapsedTime;
     }
     private void MovePlayerOnRailway()
     {
-        //playerInfoScript.SetTeleportationPoint(player.transform.position);
-        playerInfoScript.SetTeleportationPoint(playerPositionObjectAfterExit.transform.position);
-        //player.transform.position = trainPlaceholder.transform.position;
+        if (isPlayerOnTrain) { return; }
+
+        player.transform.position = trainPlaceholder.transform.position;
+
         hudButtonsController.DeactivateCurrentHudButtons();
         trainEnterButtonScript.SetCanPress(false);
         isPlayerOnTrain = true;
         Interactable.EnableInteractable(trainExitButton);
-        //Debug.Log($"PRE TELEPORTOVANJA: {playerInfoScript.teleportPoint}");
     }
     private void StartTrain()
     {
+        SetTrainExitButtonActive(false);
         if (splineAnimate != null)
         {
-            splineAnimate.Play();
+            isTrainStopped = false;
         }
     }
     private void StopTrain()
     {
         if (splineAnimate != null)
         {
-            splineAnimate.Pause();
+            isTrainStopped = true;
+        }
+        if (isInExitTrainZone)
+        {
+            SetTrainExitButtonActive(true);
+        }
+        else
+        {
+            SetTrainExitButtonActive(false);
         }
     }
 
     private void ExitTrain()
     {
+        if (!isPlayerOnTrain) { return; }
         isPlayerOnTrain = false;
         StopTrain();
+        StartCoroutine(ExitRoutine());
+    }
+
+    private IEnumerator ExitRoutine()
+    {
+
+        yield return new WaitForEndOfFrame();
         player.transform.position = playerPositionObjectAfterExit.transform.position;
-        trainEnterButtonScript.SetCanPress(true);
+
         hudButtonsController.ActivateCurrentHudButtons();
         trainStartStopSwitchScript.TurnOffManually();
         Interactable.DisableInteractable(trainExitButton);
+
+        yield return new WaitForSeconds(0.5f);
+        trainEnterButtonScript.SetCanPress(true);
     }
 
     private void SetTrainExitButtonActive(bool isActive)
@@ -105,10 +158,27 @@ public class RailwayController : MonoBehaviour
 
     private void OnTrainExitZoneEntered()
     {
-        SetTrainExitButtonActive(true);
+        isInExitTrainZone = true;
     }
     private void OnTrainExitZoneExited()
     {
-        SetTrainExitButtonActive(false);
+        isInExitTrainZone = false;
+    }
+
+    private void OnMovementSwitchChanged(bool isForward)
+    {
+        if (splineAnimate != null)
+        {
+            if (isForward)
+            {
+                trainMoveDirection = TrainMoveDirection.Forward;
+                trainBackAndForthMovementSwitch.TurnOnManually();
+            }
+            else
+            {
+                trainMoveDirection = TrainMoveDirection.Backward;
+                trainBackAndForthMovementSwitch.TurnOffManually();
+            }
+        }
     }
 }

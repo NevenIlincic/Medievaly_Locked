@@ -18,6 +18,10 @@ public class TrainStartStopSwitch : Interactable
 
         ApplyRotation(turnedOffAngle);
     }
+    protected override void BeforeInteract()
+    {
+        
+    }
 
     protected override void Interact()
     {

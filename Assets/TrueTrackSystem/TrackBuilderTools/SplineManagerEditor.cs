@@ -3,7 +3,7 @@ using UnityEditor;
 
 namespace TrueTrackSystem
 {
-
+#if UNITY_EDITOR
     [CustomEditor(typeof(SplineManager))]
     public class SplineManagerEditor : Editor
     {
@@ -22,4 +22,5 @@ namespace TrueTrackSystem
             }
         }
     }
+#endif
 }

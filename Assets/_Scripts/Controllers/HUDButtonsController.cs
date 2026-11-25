@@ -34,18 +34,21 @@ public class HUDButtonsController : MonoBehaviour
     //    InteractiveSignals.OnRailwayButtonPressed -= ChangeToTrainHud;
     //}
     
-    private void Awake()
-    {
-        //activePageIndex = currentPageIndex;
-        cameraController = playerCamera.GetComponent<CameraController>();
-        hudPages.Add(HudButtonsPage0);
-        hudPages.Add(HudButtonsPage1);
+    //private void Awake()
+    //{
+    //    //activePageIndex = currentPageIndex;
+    //    //cameraController = playerCamera.GetComponent<CameraController>();
+    //    //hudPages.Add(HudButtonsPage0);
+    //    //hudPages.Add(HudButtonsPage1);
      
-       // hudPages.Add(trainHudButtons);
-    }
+    //   // hudPages.Add(trainHudButtons);
+    //}
 
     private void Start()
     {
+        cameraController = playerCamera.GetComponent<CameraController>();
+        hudPages.Add(HudButtonsPage0);
+        hudPages.Add(HudButtonsPage1);
 
         arcAngle = hudPages[currentPageIndex].Count * angleOffset;
         ActivateCurrentPageButtons(hudPages[currentPageIndex]);

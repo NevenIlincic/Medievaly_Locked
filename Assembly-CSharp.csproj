@@ -90,6 +90,7 @@
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\ObjectController.cs" />
     <Compile Include="Assets\_Scripts\Trigger Zones\TutorialPlaceDownTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\PickableObject.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\TrainBackAndForthMovementSwitch.cs" />
     <Compile Include="Assets\_Scripts\Teleporter.cs" />
     <Compile Include="Assets\TrueTrackSystem\TrackBuilderTools\SplineManager.cs" />
     <Compile Include="Assets\_Scripts\Trigger Zones\TrainExitZoneTriggerZone.cs" />
