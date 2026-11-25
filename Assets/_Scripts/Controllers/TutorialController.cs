@@ -5,8 +5,9 @@ using UnityEngine.SceneManagement;
 
 public class TutorialController : MonoBehaviour
 {
+    [SerializeField] private LightController lightController;
+
     [SerializeField] private GameObject[] tutorialStepObjects;
-    [SerializeField] private Light pointLight;
 
     [SerializeField] private GameObject nextHudPageButton;
     [SerializeField] private RecenterHudButton recenterHudButton;
@@ -64,7 +65,7 @@ public class TutorialController : MonoBehaviour
         if (currentStep == 2 && !flashlightHudButton.GetTutorialStepCompleted())
         {
             flashlightHudButton.SetTutorialStepCompleted(true);
-            pointLight.enabled = true;
+            lightController.OnLightTurnedOn();
             pickableObject.gameObject.SetActive(true);
             codePanel.SetActive(true);
             lightSwitch.SetActive(true);
@@ -78,7 +79,7 @@ public class TutorialController : MonoBehaviour
     {
         if (currentStep == 1)
         {
-            pointLight.enabled = false;
+            lightController.OnLightTurnedOff();
             InteractiveSignals.TriggerOnLightTurnedOff();
             moveStepGameObject.SetActive(false);
             OnTutorialStepCompleted();

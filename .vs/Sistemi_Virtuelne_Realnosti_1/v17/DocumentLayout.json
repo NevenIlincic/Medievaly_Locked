@@ -1,44 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\railwaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\railwaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\trainbackandforthmovementswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\trainbackandforthmovementswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\trainstartstopswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\trainstartstopswitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactiontriggerzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\controllers\\playermovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\playermovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\samples\\google cardboard xr plugin for unity\\1.23.0\\hello cardboard\\scripts\\vrmodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\samples\\google cardboard xr plugin for unity\\1.23.0\\hello cardboard\\scripts\\vrmodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\exittrainbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\exittrainbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -46,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -55,117 +18,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TrainBackAndForthMovementSwitch.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAA1wBkAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T12:52:35.388Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TrainStartStopSwitch.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAowC0AAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T23:11:57.151Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "InteractionTriggerZone.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\InteractionTriggerZone.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAwBEAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T23:07:05.959Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Floor.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T23:05:11.24Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PlayerMovementController.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\PlayerMovementController.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\PlayerMovementController.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\PlayerMovementController.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Controllers\\PlayerMovementController.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T23:04:45.932Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "VrModeController.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\Samples\\Google Cardboard XR Plugin for Unity\\1.23.0\\Hello Cardboard\\Scripts\\VrModeController.cs",
-              "RelativeDocumentMoniker": "Assets\\Samples\\Google Cardboard XR Plugin for Unity\\1.23.0\\Hello Cardboard\\Scripts\\VrModeController.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\Samples\\Google Cardboard XR Plugin for Unity\\1.23.0\\Hello Cardboard\\Scripts\\VrModeController.cs",
-              "RelativeToolTip": "Assets\\Samples\\Google Cardboard XR Plugin for Unity\\1.23.0\\Hello Cardboard\\Scripts\\VrModeController.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T22:50:06.158Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Player.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Player.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\Player.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Player.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\Player.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAcwD8AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T22:43:13.994Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ExitTrainButton.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\ExitTrainButton.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\ExitTrainButton.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\ExitTrainButton.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\ExitTrainButton.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T22:03:54.604Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RailwayController.cs",
-              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\RailwayController.cs",
-              "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
-              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\RailwayController.cs",
-              "RelativeToolTip": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAkwG0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T21:06:48.628Z",
-              "EditorCaption": ""
             }
           ]
         }

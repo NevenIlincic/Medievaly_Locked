@@ -64,9 +64,10 @@
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\TrainBackAndForthMovementSwitch.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wBkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T12:52:35.388Z"
+              "WhenOpened": "2026-11-25T12:52:35.388Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -76,9 +77,10 @@
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\TrainStartStopSwitch.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowC0AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T23:11:57.151Z"
+              "WhenOpened": "2026-11-24T23:11:57.151Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -160,7 +162,7 @@
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\RailwayController.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Controllers\\RailwayController.cs",
-              "ViewState": "AgIAAJcAAAAAAAAAAAAIwCsAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwG0AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T21:06:48.628Z",
               "EditorCaption": ""

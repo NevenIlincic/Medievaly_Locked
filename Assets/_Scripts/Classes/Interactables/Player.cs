@@ -53,10 +53,13 @@ public class Player : MonoBehaviour
 
     private void Start()
     {
-        Spline railwayPath = railwayPathContainer.Spline;
+        if (railwayPathContainer != null)
+        {
+            Spline railwayPath = railwayPathContainer.Spline;
 
-        Vector3 localStartPoint = (Vector3)railwayPath[0].Position;
-        railwayStartPoint = railwayPathContainer.transform.TransformPoint(localStartPoint);
+            Vector3 localStartPoint = (Vector3)railwayPath[0].Position;
+            railwayStartPoint = railwayPathContainer.transform.TransformPoint(localStartPoint);
+        }
     }
     //protected override void Interact()
     //{

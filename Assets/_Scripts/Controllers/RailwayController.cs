@@ -131,6 +131,7 @@ public class RailwayController : MonoBehaviour
 
     private void ExitTrain()
     {
+        player.transform.rotation = Quaternion.identity;
         if (!isPlayerOnTrain) { return; }
         isPlayerOnTrain = false;
         StopTrain();

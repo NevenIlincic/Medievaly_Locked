@@ -43,8 +43,8 @@ public class SettingsController : MonoBehaviour
         settingsHudHeightButton2.OnHudHeightChanged += OnHudHeightChanged;
 
         hudActivationAngle.text = $"{hudActivationAngleValue}";
-        gazeTime.text = $"{gazeTimeLimitValue}s";
-        hudHeight.text = $"{hudHeightValue}";
+        gazeTime.text = $"{gazeTimeLimitValue:F1}s";
+        hudHeight.text = $"{hudHeightValue:F1}";
     }
     private void OnDestroy()
     {
@@ -70,7 +70,7 @@ public class SettingsController : MonoBehaviour
         {
             hudActivationAngleValue = MaxAngle;
         }
-        hudActivationAngle.text = $"{hudActivationAngleValue}";
+        hudActivationAngle.text = $"{hudActivationAngleValue:F1}";
 
     }
 
@@ -85,7 +85,7 @@ public class SettingsController : MonoBehaviour
         {
             gazeTimeLimitValue = MaxGazeTime;
         }
-        gazeTime.text = $"{gazeTimeLimitValue}s";
+        gazeTime.text = $"{gazeTimeLimitValue:F1}s";
     }
     private void OnHudHeightChanged(float heightStep)
     {
@@ -98,7 +98,7 @@ public class SettingsController : MonoBehaviour
         {
             hudHeightValue = MaxHudHeight;
         }
-        hudHeight.text = $"{hudHeightValue}";
+        hudHeight.text = $"{hudHeightValue:F1}";
     }
 
     public float GetHudActivationAngleValue()

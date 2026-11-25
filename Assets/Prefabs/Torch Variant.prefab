@@ -50,9 +50,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2107121488743426326, guid: c3c83cbba8f5df54e80e45b47e970333, type: 3}
       propertyPath: m_Name
-      value: Torch (1) Variant
+      value: Torch Variant
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3366114672226695678, guid: c3c83cbba8f5df54e80e45b47e970333, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

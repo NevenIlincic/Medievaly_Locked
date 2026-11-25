@@ -18,14 +18,14 @@ public class LightController : MonoBehaviour
         InteractiveSignals.OnLightTurnedOff -= OnLightTurnedOff;
     }
 
-    private void OnLightTurnedOn()
+    public void OnLightTurnedOn()
     {
         foreach (Torch torch in torches)
         {
             torch.TurnOn();
         }
     }
-    private void OnLightTurnedOff()
+    public void OnLightTurnedOff()
     {
         foreach (Torch torch in torches)
         {
