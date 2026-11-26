@@ -29,4 +29,23 @@ public class DarkBalloonsController : MonoBehaviour
     {
         darkBalloonsHolder.SetActive(false);
     }
+
+    public void DestroyUnnecessaryBottles(int firstCodeNumber)
+    {
+        int numBottlesToDestroy = 9 - firstCodeNumber;
+        Transform holderTransform = darkBalloonsHolder.transform;
+        List<GameObject> redBottlesGameObjects = new List<GameObject>();
+        foreach (Transform bottleTransform in holderTransform)
+        {
+            redBottlesGameObjects.Add(bottleTransform.gameObject);
+        }
+        numBottlesToDestroy = Mathf.Min(numBottlesToDestroy, redBottlesGameObjects.Count);
+        for (int i = 0; i < numBottlesToDestroy; i++) 
+        {
+            int randomIndex = Random.Range(0, redBottlesGameObjects.Count);
+            GameObject bottleToDestroy = redBottlesGameObjects[randomIndex];
+            redBottlesGameObjects.RemoveAt(randomIndex);
+            Destroy(bottleToDestroy);
+        }
+    }
 }

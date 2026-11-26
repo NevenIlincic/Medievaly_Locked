@@ -5,6 +5,9 @@ using UnityEngine;
 
 public class ExitCodeController : MonoBehaviour
 {
+    [Header("Bottle Controllers")]
+    [SerializeField] private DarkBalloonsController darkBalloonsController;
+    [SerializeField] private LightBalloonsController lightBalloonsController;
     [Header("Code Text")]
     [SerializeField] private Sprite[] digitSprites;
 
@@ -41,6 +44,8 @@ public class ExitCodeController : MonoBehaviour
     {
         //pickableObjectsCode.SetActive(false);
         Debug.Log($"{firstCodeNumber}-{secondCodeNumber}-{thirdCodeNumber}-{fourthCodeNumber}-{fifthCodeNumber}");
+        darkBalloonsController.DestroyUnnecessaryBottles(firstCodeNumber);
+        lightBalloonsController.DestroyUnnecessaryBottles(secondCodeNumber);
     }
    
 
