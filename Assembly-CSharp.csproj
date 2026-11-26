@@ -83,6 +83,7 @@
     <Compile Include="Assets\_Scripts\Controllers\RailwayController.cs" />
     <Compile Include="Assets\_Scripts\Billboard.cs" />
     <Compile Include="Assets\_Scripts\Controllers\ExitCodeController.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\MainMenuController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\StopTrainButton.cs" />
     <Compile Include="Assets\_Scripts\Trigger Zones\TutorialMoveStepTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\RecenterHudButton.cs" />
@@ -119,6 +120,8 @@
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\PickUpObjectHudButton.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\Settings_Panel_Buttons\SettingsGazeTimeButton.cs" />
     <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_HeroInteractive.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\LevelController.cs" />
+    <Compile Include="Assets\_Scripts\Controllers\FadeInOutController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitApplicationButton.cs" />
     <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_DoorKey.cs" />
     <Compile Include="Assets\AN Interactive Physical Door Pack\Scripts\AN_Button.cs" />

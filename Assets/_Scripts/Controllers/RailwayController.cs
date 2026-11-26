@@ -16,6 +16,7 @@ public class RailwayController : MonoBehaviour
     [SerializeField] private GameObject trainPlaceholder;
     [SerializeField] private GameObject hudControllerObject;
     [SerializeField] private GameObject playerPositionObjectAfterExit;
+    [SerializeField] private Camera mainCamera;
     //[SerializeField] private GameObject[] trainButtons;
     [Header("Train interactables")]
     [SerializeField] private GameObject trainExitButton;
@@ -31,10 +32,7 @@ public class RailwayController : MonoBehaviour
     private bool isInExitTrainZone = true;
     private bool isTrainStopped = true;
     private TrainMoveDirection trainMoveDirection = TrainMoveDirection.Forward;
-    //private void Start()
-    //{
 
-    //}
 
     private void Update()
     {
@@ -136,6 +134,11 @@ public class RailwayController : MonoBehaviour
         isPlayerOnTrain = false;
         StopTrain();
         StartCoroutine(ExitRoutine());
+
+        //Camera rotation
+        Quaternion cameraRotation = mainCamera.transform.rotation;
+        cameraRotation.z = 0f;
+        mainCamera.transform.rotation = cameraRotation;
     }
 
     private IEnumerator ExitRoutine()
