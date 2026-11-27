@@ -19,10 +19,12 @@ public class PutDownObjectHudButton : Interactable
         if (playerInfoScript.isPuttingDownModeActivated)
         {
             DeactivatePuttingDownMode();
+            SetNotActiveMaterial();
         }
         else
         {
             ActivatePuttingDownMode();
+            SetActiveMaterial();
         }
     }
 

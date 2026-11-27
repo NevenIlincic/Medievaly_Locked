@@ -37,11 +37,13 @@ public class FlashlightButton : Interactable
     {
         isEnabled = true;
         playerFlashlight.enabled = true;
+        SetActiveMaterial();
     }
     private void TurnOff()
     {
         isEnabled = false;
         playerFlashlight.enabled = false;
+        SetNotActiveMaterial();
         if (isTutorial)
         {
             TriggerOnFlashlightTurnedOff();

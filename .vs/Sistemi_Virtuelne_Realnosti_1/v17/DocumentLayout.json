@@ -3,32 +3,60 @@
   "WorkspaceRootPath": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\lightballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\lightballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\darkballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\darkballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\pickupobjecthudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\pickupobjecthudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\putdownobjecthudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\putdownobjecthudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\playermovebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\playermovebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\settingshudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\settingshudbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\exitapplicationbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\exitapplicationbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\flashlightbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\flashlightbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\classes\\interactables\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\controllers\\hudbuttonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\hudbuttonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|d:\\fakultet\\master\\sistemi virtuelne realnosti\\sistemi_virtuelne_realnosti_1\\assets\\_scripts\\controllers\\lightballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\lightballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\controllers\\darkballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\darkballoonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\controllers\\exitcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\torches\\torch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\lightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\classes\\interactables\\hud_buttons\\exitapplicationbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\classes\\interactables\\hud_buttons\\exitapplicationbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D5637A67-2F5A-38DD-BC78-A2B63740A5ED}|Assembly-CSharp.csproj|D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\assets\\_scripts\\controllers\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,8 +78,86 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PutDownObjectHudButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PutDownObjectHudButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PutDownObjectHudButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PutDownObjectHudButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PutDownObjectHudButton.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:58:02.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PickUpObjectHudButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PickUpObjectHudButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PickUpObjectHudButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PickUpObjectHudButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PickUpObjectHudButton.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:56:14.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerMoveButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PlayerMoveButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PlayerMoveButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PlayerMoveButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\PlayerMoveButton.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA7wDsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:53:30.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SettingsHudButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\SettingsHudButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\SettingsHudButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\SettingsHudButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\SettingsHudButton.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:46:59.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Floor.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\Floor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:37:34.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Interactable.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\Interactable.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAwwHkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:19:54.597Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
@@ -62,7 +168,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "FlashlightButton.cs",
+              "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\FlashlightButton.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\FlashlightButton.cs",
+              "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\FlashlightButton.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\FlashlightButton.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:19:31.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "LightBalloonsController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\LightBalloonsController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\LightBalloonsController.cs",
@@ -75,7 +194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "ExitCodeController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
@@ -83,12 +202,11 @@
               "RelativeToolTip": "Assets\\_Scripts\\Controllers\\ExitCodeController.cs",
               "ViewState": "AgIAACIAAAAAAAAAAAAQwC4AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:58:48.199Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:58:48.199Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "LightController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\LightController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\LightController.cs",
@@ -96,12 +214,11 @@
               "RelativeToolTip": "Assets\\_Scripts\\LightController.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:41:55.527Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:41:55.527Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "Torch.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
@@ -109,12 +226,11 @@
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Torches\\Torch.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:40:22.632Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:40:22.632Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 9,
               "Title": "DarkBalloonsController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\DarkBalloonsController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\DarkBalloonsController.cs",
@@ -122,12 +238,11 @@
               "RelativeToolTip": "Assets\\_Scripts\\Controllers\\DarkBalloonsController.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAwwCcAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:39:43.875Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:39:43.875Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "MainMenuController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\MainMenuController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\MainMenuController.cs",
@@ -139,19 +254,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "HUDButtonsController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\HUDButtonsController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\HUDButtonsController.cs",
               "ToolTip": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\HUDButtonsController.cs",
               "RelativeToolTip": "Assets\\_Scripts\\Controllers\\HUDButtonsController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAjwDEAAABXAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwDEAAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T13:43:22.255Z"
+              "WhenOpened": "2026-11-26T13:43:22.255Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "LevelController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\LevelController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\LevelController.cs",
@@ -163,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "ExitApplicationButton.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\ExitApplicationButton.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\ExitApplicationButton.cs",
@@ -171,12 +287,11 @@
               "RelativeToolTip": "Assets\\_Scripts\\Classes\\Interactables\\HUD_Buttons\\ExitApplicationButton.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwBgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T13:30:41.407Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T13:30:41.407Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "FadeInOutController.cs",
               "DocumentMoniker": "D:\\Fakultet\\Master\\Sistemi Virtuelne Realnosti\\Sistemi_Virtuelne_Realnosti_1\\Assets\\_Scripts\\Controllers\\FadeInOutController.cs",
               "RelativeDocumentMoniker": "Assets\\_Scripts\\Controllers\\FadeInOutController.cs",

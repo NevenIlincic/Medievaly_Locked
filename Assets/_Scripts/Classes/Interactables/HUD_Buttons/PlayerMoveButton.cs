@@ -57,10 +57,12 @@ public class PlayerMoveButton : Interactable
         if (playerScript.isWalkModeActivated)
         {
             DeactivateWalkMode();
+            SetNotActiveMaterial();
         }
         else
         {
             ActivateWalkMode();
+            SetActiveMaterial();
         }
     }
 

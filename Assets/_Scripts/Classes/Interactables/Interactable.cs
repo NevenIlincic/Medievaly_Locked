@@ -4,6 +4,10 @@ using UnityEngine;
 
 public abstract class Interactable : MonoBehaviour
 {
+    [Header("Selected/Not selected sprite icons")]
+    [SerializeField] private Material selectedMaterial;
+    [SerializeField] private Material notSelectedMaterial;
+
     [SerializeField] private GameObject buttonIconObject;
     private Renderer buttonIconRenderer;
     private MeshCollider collider;
@@ -43,10 +47,10 @@ public abstract class Interactable : MonoBehaviour
             buttonIconRenderer = buttonIconObject.GetComponent<Renderer>();
         }
         collider = GetComponent<MeshCollider>();
+        meshRenderer = GetComponent<MeshRenderer>();
         //Material info
         if (hasShaderMaterial)
         {
-            meshRenderer = GetComponent<MeshRenderer>();
 
             materialPropertyBlock = new MaterialPropertyBlock();
             outlineSizeId = Shader.PropertyToID(outlineSizeShaderProperty);
@@ -58,6 +62,17 @@ public abstract class Interactable : MonoBehaviour
     protected virtual void Start()
     {
 
+    }
+
+    protected void SetActiveMaterial()
+    {
+        if (buttonIconRenderer == null || selectedMaterial == null) { return; }
+        buttonIconRenderer.sharedMaterial = selectedMaterial;
+    }
+    protected void SetNotActiveMaterial()
+    {
+        if (buttonIconRenderer == null || notSelectedMaterial == null) { return; }
+        buttonIconRenderer.sharedMaterial = notSelectedMaterial;
     }
 
     // Update is called once per frame
@@ -136,6 +151,7 @@ public abstract class Interactable : MonoBehaviour
         if (!isVisible)
         {
             collider.enabled = false;
+            SetNotActiveMaterial();
             buttonIconRenderer.enabled = false;
         }
         else

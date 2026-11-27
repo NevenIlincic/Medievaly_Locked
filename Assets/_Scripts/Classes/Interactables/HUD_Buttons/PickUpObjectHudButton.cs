@@ -73,10 +73,12 @@ public class PickUpObjectHudButton : Interactable
         if (!playerInfoScript.isCarryingModeActivated)
         {
             ActivateCarryingMode();
+            SetActiveMaterial();
         }
         else
         {
             DeactivateCarryingMode();
+            SetNotActiveMaterial();
         }
 
     

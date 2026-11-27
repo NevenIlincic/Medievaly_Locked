@@ -17,10 +17,12 @@ public class SettingsHudButton : Interactable
         if (!isActive)
         {
             ShowSettingsPanel();
+            SetActiveMaterial();
         }
         else
         {
             HideSettingsPanel();
+            SetNotActiveMaterial();
         }
     }
 
