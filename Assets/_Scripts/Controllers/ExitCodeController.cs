@@ -44,8 +44,12 @@ public class ExitCodeController : MonoBehaviour
     {
         //pickableObjectsCode.SetActive(false);
         Debug.Log($"{firstCodeNumber}-{secondCodeNumber}-{thirdCodeNumber}-{fourthCodeNumber}-{fifthCodeNumber}");
-        darkBalloonsController.DestroyUnnecessaryBottles(firstCodeNumber);
-        lightBalloonsController.DestroyUnnecessaryBottles(secondCodeNumber);
+
+        if (!isTutorial)
+        {
+            darkBalloonsController.DestroyUnnecessaryBottles(firstCodeNumber);
+            lightBalloonsController.DestroyUnnecessaryBottles(secondCodeNumber);
+        }
     }
    
 

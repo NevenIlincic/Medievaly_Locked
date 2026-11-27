@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 public class TutorialController : MonoBehaviour
 {
     [SerializeField] private LightController lightController;
+    [SerializeField] private FadeInOutController fadeInOutController;
 
     [SerializeField] private GameObject[] tutorialStepObjects;
 
@@ -115,6 +116,6 @@ public class TutorialController : MonoBehaviour
 
     private void OnExitCodeMatched()
     {
-        SceneManager.LoadScene(0);
+        fadeInOutController.PlayFadeInEffect(NextScene.NormalGame);
     }
 }

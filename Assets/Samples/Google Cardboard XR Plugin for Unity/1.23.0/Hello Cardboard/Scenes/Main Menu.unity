@@ -122,203 +122,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &22833403
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 22833404}
-  - component: {fileID: 22833407}
-  - component: {fileID: 22833406}
-  - component: {fileID: 22833405}
-  m_Layer: 0
-  m_Name: Exit Code Controller
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &22833404
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 22833403}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 451482336}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 20, y: 5}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &22833405
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 22833403}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 65ff90da276cd3a4eb36031a64158c1f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  digitSprites:
-  - {fileID: 21300000, guid: bdf5de426eb6df3468596a01204384fd, type: 3}
-  - {fileID: 21300000, guid: 19873293c36b1e04aa8477e9bb07952c, type: 3}
-  - {fileID: 21300000, guid: f327df5b566977b44a570041ce691051, type: 3}
-  - {fileID: 21300000, guid: 3b9af8e72ac560045897a9fb5e4d5d29, type: 3}
-  - {fileID: 21300000, guid: 7d0009f40428f154f92331b46b40f5f8, type: 3}
-  - {fileID: 21300000, guid: a81485bf64be21f4bb68bbf6acbd41ae, type: 3}
-  - {fileID: 21300000, guid: ff6a6e1f909267a47817b88b0885fe44, type: 3}
-  - {fileID: 21300000, guid: 1579b908107d9b247afe156eb0b892c1, type: 3}
-  - {fileID: 21300000, guid: 65b4eb93dea13784d91e650152a16741, type: 3}
-  - {fileID: 21300000, guid: a1af5bd876e266843b414e3f74ad0939, type: 3}
-  numPickablesForCode: 3
-  isTutorial: 1
---- !u!114 &22833406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 22833403}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: 
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 1
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 0
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  _SortingLayer: 0
-  _SortingLayerID: 0
-  _SortingOrder: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 22833407}
-  m_maskType: 0
---- !u!23 &22833407
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 22833403}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &34794143
 GameObject:
   m_ObjectHideFlags: 0
@@ -367,6 +170,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54c647d9373071249b457c2ad7f674df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 126370095}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -717,7 +522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0bf9ebce9fdfe0342a030967b48fe81e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  exitCodeController: {fileID: 22833405}
+  exitCodeController: {fileID: 0}
   panelDigits:
   - {fileID: 1113192235}
   - {fileID: 1673889076}
@@ -1739,7 +1544,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -1947,6 +1752,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 101d3ec783fa4d142b8f5da64280915e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 431298936}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -2299,7 +2106,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -3355,6 +3162,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ad664fe94f574544b2f5dc092476342, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 953489720}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -3773,7 +3582,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -4069,7 +3878,6 @@ Transform:
   - {fileID: 1808778528}
   - {fileID: 424993057}
   - {fileID: 1632832462}
-  - {fileID: 22833404}
   - {fileID: 2035032108}
   - {fileID: 865411174}
   - {fileID: 1380797953}
@@ -4199,6 +4007,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e8d0696195f2ce4f9ea786649d11ad4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 334179350}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -4438,7 +4248,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -4578,6 +4388,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64f4f15c7aacb3e4f9873ea54bdb3abe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 1153588601}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -5193,7 +5005,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -5615,6 +5427,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8bc7e1a9e1b4d24cbec1a935f659427, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.05
   isHudPart: 0
@@ -6631,6 +6445,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e8d0696195f2ce4f9ea786649d11ad4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 1811442188}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -6834,6 +6650,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd883c8b2ff6c514db3c16019ce57911, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 2100000, guid: 591e441d64117414a9ce9928c3b5be55, type: 2}
+  notSelectedMaterial: {fileID: 2100000, guid: 542272672f76c9f41aaa61dd2e85ca78, type: 2}
   buttonIconObject: {fileID: 997641982}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -7061,7 +6879,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -7200,6 +7018,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d17ff72b14c5fe34f9a7bef4ffce60fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 2100000, guid: 862bc10e8533aec45bf9c96e0c05e03e, type: 2}
+  notSelectedMaterial: {fileID: 2100000, guid: 0793aeb6e4a3bb242b6f7f6a6a2847c2, type: 2}
   buttonIconObject: {fileID: 1239904654}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -7260,6 +7080,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54c647d9373071249b457c2ad7f674df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 1564801707}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -7707,7 +7529,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -7950,6 +7772,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lightController: {fileID: 1380797954}
+  fadeInOutController: {fileID: 176448612}
   tutorialStepObjects:
   - {fileID: 1421606449}
   - {fileID: 434236008}
@@ -8406,7 +8229,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -10187,6 +10010,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9084c77b2d89c5c46a9a4f3d6ff92425, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.05
   isHudPart: 0
@@ -11161,6 +10986,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0d14e7f4e61b3340864d42a1107f3eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 2100000, guid: 055818a37b02ad349b9708fed24bad8c, type: 2}
+  notSelectedMaterial: {fileID: 2100000, guid: 363d6cac31f128647a4a05d28e0990dd, type: 2}
   buttonIconObject: {fileID: 248530026}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -11347,6 +11174,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 046d9041fa6980c47a81ce8773d83a5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 424574600}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -11588,7 +11417,7 @@ MonoBehaviour:
   requiredObjectTag: Cube
   codeNumberIndex: 2
   triggerZone: {fileID: 0}
-  exitCodeController: {fileID: 22833405}
+  exitCodeController: {fileID: 0}
 --- !u!65 &1203931595
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11780,7 +11609,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -11965,7 +11794,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -12246,7 +12075,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
@@ -12454,6 +12283,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d19743f68c5ba9469d57dca0b7becb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 2100000, guid: 22d92eb8c6f0aa847847b14481d3cc8a, type: 2}
+  notSelectedMaterial: {fileID: 2100000, guid: a613a8706618f3e488ab21f20499d879, type: 2}
   buttonIconObject: {fileID: 413735951}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -12890,7 +12721,7 @@ MonoBehaviour:
   requiredObjectTag: Cube_3
   codeNumberIndex: 4
   triggerZone: {fileID: 0}
-  exitCodeController: {fileID: 22833405}
+  exitCodeController: {fileID: 0}
 --- !u!65 &1397251520
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14015,6 +13846,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 046d9041fa6980c47a81ce8773d83a5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 375184513}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -15174,6 +15007,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 344f96d68a317eb4dbb0a01b4a4045d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 1573395755}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -16222,7 +16057,7 @@ MonoBehaviour:
   requiredObjectTag: Cube_2
   codeNumberIndex: 3
   triggerZone: {fileID: 0}
-  exitCodeController: {fileID: 22833405}
+  exitCodeController: {fileID: 0}
 --- !u!1 &1833864166
 GameObject:
   m_ObjectHideFlags: 0
@@ -16342,6 +16177,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bceb2fe93fe4ccb4a89a99065b237232, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -16592,6 +16429,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c6c41e917b4470a4e98002e4ef7c0a3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.25
   isHudPart: 1
@@ -17125,6 +16964,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93433ecc82ca0b448a91a617258f593a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  selectedMaterial: {fileID: 0}
+  notSelectedMaterial: {fileID: 0}
   buttonIconObject: {fileID: 0}
   scaleMultiplier: 0.5
   isHudPart: 0
@@ -17882,7 +17723,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13970a046221900429f627afbdf22520, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  buttonIconObject: {fileID: 0}
+  selectedMaterial: {fileID: 2100000, guid: 80a503e5fba63f64e82b91e810836078, type: 2}
+  notSelectedMaterial: {fileID: 2100000, guid: d98bcf2118c3dce41ab48cff27dafcaf, type: 2}
+  buttonIconObject: {fileID: 1316340400}
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
@@ -18694,7 +18537,7 @@ PrefabInstance:
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: exitCodeController
       value: 
-      objectReference: {fileID: 22833405}
+      objectReference: {fileID: 0}
     - target: {fileID: 8331617888039850973, guid: f1523e9f7fba15b429973befa4f55a06, type: 3}
       propertyPath: settingsController
       value: 
