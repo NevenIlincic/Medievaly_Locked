@@ -17,6 +17,7 @@ public class TutorialController : MonoBehaviour
     [Header("Flashlight Step")]
     [SerializeField] private GameObject darkBalloonsHolder;
     [SerializeField] private GameObject lightBalloonsHolder;
+    [SerializeField] private GameObject lightBulbSprite;
     [Header("Interaction Step")]
     [SerializeField] private PickableObject pickableObject;
     [SerializeField] private GameObject codePanel;
@@ -38,6 +39,7 @@ public class TutorialController : MonoBehaviour
         pickableObject.gameObject.SetActive(false);
         codePanel.SetActive(false);
         lightSwitch.SetActive(false);
+        lightBulbSprite.SetActive(false);
         placeDownStepGameObject.SetActive(false);
         InteractiveSignals.TriggerOnLightTurnedOn();
 
@@ -70,6 +72,7 @@ public class TutorialController : MonoBehaviour
             pickableObject.gameObject.SetActive(true);
             codePanel.SetActive(true);
             lightSwitch.SetActive(true);
+            lightBulbSprite.SetActive(true);
 
             InteractiveSignals.TriggerOnLightTurnedOn();
             OnTutorialStepCompleted();

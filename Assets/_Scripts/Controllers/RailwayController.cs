@@ -45,7 +45,11 @@ public class RailwayController : MonoBehaviour
         if (!isPlayerOnTrain) { return; }
 
         player.transform.position = trainPlaceholder.transform.position;
-        player.transform.rotation = trainPlaceholder.transform.rotation;
+        Quaternion currentEuler = trainPlaceholder.transform.rotation;
+        currentEuler.z = 0f;
+        player.transform.rotation = currentEuler;
+        trainPlaceholder.transform.rotation = currentEuler;
+        
     }
 
     private void Start()
