@@ -38,7 +38,6 @@ public class PlaceSpot : MonoBehaviour
             isActivated = true;
             SetSpriteColor(fulfilledColor);
             other.gameObject.layer = LayerMask.NameToLayer("Default");
- 
             if (triggerZone != null)
             {
                 triggerZone.SetActive(false);

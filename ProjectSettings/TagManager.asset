@@ -11,6 +11,9 @@ TagManager:
   - Vase
   - Pot
   - Train
+  - Green Bottle
+  - Shield
+  - Candle
   layers:
   - Default
   - TransparentFX
