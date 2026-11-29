@@ -88,6 +88,7 @@
     <Compile Include="Assets\_Scripts\Trigger Zones\TutorialMoveStepTrigger.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\RecenterHudButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\CardboardStartup.cs" />
+    <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\ExitToMainMenuButton.cs" />
     <Compile Include="Assets\Samples\Google Cardboard XR Plugin for Unity\1.23.0\Hello Cardboard\Scripts\ObjectController.cs" />
     <Compile Include="Assets\_Scripts\Classes\Interactables\HUD_Buttons\StartGameHudButton.cs" />
     <Compile Include="Assets\_Scripts\Trigger Zones\TutorialPlaceDownTrigger.cs" />

@@ -29807,7 +29807,7 @@ GameObject:
   - component: {fileID: 1783940135}
   - component: {fileID: 1783940138}
   m_Layer: 6
-  m_Name: Exit Application Button
+  m_Name: Exit Main Menu Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29910,19 +29910,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 1783940132}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344f96d68a317eb4dbb0a01b4a4045d8, type: 3}
+  m_Script: {fileID: 11500000, guid: eeaf7eb864448aa459b301c9f2c5690a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   selectedMaterial: {fileID: 0}
   notSelectedMaterial: {fileID: 0}
-  buttonIconObject: {fileID: 1573395755}
+  buttonIconObject: {fileID: 0}
   scaleMultiplier: 1.25
   isHudPart: 1
   settingsController: {fileID: 2035032109}
   hasShaderMaterial: 0
   activeOutlineSize: 1.1
   hiddenOutlineSize: 1
-  outlineSizeShaderProperty: Outline Size
+  outlineSizeShaderProperty: _Outline_Size
   shaderMaterialIndex: 1
   isTutorial: 0
   fadeInOutController: {fileID: 1367616945}

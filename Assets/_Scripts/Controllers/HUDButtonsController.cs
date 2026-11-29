@@ -12,7 +12,7 @@ public class HUDButtonsController : MonoBehaviour
     [SerializeField] private List<GameObject> HudButtonsPage0;
     [SerializeField] private List<GameObject> HudButtonsPage1;
     [SerializeField] private List<GameObject> trainHudButtons;
-    [SerializeField] private ExitApplicationButton exitToMainMenuButton;
+    [SerializeField] private ExitToMainMenuButton exitToMainMenuButton;
 
     private List<List<GameObject>> hudPages = new List<List<GameObject>>();
     [SerializeField] private int currentPageIndex = 1;
@@ -47,7 +47,7 @@ public class HUDButtonsController : MonoBehaviour
 
     private void Start()
     {
-        exitToMainMenuButton.OnExitAppliactionButtonPressed += OnMainMenuButtonPressed;
+        exitToMainMenuButton.OnExitToMainMenuButtonPressed += OnMainMenuButtonPressed;
 
 
         cameraController = playerCamera.GetComponent<CameraController>();
@@ -66,7 +66,7 @@ public class HUDButtonsController : MonoBehaviour
 
     private void OnDestroy()
     {
-        exitToMainMenuButton.OnExitAppliactionButtonPressed -= OnMainMenuButtonPressed;
+        exitToMainMenuButton.OnExitToMainMenuButtonPressed -= OnMainMenuButtonPressed;
     }
     private void OnValidate()
     {
