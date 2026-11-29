@@ -16,5 +16,6 @@ public class StartGameHudButton : Interactable
     protected override void Interact()
     {
         TriggerOnStartButtonPressed();
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }

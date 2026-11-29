@@ -77,6 +77,7 @@ public class CodePanelController : MonoBehaviour
     private void CheckIsCodeMatching()
     {
         if (enteredDigitsList.Count != panelDigits.Length) {
+            AudioManager.Instance.PlayWrongCodeButton();
             return; 
         }
 
@@ -86,9 +87,11 @@ public class CodePanelController : MonoBehaviour
         {
             if (enteredDigitsList[i] != actualCode[i])
             {
+                AudioManager.Instance.PlayWrongCodeButton();
                 return;
             }
         }
+        AudioManager.Instance.PlayCorrectPlaceSpotSound();
         InteractiveSignals.TriggerOnExitCodeMatched();
     }
 }

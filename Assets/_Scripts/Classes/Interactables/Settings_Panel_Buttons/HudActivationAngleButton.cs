@@ -17,5 +17,6 @@ public class HudActivationAngleButton : Interactable
     protected override void Interact()
     {
         TriggerOnAngleChanged(step);
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }

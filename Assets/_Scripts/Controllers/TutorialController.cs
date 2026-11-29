@@ -115,6 +115,7 @@ public class TutorialController : MonoBehaviour
             currentStep += 1;
             tutorialStepObjects[currentStep].SetActive(true);
         }
+        AudioManager.Instance.PlayCorrectPlaceSpotSound();
     }
 
     private void OnExitCodeMatched()

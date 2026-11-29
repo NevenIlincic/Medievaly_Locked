@@ -16,6 +16,7 @@ public class PutDownObjectHudButton : Interactable
     protected override void Interact()
     {
         if (playerInfoScript == null || !isObjectPickedUp) { return; }
+        AudioManager.Instance.PlayHudInteractSound();
         if (playerInfoScript.isPuttingDownModeActivated)
         {
             DeactivatePuttingDownMode();

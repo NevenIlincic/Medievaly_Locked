@@ -70,6 +70,7 @@ public class PickUpObjectHudButton : Interactable
     {
         if (playerInfoScript == null) { return; }
 
+        AudioManager.Instance.PlayHudInteractSound();
         if (!playerInfoScript.isCarryingModeActivated)
         {
             ActivateCarryingMode();

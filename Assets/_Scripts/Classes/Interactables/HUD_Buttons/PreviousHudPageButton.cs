@@ -16,6 +16,7 @@ public class PreviousHudPageButton : Interactable
     protected override void Interact()
     {
         HUDButtonsController.ChangeHudToPreviousPage();
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }
 

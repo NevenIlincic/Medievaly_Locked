@@ -53,7 +53,7 @@ public class PlayerMoveButton : Interactable
     protected override void Interact()
     {
         if (playerScript == null) { return; }
-
+        AudioManager.Instance.PlayHudInteractSound();
         if (playerScript.isWalkModeActivated)
         {
             DeactivateWalkMode();

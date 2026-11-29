@@ -120,6 +120,10 @@ public abstract class Interactable : MonoBehaviour
     public void OnPointerEnter()
     {
         isGazedAt = true;
+        if (isHudPart)
+        {
+            AudioManager.Instance.PlayButtonHoverSound();
+        }
     }
 
     public static void DisableInteractable(GameObject interactable)
@@ -183,4 +187,5 @@ public abstract class Interactable : MonoBehaviour
     {
         return true;
     }
+
 }

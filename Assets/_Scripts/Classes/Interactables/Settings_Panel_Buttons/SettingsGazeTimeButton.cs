@@ -17,5 +17,6 @@ public class SettingsGazeTimeButton : Interactable
     protected override void Interact()
     {
         TriggerOnGazeTimeChanged(timeStep);
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }

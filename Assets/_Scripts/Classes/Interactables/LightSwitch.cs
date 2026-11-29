@@ -26,6 +26,7 @@ public class LightSwitch : Interactable
 
     protected override void Interact()
     {
+        AudioManager.Instance.PlaySwitchSound();
         if (isLightOn)
         {
             TurnLightOff();

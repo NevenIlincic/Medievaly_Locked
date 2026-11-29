@@ -26,6 +26,7 @@ public class TrainStartStopSwitch : Interactable
     protected override void Interact()
     {
         isOn = !isOn;
+        AudioManager.Instance.PlaySwitchSound();
         if (isOn)
         {
             ApplyRotation(turnedOnAngle);

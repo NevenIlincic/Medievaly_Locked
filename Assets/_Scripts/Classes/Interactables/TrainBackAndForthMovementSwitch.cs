@@ -33,6 +33,7 @@ public class TrainBackAndForthMovementSwitch : Interactable
 
     protected override void Interact()
     {
+        AudioManager.Instance.PlaySwitchSound();
         isForwardDirection = !isForwardDirection;
         if (isForwardDirection)
         {

@@ -44,6 +44,7 @@ public class Floor : Interactable
             Vector3 teleportPoint = playerInfoScript.teleportPoint;
             Vector3 newPlayerPosition = new Vector3(teleportPoint.x, player.transform.position.y, teleportPoint.z);
             player.transform.position = newPlayerPosition;
+            AudioManager.Instance.PlayWalkSound();
         }
         else if (playerInfoScript.hasValidPlacePoint && playerInfoScript.carryingObject != null)
         {

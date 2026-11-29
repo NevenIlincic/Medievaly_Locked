@@ -16,5 +16,6 @@ public class SettingsHudHeightButton : Interactable
     protected override void Interact()
     {
         TriggerOnHudHeightChanged(heightStep);
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }

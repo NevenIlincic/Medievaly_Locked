@@ -14,6 +14,7 @@ public class SettingsHudButton : Interactable
 
     protected override void Interact()
     {
+        AudioManager.Instance.PlayHudInteractSound();
         if (!isActive)
         {
             ShowSettingsPanel();

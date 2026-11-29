@@ -114,6 +114,7 @@ public class RailwayController : MonoBehaviour
         {
             isTrainStopped = false;
         }
+        AudioManager.Instance.PlayStopMinecartSound(true);
     }
     private void StopTrain()
     {
@@ -129,6 +130,7 @@ public class RailwayController : MonoBehaviour
         {
             SetTrainExitButtonActive(false);
         }
+        AudioManager.Instance.PlayStopMinecartSound(false);
     }
 
     private void ExitTrain()

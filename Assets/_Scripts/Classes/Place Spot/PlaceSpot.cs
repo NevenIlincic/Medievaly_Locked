@@ -44,6 +44,7 @@ public class PlaceSpot : MonoBehaviour
             }
 
             codeSpriteRenderer.enabled = true;
+            AudioManager.Instance.PlayCorrectPlaceSpotSound();
             InteractiveSignals.TriggerOnPickablePutOnRightSpot();
         }
     }

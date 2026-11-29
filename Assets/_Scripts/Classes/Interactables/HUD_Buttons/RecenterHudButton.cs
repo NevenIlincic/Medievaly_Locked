@@ -21,6 +21,7 @@ public class RecenterHudButton : Interactable
         if (pending) { return; }
         pending = true;
         recenterText.SetActive(true);
+        AudioManager.Instance.PlayHudInteractSound();
         StartCoroutine(HandleRecentering(recenteringDuration));
     }
 

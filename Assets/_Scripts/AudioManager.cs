@@ -36,6 +36,22 @@ public class AudioManager : PersistentSingleton<AudioManager>
     [SerializeField] private AudioSource musicAudioSource;
     [SerializeField] private AudioSource effectsAudioSource;
 
+    [SerializeField] private AudioSource minecartAudioSource;
+
+    [SerializeField] private AudioClip walkSound;
+    [SerializeField] private AudioClip pickUpPutDownSound;
+    [SerializeField] private AudioClip switchSound;
+    [SerializeField] private AudioClip buttonHoverSound;
+    [SerializeField] private AudioClip flashlightSound;
+    [SerializeField] private AudioClip correctPlaceSpotSound;
+    [SerializeField] private AudioClip wrongCodeButton;
+    [SerializeField] private AudioClip hudInteractSound;
+    //Effects
+    
+    public bool isEffectsAudioSourcePlaying()
+    {
+        return effectsAudioSource.isPlaying;
+    }
     public void PlaySound(AudioClip audioClip)
     {
         effectsAudioSource.PlayOneShot(audioClip);
@@ -44,6 +60,54 @@ public class AudioManager : PersistentSingleton<AudioManager>
     public void PlaySound(AudioClip audioClip, float volume)
     {
         effectsAudioSource.PlayOneShot(audioClip, volume);
+    }
+
+    public void PlayStopMinecartSound(bool shouldPlay)
+    {
+        if (shouldPlay)
+        {
+            minecartAudioSource.Play();
+        }
+        else
+        {
+            minecartAudioSource.Stop();
+        }
+    }
+    public void PlayWalkSound()
+    {
+        effectsAudioSource.pitch = Random.Range(0.8f, 1.2f);
+        PlaySound(walkSound);
+    }
+    public void PlayPickUpPutDownSound()
+    {
+        effectsAudioSource.pitch = Random.Range(0.9f, 1.1f);
+        PlaySound(pickUpPutDownSound);
+    }
+    public void PlaySwitchSound()
+    {
+        effectsAudioSource.pitch = Random.Range(0.9f, 1.1f);
+        PlaySound(switchSound);
+    }
+    public void PlayButtonHoverSound()
+    {
+        effectsAudioSource.pitch = Random.Range(0.9f, 1.1f);
+        PlaySound(buttonHoverSound);
+    }
+    public void PlayFlashlightSound()
+    {
+        PlaySound(flashlightSound);
+    }
+    public void PlayCorrectPlaceSpotSound()
+    {
+        PlaySound(correctPlaceSpotSound);
+    }
+    public void PlayWrongCodeButton()
+    {
+        PlaySound(wrongCodeButton);
+    }
+    public void PlayHudInteractSound()
+    {
+        PlaySound(hudInteractSound);
     }
 
     public void PlayRandomSound(AudioClip[] audioClips)

@@ -15,5 +15,6 @@ public class TutorialHudButton : Interactable
     protected override void Interact()
     {
         TriggerOnTutorialButtonPressed();
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }

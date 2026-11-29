@@ -43,6 +43,8 @@ public class PickableObject : Interactable
         transform.localPosition = Vector3.zero;
         transform.localRotation = Quaternion.identity;
         transform.localScale = initialScale * scaleMultiplier;
+
+        AudioManager.Instance.PlayPickUpPutDownSound();
         InteractiveSignals.TriggerOnObjectPickedUp(gameObject);
 
         if (isTutorial && !isTutorialStepCompleted)
@@ -67,7 +69,7 @@ public class PickableObject : Interactable
         boxCollider.enabled = true;
 
         playerInfoScript.SetIsCarryingObject(false);
-
+        AudioManager.Instance.PlayPickUpPutDownSound();
         InteractiveSignals.TriggerOnObjectPutDown();
     }
 

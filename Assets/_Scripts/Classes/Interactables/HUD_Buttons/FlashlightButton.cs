@@ -31,6 +31,7 @@ public class FlashlightButton : Interactable
         {
             TurnOn();
         }
+        AudioManager.Instance.PlayFlashlightSound();
     }
 
     private void TurnOn()

@@ -12,6 +12,7 @@ public class ExitApplicationButton : Interactable
     protected override void Interact()
     {
         fadeInOutController.PlayFadeInEffect(NextScene.MainMenu);
+        AudioManager.Instance.PlayHudInteractSound();
         TriggerOnExitApplicationButtonPressed();
         //#if UNITY_EDITOR
         //    UnityEditor.EditorApplication.isPlaying = false;

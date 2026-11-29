@@ -36,5 +36,6 @@ public class CodePanelButton : Interactable
     protected override void Interact()
     {
         InteractiveSignals.TriggerOnPanelCodeButtonPressed(digit);
+        AudioManager.Instance.PlayHudInteractSound();
     }
 }
