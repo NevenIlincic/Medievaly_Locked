@@ -5,10 +5,10 @@ using UnityEngine;
 public class PlayerMoveButton : Interactable
 {
     [SerializeField] private GameObject player;
-    [SerializeField] private GameObject floorControllerObject;
+    //[SerializeField] private GameObject floorControllerObject;
 
     private Player playerScript;
-    private FloorController floorController;
+//    private FloorController floorController;
 
     
 
@@ -29,6 +29,8 @@ public class PlayerMoveButton : Interactable
         InteractiveSignals.OnPlayerPuttingDownModeActivated -= DeactivateButton;
         InteractiveSignals.OnPlayerPuttingDownModeDeactivated -= ActivateButton;
         InteractiveSignals.OnObjectPutDown -= ActivateButton;
+        InteractiveSignals.OnRailwayButtonPressed -= DeselectButton;
+        InteractiveSignals.OnTrainExit -= ActivateButton;
     }
     protected override void OnDisable()
     {
@@ -41,13 +43,15 @@ public class PlayerMoveButton : Interactable
         InteractiveSignals.OnPlayerPuttingDownModeActivated += DeactivateButton;
         InteractiveSignals.OnPlayerPuttingDownModeDeactivated += ActivateButton;
         InteractiveSignals.OnObjectPutDown += ActivateButton;
+        InteractiveSignals.OnRailwayButtonPressed += DeselectButton;
+        InteractiveSignals.OnTrainExit += ActivateButton;
     }
 
     protected override void Start()
     {
         base.Start();
         playerScript = player.GetComponent<Player>();
-        floorController = floorControllerObject.GetComponent<FloorController>();
+        //floorController = floorControllerObject.GetComponent<FloorController>();
     }
 
     protected override void Interact()
@@ -57,12 +61,10 @@ public class PlayerMoveButton : Interactable
         if (playerScript.isWalkModeActivated)
         {
             DeactivateWalkMode();
-            SetNotActiveMaterial();
         }
         else
         {
             ActivateWalkMode();
-            SetActiveMaterial();
         }
     }
 
@@ -70,12 +72,14 @@ public class PlayerMoveButton : Interactable
     {
         floorController.ChangeToFloorLayerMask();
         playerScript.DeactivateWalkMode();
+        SetNotActiveMaterial();
         InteractiveSignals.TriggerOnPLayerWalkModeDeactivated();
     }
     private void ActivateWalkMode()
     {
         floorController.ChangeToInteractiveLayerMask();
         playerScript.ActivateWalkMode();
+        SetActiveMaterial();
         InteractiveSignals.TriggerOnPlayerWalkModeActivated();
     }
 
@@ -90,7 +94,17 @@ public class PlayerMoveButton : Interactable
     {
         isVisible = false;
         playerScript.DeactivateWalkMode();
+        SetNotActiveMaterial();
         CheckShouldRender();
         //Interactable.DisableInteractable(gameObject);
+    }
+
+    private void DeselectButton()
+    {
+        SetNotActiveMaterial();
+    }
+    private void EnableButton()
+    {
+        EnableInteractable(gameObject);
     }
 }

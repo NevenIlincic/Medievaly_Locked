@@ -11,6 +11,7 @@ public class MainMenuController : MonoBehaviour
     [Header("Buttons")]
     [SerializeField] private StartGameHudButton startGameButtonScript;
     [SerializeField] private TutorialHudButton tutorialButtonScript;
+    [SerializeField] private ExitApplicationButton exitApplicationButton;
 
     [SerializeField] private FadeInOutController fadeInOutController;
 
@@ -38,6 +39,7 @@ public class MainMenuController : MonoBehaviour
         fadeInOutController.PlayFadeInEffect(nextScene);
         Interactable.DisableInteractable(startGameButtonScript.gameObject);
         Interactable.DisableInteractable(tutorialButtonScript.gameObject);
+        Interactable.DisableInteractable(exitApplicationButton.gameObject);
 
     }
 
@@ -47,6 +49,7 @@ public class MainMenuController : MonoBehaviour
         fadeInOutController.PlayFadeInEffect(nextScene);
         Interactable.DisableInteractable(startGameButtonScript.gameObject);
         Interactable.DisableInteractable(tutorialButtonScript.gameObject);
+        Interactable.DisableInteractable(exitApplicationButton.gameObject);
     }
 
 }

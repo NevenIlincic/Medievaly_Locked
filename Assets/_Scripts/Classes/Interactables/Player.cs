@@ -150,6 +150,7 @@ public class Player : MonoBehaviour
     private void OnRailwayButtonPressed()
     {
         DeactivateWalkMode();
+        DeactivatePuttingDownMode();
     }
 
 }

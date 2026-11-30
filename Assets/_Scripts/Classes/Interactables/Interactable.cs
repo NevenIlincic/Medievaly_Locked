@@ -22,7 +22,9 @@ public abstract class Interactable : MonoBehaviour
     protected Vector3 initialScale;
     protected Vector3 initialPosition;
     //Scripts
+    [Header("Controllers")]
     [SerializeField] private SettingsController settingsController;
+    [SerializeField] protected FloorController floorController;
 
     //MATERIAL INFO
     [Header("OUTLINE MATERIAL INFO")]
@@ -123,6 +125,11 @@ public abstract class Interactable : MonoBehaviour
         if (isHudPart)
         {
             AudioManager.Instance.PlayButtonHoverSound();
+            if (floorController != null)
+            {
+                bool shouldRenderMarkers = false;
+                floorController.ShouldRenderMarkers(shouldRenderMarkers);
+            }
         }
     }
 
@@ -144,6 +151,11 @@ public abstract class Interactable : MonoBehaviour
         if (!isPickable)
         {
             transform.localScale = initialScale;
+        }
+        if (isHudPart && floorController != null)
+        {
+            bool shouldRenderMarkers = true;
+            floorController.ShouldRenderMarkers(shouldRenderMarkers);
         }
     }
 

@@ -7,8 +7,12 @@ public class FloorController : MonoBehaviour
     [SerializeField] private GameObject floor;
     [SerializeField] private GameObject teleportMarker;
     [SerializeField] private GameObject placeMarker;
+
     [SerializeField] private string floorLayerName = "Floor";
     [SerializeField] private string interactiveLayerName = "Interactive";
+
+    private SpriteRenderer teleportMarkerSpriteRenderer;
+    private SpriteRenderer placeMarkerSpriteRenderer;
 
     private void Awake()
     {
@@ -25,10 +29,12 @@ public class FloorController : MonoBehaviour
     {
         if (teleportMarker != null)
         {
+            teleportMarkerSpriteRenderer = teleportMarker.GetComponent<SpriteRenderer>();
             teleportMarker.SetActive(false);
         }
         if (placeMarker != null)
         {
+            placeMarkerSpriteRenderer = placeMarker.GetComponent<SpriteRenderer>();
             placeMarker.SetActive(false);
         }
     }
@@ -52,5 +58,17 @@ public class FloorController : MonoBehaviour
     public void OnRailwayButtonPressed()
     {
         ChangeToFloorLayerMask();
+    }
+
+    public void ShouldRenderMarkers(bool shouldRender)
+    {
+        if ( teleportMarkerSpriteRenderer != null)
+        {
+            teleportMarkerSpriteRenderer.enabled = shouldRender; 
+        }
+        if (placeMarkerSpriteRenderer != null)
+        {
+            placeMarkerSpriteRenderer.enabled = shouldRender;
+        }
     }
 }

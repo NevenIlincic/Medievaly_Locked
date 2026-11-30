@@ -123,7 +123,7 @@ public class HUDButtonsController : MonoBehaviour
             transform.rotation = Quaternion.Euler(currentEulerRotation.x, playerY, currentEulerRotation.z);
         }
 
-        //Svako dugme HUD-a se rotira ka kameri
+        //Svako dugme HUD-a se rotira ka kameri (bilboard)
         foreach (GameObject button in hudPages[currentPageIndex])
         {
             if (button == null) continue;

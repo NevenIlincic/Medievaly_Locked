@@ -6,10 +6,10 @@ using UnityEngine;
 public class PutDownObjectHudButton : Interactable
 {
     [SerializeField] private GameObject player;
-    [SerializeField] private GameObject floorControllerObject;
+   // [SerializeField] private GameObject floorControllerObject;
 
     private Player playerInfoScript;
-    private FloorController floorController;
+  //  private FloorController floorController;
   
 
     private bool isObjectPickedUp = false;
@@ -46,8 +46,13 @@ public class PutDownObjectHudButton : Interactable
     {
         base.Awake();
         isVisible = false;
+        InteractiveSignals.OnPlayerWalkModeActivated += DisableButton;
+        InteractiveSignals.OnPlayerWalkModeDeactivated += EnableButton;
         InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+        InteractiveSignals.OnRailwayButtonPressed += DeselectButton;
+        InteractiveSignals.OnTrainExit += EnableButton;
+
     }
 
     protected override void OnEnable()
@@ -60,8 +65,12 @@ public class PutDownObjectHudButton : Interactable
     }
     private void OnDestroy()
     {
+        InteractiveSignals.OnPlayerWalkModeActivated -= DisableButton;
+        InteractiveSignals.OnPlayerWalkModeDeactivated -= EnableButton;
         InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+        InteractiveSignals.OnRailwayButtonPressed -= DeselectButton;
+        InteractiveSignals.OnTrainExit -= EnableButton;
     }
     protected override void OnDisable()
     {
@@ -75,7 +84,7 @@ public class PutDownObjectHudButton : Interactable
     {
         base.Start();
         playerInfoScript = player.GetComponent<Player>();
-        floorController = floorControllerObject.GetComponent<FloorController>();
+        //floorController = floorControllerObject.GetComponent<FloorController>();
     }
     
     private void OnObjectPickedUp(GameObject pickedObject)
@@ -83,7 +92,7 @@ public class PutDownObjectHudButton : Interactable
         isObjectPickedUp = true;
         isVisible = true;
         CheckShouldRender();
-        gameObject.SetActive(true);
+        EnableButton();
     }
     private void OnObjectPutDown()
     {
@@ -91,6 +100,20 @@ public class PutDownObjectHudButton : Interactable
         isVisible = false;
         playerInfoScript.DeactivatePuttingDownMode();
         CheckShouldRender();
-        gameObject.SetActive(false);
+        DisableButton();
+    }
+
+    private void DeselectButton()
+    {
+        SetNotActiveMaterial();
+    }
+
+    private void EnableButton()
+    {
+        EnableInteractable(gameObject);
+    }
+    private void DisableButton()
+    {
+        DisableInteractable(gameObject);
     }
 }
