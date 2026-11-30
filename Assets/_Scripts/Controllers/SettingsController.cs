@@ -26,7 +26,7 @@ public class SettingsController : MonoBehaviour
     [SerializeField] private TextMeshPro hudHeight;
     [SerializeField] private SettingsHudHeightButton settingsHudHeightButton1;
     [SerializeField] private SettingsHudHeightButton settingsHudHeightButton2;
-    [SerializeField] private float hudHeightValue = 1.0f;
+    [SerializeField] private float hudHeightValue = 1.2f;
     [SerializeField] private float MinHudHeight = 0.5f;
     [SerializeField] private float MaxHudHeight = 3f;
 

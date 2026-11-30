@@ -7022,7 +7022,6 @@ MonoBehaviour:
   shaderMaterialIndex: 1
   isTutorial: 0
   player: {fileID: 907292807}
-  floorControllerObject: {fileID: 424993055}
 --- !u!1 &730441111
 GameObject:
   m_ObjectHideFlags: 0
@@ -7395,7 +7394,6 @@ MonoBehaviour:
   shaderMaterialIndex: 1
   isTutorial: 0
   player: {fileID: 907292807}
-  floorControllerObject: {fileID: 424993055}
 --- !u!1 &793216620
 GameObject:
   m_ObjectHideFlags: 0
@@ -17268,7 +17266,7 @@ MonoBehaviour:
   hudHeight: {fileID: 1780827161}
   settingsHudHeightButton1: {fileID: 725454490}
   settingsHudHeightButton2: {fileID: 480422441}
-  hudHeightValue: 1
+  hudHeightValue: 1.2
   MinHudHeight: 0.8
   MaxHudHeight: 1.3
 --- !u!1 &2042421911

@@ -10966,7 +10966,6 @@ MonoBehaviour:
   shaderMaterialIndex: 1
   isTutorial: 0
   player: {fileID: 907292807}
-  floorControllerObject: {fileID: 424993055}
 --- !u!1 &730441111
 GameObject:
   m_ObjectHideFlags: 0
@@ -12013,7 +12012,6 @@ MonoBehaviour:
   shaderMaterialIndex: 1
   isTutorial: 0
   player: {fileID: 907292807}
-  floorControllerObject: {fileID: 424993055}
 --- !u!1 &800211670
 GameObject:
   m_ObjectHideFlags: 0
@@ -14687,7 +14685,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 907292807}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -18.48, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -14695,7 +14693,7 @@ Transform:
   - {fileID: 959308593}
   - {fileID: 1285257463}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &907292809
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14855,7 +14853,7 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 1
-  m_Interpolate: 1
+  m_Interpolate: 0
   m_Constraints: 112
   m_CollisionDetection: 0
 --- !u!114 &907292813
@@ -14865,7 +14863,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 907292807}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 614b3fac52d2fcc4980268b0cf2b1d29, type: 3}
   m_Name: 
@@ -34035,7 +34033,7 @@ MonoBehaviour:
   hudHeight: {fileID: 2063973778}
   settingsHudHeightButton1: {fileID: 33055996}
   settingsHudHeightButton2: {fileID: 380286847}
-  hudHeightValue: 1
+  hudHeightValue: 1.2
   MinHudHeight: 0.8
   MaxHudHeight: 1.3
 --- !u!1001 &2036821686
