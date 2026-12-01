@@ -11,7 +11,7 @@
   Itch.io game page
 </a>
 <br> -->
-<a href="https://youtu.be/8qRwQDNHIL4">
+<a href="https://youtu.be/4gq_DRNFZq4">
   <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="24" height="24" valign="middle" />
   YouTube gameplay preview video
 </a>
@@ -58,8 +58,9 @@
         - `Floor Controller` - controls layer of the floor object and the visibility of markers. 
         - `Place Object Controller` - controls the position at which the held object is placed.
         - `Exit Code Controller` - generates random 5 digit code.
-        - `Settings Controller` - controls game settings (HUD height, HUD activation angle, glaze time duration)  
-        - `Level Controller` - 
+        - `Settings Controller` - controls game settings (HUD height, HUD activation angle, glaze time duration).
+        - `Level Controller` - controls when to call fade in/out effect.
+        - `FadeInOutController` - controls fade in/out effects.
     - **Interactable:** - Abstract class that holds logic for interacting with HUD buttons and pickable objects.
     - **AudioManager:** Static singleton class that manages game audio.
 - **Encountered difficulties:** This game is the first project created using the Unity Game Engine. The biggest challenge was getting familiar with the engine itself.
