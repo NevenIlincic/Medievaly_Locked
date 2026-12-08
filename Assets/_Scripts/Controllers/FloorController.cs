@@ -18,11 +18,13 @@ public class FloorController : MonoBehaviour
     {
         InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+        InteractiveSignals.OnPauseStateChanged += OnPauseStateChanged;
     }
     private void OnDestroy()
     {
         InteractiveSignals.OnRailwayButtonPressed -= OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+        InteractiveSignals.OnPauseStateChanged -= OnPauseStateChanged;
     }
 
     private void Start()
@@ -70,5 +72,10 @@ public class FloorController : MonoBehaviour
         {
             placeMarkerSpriteRenderer.enabled = shouldRender;
         }
+    }
+
+    private void OnPauseStateChanged(bool isPaused)
+    {
+        ShouldRenderMarkers(!isPaused);
     }
 }

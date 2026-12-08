@@ -9,7 +9,7 @@ public abstract class Interactable : MonoBehaviour
     [SerializeField] private Material notSelectedMaterial;
 
     [SerializeField] private GameObject buttonIconObject;
-    private Renderer buttonIconRenderer;
+    protected Renderer buttonIconRenderer;
     private MeshCollider collider;
 
     private bool isGazedAt = false;
@@ -39,6 +39,9 @@ public abstract class Interactable : MonoBehaviour
 
     [Header("IS NEEDED FOR TUTORIAL PROGRESS")]
     [SerializeField] protected bool isTutorial = false;
+
+    [Header("IS BUTTON PAUSABLE")]
+    [SerializeField] private bool isPausable = true;
 
     protected virtual void Awake()
     {
@@ -87,8 +90,16 @@ public abstract class Interactable : MonoBehaviour
         }
         SetOutlineVisible(true);
 
-        gazeDuration += Time.deltaTime;
-        float gazeLimitToInteract = settingsController.GetGazeTimeLimitValue();
+        if (isPausable) {
+            gazeDuration += Time.deltaTime;
+        }
+        else
+        {
+            gazeDuration += Time.unscaledDeltaTime;
+        }
+
+            //gazeDuration += Time.unscaledDeltaTime;
+            float gazeLimitToInteract = settingsController.GetGazeTimeLimitValue();
         //Skaliranje samo HUD dugmadi
         if (isHudPart)
         {

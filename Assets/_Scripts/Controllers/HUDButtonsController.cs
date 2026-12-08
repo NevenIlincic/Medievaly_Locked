@@ -6,11 +6,13 @@ using UnityEngine;
 
 public class HUDButtonsController : MonoBehaviour
 {
+    private bool isGamePaused = false;
     [SerializeField] private GameObject playerCamera;
-
+    
     [Header("HUD Buttons Info")]
     [SerializeField] private List<GameObject> HudButtonsPage0;
     [SerializeField] private List<GameObject> HudButtonsPage1;
+    [SerializeField] private List<GameObject> pausedGameHudButtons;
     [SerializeField] private List<GameObject> trainHudButtons;
     [SerializeField] private ExitToMainMenuButton exitToMainMenuButton;
 
@@ -25,6 +27,7 @@ public class HUDButtonsController : MonoBehaviour
     [SerializeField] private bool isTutorial = false;
     //Scripts
     [SerializeField] private SettingsController settingsController;
+    [SerializeField] private PauseGameHudButton pauseGameHudButtonScript;
     private CameraController cameraController;
     //private void OnEnable()
     //{
@@ -34,20 +37,20 @@ public class HUDButtonsController : MonoBehaviour
     //{
     //    InteractiveSignals.OnRailwayButtonPressed -= ChangeToTrainHud;
     //}
-    
+
     //private void Awake()
     //{
     //    //activePageIndex = currentPageIndex;
     //    //cameraController = playerCamera.GetComponent<CameraController>();
     //    //hudPages.Add(HudButtonsPage0);
     //    //hudPages.Add(HudButtonsPage1);
-     
+
     //   // hudPages.Add(trainHudButtons);
     //}
-
     private void Start()
     {
         exitToMainMenuButton.OnExitToMainMenuButtonPressed += OnMainMenuButtonPressed;
+        InteractiveSignals.OnPauseStateChanged += OnPauseGameChanged;
 
 
         cameraController = playerCamera.GetComponent<CameraController>();
@@ -67,6 +70,7 @@ public class HUDButtonsController : MonoBehaviour
     private void OnDestroy()
     {
         exitToMainMenuButton.OnExitToMainMenuButtonPressed -= OnMainMenuButtonPressed;
+        InteractiveSignals.OnPauseStateChanged -= OnPauseGameChanged;
     }
     private void OnValidate()
     {
@@ -107,7 +111,7 @@ public class HUDButtonsController : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (playerCamera == null) return;
+        if (playerCamera == null || isGamePaused) return;
 
         //Pozicija HUD-a
         float positionY = settingsController.GetHudHeightValue();
@@ -188,5 +192,20 @@ public class HUDButtonsController : MonoBehaviour
     private void OnMainMenuButtonPressed()
     {
         DeactivateCurrentHudButtons();
+    }
+
+    private void OnPauseGameChanged(bool isPaused)
+    {
+        isGamePaused = isPaused;
+        if (isPaused)
+        {
+            DeactivateCurrentHudButtons();
+            ActivateCurrentPageButtons(pausedGameHudButtons);
+        }
+        else
+        {
+            DeactivateHudPageButtons(pausedGameHudButtons);
+            ActivateCurrentHudButtons();
+        }
     }
 }

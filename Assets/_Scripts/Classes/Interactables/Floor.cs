@@ -35,7 +35,7 @@ public class Floor : Interactable
     }
     protected override void Interact()
     {
-        if (playerInfoScript == null || cameraController == null || cameraController.GetHeadPitch() >= headPitchActivationAngle) {
+        if (playerInfoScript == null || cameraController == null || cameraController.GetHeadPitch() >= headPitchActivationAngle || playerInfoScript.isGamePaused) {
             gazeDuration = 0f;
             return; 
         }

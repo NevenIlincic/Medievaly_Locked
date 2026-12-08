@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor.XR;
 using UnityEngine;
 using UnityEngine.Splines;
 
@@ -25,6 +26,7 @@ public class Player : MonoBehaviour
     //Other
     public GameObject? carryingObject;
 
+    public bool isGamePaused { get; private set; }
     //private void Awake()
     //{
     //    Spline railwayPath = railwayPathContainer.Spline;
@@ -37,6 +39,7 @@ public class Player : MonoBehaviour
         InteractiveSignals.OnRailwayButtonPressed += OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPickedUp += OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown += OnObjectPutDown;
+        InteractiveSignals.OnPauseStateChanged += OnPauseStateChanged;
     }
     //protected override void Awake()
     //{
@@ -49,6 +52,7 @@ public class Player : MonoBehaviour
         InteractiveSignals.OnRailwayButtonPressed -= OnRailwayButtonPressed;
         InteractiveSignals.OnObjectPickedUp -= OnObjectPickedUp;
         InteractiveSignals.OnObjectPutDown -= OnObjectPutDown;
+        InteractiveSignals.OnPauseStateChanged -= OnPauseStateChanged;
     }
 
     private void Start()
@@ -151,6 +155,20 @@ public class Player : MonoBehaviour
     {
         DeactivateWalkMode();
         DeactivatePuttingDownMode();
+    }
+
+    private void OnPauseStateChanged(bool isPaused)
+    {
+        isGamePaused = isPaused;
+        AudioListener.pause = isGamePaused;
+        if (isGamePaused)
+        {
+            Time.timeScale = 0f;
+        }
+        else
+        {
+            Time.timeScale = 1.0f;
+        }
     }
 
 }

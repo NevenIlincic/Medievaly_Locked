@@ -13,6 +13,7 @@ public class ExitToMainMenuButton : Interactable
     {
         fadeInOutController.PlayFadeInEffect(NextScene.MainMenu);
         AudioManager.Instance.PlayHudInteractSound();
+        InteractiveSignals.TriggerOnPauseStateChanged(false);
         TriggerOnExitToMainMenuButtonPressed();
         
     }

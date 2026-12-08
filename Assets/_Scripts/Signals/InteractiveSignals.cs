@@ -71,4 +71,8 @@ public static class InteractiveSignals
     public static event Action OnTrainExitZoneExited;
     public static void TriggerOnTrainExitZoneEntered() => OnTrainExitZoneEntered?.Invoke();
     public static void TriggerOnTrainExitZoneExited() => OnTrainExitZoneExited?.Invoke();
+
+    // Pause Signals
+    public static event Action<bool> OnPauseStateChanged;
+    public static void TriggerOnPauseStateChanged(bool isPaused) => OnPauseStateChanged?.Invoke(isPaused);
 }
