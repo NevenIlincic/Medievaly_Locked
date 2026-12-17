@@ -5,3 +5,4 @@ Logs/
 UserSettings/
 /Assets/ImportedAssets/
 /Assets/ImportedAssets.meta
+/Assets/_Scripts/AudioManager.cs
